@@ -85,7 +85,9 @@ if [[ -d "${SPLITS_DIR}" ]]; then
   shopt -s nullglob
   for split_apk in "${SPLITS_DIR}"/config.*.apk "${SPLITS_DIR}"/split_config.*.apk; do
     [[ -f "${split_apk}" ]] || continue
-    if unzip -l "${split_apk}" | grep -q ' lib/'; then
+    # Do not use grep -q here: with pipefail, early grep exit SIGPIPEs unzip
+    # (status 141) and falsely skips splits that do contain native libs.
+    if unzip -l "${split_apk}" | grep ' lib/' >/dev/null; then
       echo "  extracting libs from $(basename "${split_apk}")"
       unzip -q -o "${split_apk}" "lib/*" -d "${TMP_DIR}"
     fi

@@ -9382,7 +9382,7 @@
 .end method
 
 .method public final u()V
-    .locals 3
+    .locals 4
 
     .line 1
     invoke-virtual {p0}, Lcom/mycompany/app/web/WebNestFrame;->getPageValid()Lcom/mycompany/app/web/WebNestView;
@@ -9424,6 +9424,37 @@
 
     .line 17
     .line 18
+    # Keep media alive on deselected tabs when background play is on
+    # and audio is already active (same gate as activity/tab-switch paths).
+    sget-boolean v1, Lcom/mycompany/app/pref/PrefZone;->G:Z
+
+    if-eqz v1, :cond_check_f1
+
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    invoke-static {v1}, Lcom/mycompany/app/main/MainUtil;->S5(Landroid/content/Context;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_check_f1
+
+    const/4 v1, 0x1
+
+    invoke-virtual {v0, v1}, Lcom/mycompany/app/web/WebNestView;->setBackPlay(Z)V
+
+    const-string v3, "(function(){try{Object.defineProperty(document,'hidden',{configurable:true,get:function(){return false;}});Object.defineProperty(document,'visibilityState',{configurable:true,get:function(){return 'visible';}});}catch(e){}if(!window.sb_bp){window.sb_bp=1;document.addEventListener('visibilitychange',function(e){try{e.stopImmediatePropagation();}catch(x){}},true);}})();"
+
+    invoke-static {v0, v3, v1}, Lcom/mycompany/app/main/MainUtil;->I(Landroid/webkit/WebView;Ljava/lang/String;Z)V
+
+    goto :cond_3
+
+    :cond_check_f1
+    iget-boolean v1, v0, Lcom/mycompany/app/web/WebNestView;->f1:Z
+
+    if-nez v1, :cond_3
+
     iget-object v1, p0, Lcom/mycompany/app/web/WebNestFrame;->f:Landroid/os/Handler;
 
     .line 19

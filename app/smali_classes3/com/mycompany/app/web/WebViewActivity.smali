@@ -60645,7 +60645,7 @@
 .end method
 
 .method public final Z9()V
-    .locals 1
+    .locals 4
 
     .line 1
     const/4 v0, 0x1
@@ -60660,15 +60660,34 @@
     .line 5
     .line 6
     .line 7
-    iget-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->I2:Lcom/mycompany/app/web/WebNestView;
+    iget-object v1, p0, Lcom/mycompany/app/web/WebViewActivity;->I2:Lcom/mycompany/app/web/WebNestView;
 
     .line 8
     .line 9
-    if-eqz v0, :cond_0
+    if-eqz v1, :cond_0
 
     .line 10
     .line 11
-    invoke-virtual {v0}, Lcom/mycompany/app/web/WebNestView;->C()V
+    sget-boolean v2, Lcom/mycompany/app/pref/PrefZone;->G:Z
+
+    if-eqz v2, :cond_pause
+
+    iget-object v2, p0, Lcom/mycompany/app/web/WebViewActivity;->i1:Landroid/content/Context;
+
+    invoke-static {v2}, Lcom/mycompany/app/main/MainUtil;->S5(Landroid/content/Context;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_pause
+
+    invoke-virtual {v1, v0}, Lcom/mycompany/app/web/WebNestView;->setBackPlay(Z)V
+
+    const-string v2, "(function(){try{Object.defineProperty(document,'hidden',{configurable:true,get:function(){return false;}});Object.defineProperty(document,'visibilityState',{configurable:true,get:function(){return 'visible';}});}catch(e){}if(!window.sb_bp){window.sb_bp=1;document.addEventListener('visibilitychange',function(e){try{e.stopImmediatePropagation();}catch(x){}},true);}})();"
+
+    invoke-static {v1, v2, v0}, Lcom/mycompany/app/main/MainUtil;->I(Landroid/webkit/WebView;Ljava/lang/String;Z)V
+
+    :cond_pause
+    invoke-virtual {v1}, Lcom/mycompany/app/web/WebNestView;->C()V
 
     .line 12
     .line 13
