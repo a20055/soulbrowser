@@ -89,7 +89,7 @@
 
     .line 25
     .line 26
-    const-string v4, "(function(){var ele=document.querySelector(\"iframe[id=\'ytplayer\']\");if(ele){ele=ele.contentDocument.querySelector(\'video\');}if(ele){var dur=ele.duration;if(dur>0){var pos="
+    const-string v4, "(function(){if(window.sbSeekTo)sbSeekTo("
 
     .line 27
     .line 28
@@ -103,7 +103,7 @@
     .line 32
     .line 33
     .line 34
-    const-string v1, ";if(pos<dur){ele.currentTime=pos;}}}})();"
+    const-string v1, ");})();"
 
     .line 35
     .line 36

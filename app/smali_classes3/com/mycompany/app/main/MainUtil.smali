@@ -60275,7 +60275,40 @@
 
     .line 20
     .line 21
+    const-string v2, "youtu.be/"
+
+    invoke-virtual {p0, v2}, Ljava/lang/String;->indexOf(Ljava/lang/String;)I
+
+    move-result v2
+
+    if-eq v2, v3, :cond_ytbe_found
+
     return-object v0
+
+    :cond_ytbe_found
+    add-int/lit8 v2, v2, 0x9
+
+    if-lt v2, v1, :cond_ytbe_ok
+
+    return-object v0
+
+    :cond_ytbe_ok
+    add-int/lit8 v4, v2, 0xb
+
+    if-lt v4, v1, :cond_ytbe_exact
+
+    invoke-virtual {p0, v2}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_ytbe_exact
+    invoke-virtual {p0, v2, v4}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
 
     .line 22
     :cond_2

@@ -104,7 +104,7 @@
 
     .line 33
     .line 34
-    const-string v2, "(function(){var ele=document.querySelector(\"iframe[id=\'ytplayer\']\");if(ele){ele=ele.contentDocument.querySelector(\'video\');}if(ele){ele.playbackRate="
+    const-string v2, "(function(){if(window.sbRate)sbRate("
 
     .line 35
     .line 36
@@ -122,7 +122,7 @@
     .line 42
     .line 43
     .line 44
-    const-string v2, ";}})();"
+    const-string v2, ");})();"
 
     .line 45
     .line 46

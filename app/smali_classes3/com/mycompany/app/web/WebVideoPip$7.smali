@@ -76,7 +76,7 @@
 
     .line 19
     .line 20
-    const-string v2, "(function(){var ele=document.querySelector(\"iframe[id=\'ytplayer\']\");if(ele){ele=ele.contentDocument.querySelector(\'video\');}if(ele){ele.loop="
+    const-string v2, "(function(){if(window.sbLoop)sbLoop("
 
     .line 21
     .line 22
@@ -94,7 +94,7 @@
     .line 28
     .line 29
     .line 30
-    const-string v2, ";}})();"
+    const-string v2, ");})();"
 
     .line 31
     .line 32

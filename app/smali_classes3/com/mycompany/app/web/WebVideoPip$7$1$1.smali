@@ -72,7 +72,7 @@
 
     .line 18
     :cond_1
-    const-string v2, "(function(){var ele=document.querySelector(\"iframe[id=\'ytplayer\']\");if(ele){ele=ele.contentDocument.querySelector(\'video\');}if(ele){ele.play();}})();"
+    const-string v2, "(function(){if(window.sbPlay)sbPlay();})();"
 
     .line 19
     .line 20
