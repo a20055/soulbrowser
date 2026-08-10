@@ -1,0 +1,151 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+APP_DIR="${ROOT_DIR}/app"
+DIST_DIR="${ROOT_DIR}/dist"
+SPLITS_DIR="${ROOT_DIR}/splits"
+TOOLS_DIR="${ROOT_DIR}/tools"
+APKTOOL_VERSION="2.10.0"
+APKTOOL_JAR="${TOOLS_DIR}/apktool_${APKTOOL_VERSION}.jar"
+
+mkdir -p "${DIST_DIR}" "${TOOLS_DIR}"
+
+if [[ ! -f "${APKTOOL_JAR}" ]]; then
+  echo "Downloading apktool ${APKTOOL_VERSION}..."
+  curl -fsSL \
+    -o "${APKTOOL_JAR}" \
+    "https://github.com/iBotPeaches/Apktool/releases/download/v${APKTOOL_VERSION}/apktool_${APKTOOL_VERSION}.jar"
+fi
+
+find_apksigner() {
+  if command -v apksigner >/dev/null 2>&1; then
+    command -v apksigner
+    return 0
+  fi
+
+  local sdk="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-}}"
+  if [[ -n "${sdk}" && -d "${sdk}/build-tools" ]]; then
+    local signer
+    signer="$(find "${sdk}/build-tools" -name apksigner -type f 2>/dev/null | sort -V | tail -1)"
+    if [[ -n "${signer}" ]]; then
+      echo "${signer}"
+      return 0
+    fi
+  fi
+
+  return 1
+}
+
+find_zipalign() {
+  if command -v zipalign >/dev/null 2>&1; then
+    command -v zipalign
+    return 0
+  fi
+
+  local sdk="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-}}"
+  if [[ -n "${sdk}" && -d "${sdk}/build-tools" ]]; then
+    local aligner
+    aligner="$(find "${sdk}/build-tools" -name zipalign -type f 2>/dev/null | sort -V | tail -1)"
+    if [[ -n "${aligner}" ]]; then
+      echo "${aligner}"
+      return 0
+    fi
+  fi
+
+  return 1
+}
+
+VERSION_NAME="$(grep 'versionName:' "${APP_DIR}/apktool.yml" | awk '{print $2}')"
+VERSION_CODE="$(grep 'versionCode:' "${APP_DIR}/apktool.yml" | awk '{print $2}')"
+OUTPUT_NAME="soul-browser-${VERSION_NAME}-${VERSION_CODE}"
+
+echo "Preparing resources..."
+"${ROOT_DIR}/scripts/merge-split-resources.sh"
+python3 "${ROOT_DIR}/scripts/sync-public-xml.py"
+
+echo "Building ${OUTPUT_NAME}..."
+java -jar "${APKTOOL_JAR}" b "${APP_DIR}" -o "${DIST_DIR}/${OUTPUT_NAME}-unsigned.apk"
+
+MERGED_APK="${DIST_DIR}/${OUTPUT_NAME}-merged-unsigned.apk"
+cp "${DIST_DIR}/${OUTPUT_NAME}-unsigned.apk" "${MERGED_APK}"
+
+ORIGINAL_DEX="${ROOT_DIR}/original-dex/classes2.dex"
+if [[ -f "${ORIGINAL_DEX}" ]]; then
+  echo "Replacing recompiled classes2.dex with original desugar libraries..."
+  zip -q -d "${MERGED_APK}" classes2.dex
+  (cd "${ROOT_DIR}/original-dex" && zip -q -0 -j "${MERGED_APK}" classes2.dex)
+else
+  echo "warning: ${ORIGINAL_DEX} not found; desugared Java 8+ APIs may crash at runtime"
+fi
+
+if [[ -d "${SPLITS_DIR}" ]]; then
+  echo "Merging native libraries from split APKs..."
+  TMP_DIR="$(mktemp -d)"
+  shopt -s nullglob
+  for split_apk in "${SPLITS_DIR}"/config.*.apk "${SPLITS_DIR}"/split_config.*.apk; do
+    [[ -f "${split_apk}" ]] || continue
+    if unzip -l "${split_apk}" | grep -q ' lib/'; then
+      echo "  extracting libs from $(basename "${split_apk}")"
+      unzip -q -o "${split_apk}" "lib/*" -d "${TMP_DIR}"
+    fi
+  done
+  shopt -u nullglob
+  if [[ -d "${TMP_DIR}/lib" ]]; then
+    (cd "${TMP_DIR}" && zip -q -r "${MERGED_APK}" lib/)
+    find "${TMP_DIR}/lib" -type f -name '*.so' | sed 's|.*/lib/|    lib/|'
+  else
+    echo "  warning: no native libraries found in splits/"
+  fi
+  rm -rf "${TMP_DIR}"
+fi
+
+KEYSTORE="${ROOT_DIR}/keystore/debug.keystore"
+if [[ ! -f "${KEYSTORE}" ]]; then
+  echo "Generating debug keystore..."
+  mkdir -p "$(dirname "${KEYSTORE}")"
+  keytool -genkeypair -v \
+    -keystore "${KEYSTORE}" \
+    -alias soulbrowser \
+    -keyalg RSA \
+    -keysize 2048 \
+    -validity 10000 \
+    -storepass android \
+    -keypass android \
+    -dname "CN=Soul Browser Debug, OU=CI, O=Soul Browser, L=Unknown, ST=Unknown, C=US"
+fi
+
+ALIGNED_APK="${DIST_DIR}/${OUTPUT_NAME}-aligned.apk"
+SIGNED_APK="${DIST_DIR}/${OUTPUT_NAME}.apk"
+
+ZIPALIGN="$(find_zipalign || true)"
+if [[ -n "${ZIPALIGN}" ]]; then
+  "${ZIPALIGN}" -f -p 4 "${MERGED_APK}" "${ALIGNED_APK}"
+else
+  echo "warning: zipalign not found, skipping alignment"
+  cp "${MERGED_APK}" "${ALIGNED_APK}"
+fi
+
+APKSIGNER="$(find_apksigner || true)"
+if [[ -z "${APKSIGNER}" ]]; then
+  echo "error: apksigner not found. Install Android build-tools (targetSdk 36 requires signature scheme v2+)." >&2
+  exit 1
+fi
+
+echo "Signing with apksigner (v1+v2+v3)..."
+"${APKSIGNER}" sign \
+  --ks "${KEYSTORE}" \
+  --ks-key-alias soulbrowser \
+  --ks-pass pass:android \
+  --key-pass pass:android \
+  --v1-signing-enabled true \
+  --v2-signing-enabled true \
+  --v3-signing-enabled true \
+  --out "${SIGNED_APK}" \
+  "${ALIGNED_APK}"
+
+echo "Verifying signature..."
+"${APKSIGNER}" verify --verbose "${SIGNED_APK}"
+
+echo "Built APK: ${SIGNED_APK}"
+ls -lh "${DIST_DIR}/"

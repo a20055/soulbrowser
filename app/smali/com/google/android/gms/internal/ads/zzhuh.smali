@@ -1,0 +1,203 @@
+.class final synthetic Lcom/google/android/gms/internal/ads/zzhuh;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/google/android/gms/internal/ads/zzhif;
+
+
+# static fields
+.field public static final synthetic a:Lcom/google/android/gms/internal/ads/zzhuh;
+
+
+# direct methods
+.method public static synthetic constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lcom/google/android/gms/internal/ads/zzhuh;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lcom/google/android/gms/internal/ads/zzhuh;->a:Lcom/google/android/gms/internal/ads/zzhuh;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lcom/google/android/gms/internal/ads/zzgzx;)Lcom/google/android/gms/internal/ads/zzhjz;
+    .locals 4
+
+    .line 1
+    check-cast p1, Lcom/google/android/gms/internal/ads/zzhrp;
+
+    .line 2
+    .line 3
+    sget-object v0, Lcom/google/android/gms/internal/ads/zzhuk;->a:Lcom/google/android/gms/internal/ads/zzhjl;
+
+    .line 4
+    .line 5
+    invoke-static {}, Lcom/google/android/gms/internal/ads/zzhon;->H()Lcom/google/android/gms/internal/ads/zzhom;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    iget-object v1, p1, Lcom/google/android/gms/internal/ads/zzhrp;->a:Lcom/google/android/gms/internal/ads/zzhrv;
+
+    .line 10
+    .line 11
+    invoke-static {v1}, Lcom/google/android/gms/internal/ads/zzhuk;->a(Lcom/google/android/gms/internal/ads/zzhrv;)Lcom/google/android/gms/internal/ads/zzhop;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v1
+
+    .line 15
+    invoke-virtual {v0}, Lcom/google/android/gms/internal/ads/zzial;->k()V
+
+    .line 16
+    .line 17
+    .line 18
+    iget-object v2, v0, Lcom/google/android/gms/internal/ads/zzial;->f:Lcom/google/android/gms/internal/ads/zziar;
+
+    .line 19
+    .line 20
+    check-cast v2, Lcom/google/android/gms/internal/ads/zzhon;
+
+    .line 21
+    .line 22
+    invoke-virtual {v2, v1}, Lcom/google/android/gms/internal/ads/zzhon;->K(Lcom/google/android/gms/internal/ads/zzhop;)V
+
+    .line 23
+    .line 24
+    .line 25
+    iget-object v1, p1, Lcom/google/android/gms/internal/ads/zzhrp;->b:Lcom/google/android/gms/internal/ads/zzhxe;
+
+    .line 26
+    .line 27
+    iget-object v1, v1, Lcom/google/android/gms/internal/ads/zzhxe;->a:Lcom/google/android/gms/internal/ads/zzhxc;
+
+    .line 28
+    .line 29
+    invoke-virtual {v1}, Lcom/google/android/gms/internal/ads/zzhxc;->b()[B
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object v1
+
+    .line 33
+    array-length v2, v1
+
+    .line 34
+    const/4 v3, 0x0
+
+    .line 35
+    invoke-static {v1, v3, v2}, Lcom/google/android/gms/internal/ads/zzhzl;->B([BII)Lcom/google/android/gms/internal/ads/zzhzl;
+
+    .line 36
+    .line 37
+    .line 38
+    move-result-object v1
+
+    .line 39
+    invoke-virtual {v0}, Lcom/google/android/gms/internal/ads/zzial;->k()V
+
+    .line 40
+    .line 41
+    .line 42
+    iget-object v2, v0, Lcom/google/android/gms/internal/ads/zzial;->f:Lcom/google/android/gms/internal/ads/zziar;
+
+    .line 43
+    .line 44
+    check-cast v2, Lcom/google/android/gms/internal/ads/zzhon;
+
+    .line 45
+    .line 46
+    invoke-virtual {v2, v1}, Lcom/google/android/gms/internal/ads/zzhon;->J(Lcom/google/android/gms/internal/ads/zzhzl;)V
+
+    .line 47
+    .line 48
+    .line 49
+    invoke-virtual {v0}, Lcom/google/android/gms/internal/ads/zzial;->m()Lcom/google/android/gms/internal/ads/zziar;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object v0
+
+    .line 53
+    check-cast v0, Lcom/google/android/gms/internal/ads/zzhon;
+
+    .line 54
+    .line 55
+    invoke-virtual {v0}, Lcom/google/android/gms/internal/ads/zzhyu;->b()Lcom/google/android/gms/internal/ads/zzhzl;
+
+    .line 56
+    .line 57
+    .line 58
+    move-result-object v0
+
+    .line 59
+    sget-object v1, Lcom/google/android/gms/internal/ads/zzhuk;->g:Lcom/google/android/gms/internal/ads/zzhhs;
+
+    .line 60
+    .line 61
+    iget-object p1, p1, Lcom/google/android/gms/internal/ads/zzhrp;->a:Lcom/google/android/gms/internal/ads/zzhrv;
+
+    .line 62
+    .line 63
+    iget-object v2, p1, Lcom/google/android/gms/internal/ads/zzhrv;->a:Lcom/google/android/gms/internal/ads/zzhro;
+
+    .line 64
+    .line 65
+    iget-object v2, v2, Lcom/google/android/gms/internal/ads/zzhro;->a:Lcom/google/android/gms/internal/ads/zzhrn;
+
+    .line 66
+    .line 67
+    invoke-virtual {v1, v2}, Lcom/google/android/gms/internal/ads/zzhhs;->a(Ljava/lang/Object;)Ljava/lang/Enum;
+
+    .line 68
+    .line 69
+    .line 70
+    move-result-object v1
+
+    .line 71
+    check-cast v1, Lcom/google/android/gms/internal/ads/zzhpw;
+
+    .line 72
+    .line 73
+    iget-object p1, p1, Lcom/google/android/gms/internal/ads/zzhrv;->d:Ljava/lang/Integer;
+
+    .line 74
+    .line 75
+    const-string v2, "type.googleapis.com/google.crypto.tink.Ed25519PrivateKey"
+
+    .line 76
+    .line 77
+    sget-object v3, Lcom/google/android/gms/internal/ads/zzhoz;->h:Lcom/google/android/gms/internal/ads/zzhoz;
+
+    .line 78
+    .line 79
+    invoke-static {v2, v0, v3, v1, p1}, Lcom/google/android/gms/internal/ads/zzhjz;->a(Ljava/lang/String;Lcom/google/android/gms/internal/ads/zzhzl;Lcom/google/android/gms/internal/ads/zzhoz;Lcom/google/android/gms/internal/ads/zzhpw;Ljava/lang/Integer;)Lcom/google/android/gms/internal/ads/zzhjz;
+
+    .line 80
+    .line 81
+    .line 82
+    move-result-object p1
+
+    .line 83
+    return-object p1
+.end method

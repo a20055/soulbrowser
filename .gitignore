@@ -1,0 +1,35 @@
+# Build outputs
+dist/
+app/build/
+app/res/drawable-*-xhdpi*/
+app/res/drawable-xhdpi*/
+*.apk
+!splits/*.apk
+*.ap_
+*.dex
+!original-dex/*.dex
+*.class
+
+# Local tooling
+tools/
+apk/
+decompiled/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Signing (generated locally)
+keystore/*
+!keystore/debug.keystore
+# Ignore signing keystores but keep app-bundled resources from decompilation
+*.jks
+!app/unknown/**/*.jks
+
+# Logs
+*.log
