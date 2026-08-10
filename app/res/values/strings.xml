@@ -139,7 +139,7 @@ Please try again later."</string>
     <string name="auto_update">Auto update</string>
     <string name="automatic">Automatic</string>
     <string name="back_play">Background playback</string>
-    <string name="back_play_info">Due to YouTube policy, YouTube background playback is not supported.</string>
+    <string name="back_play_info">Background playback keeps media playing when the app is in the background.</string>
     <string name="back_url">Background tab</string>
     <string name="background">Background</string>
     <string name="backup_changed_1">The backup file format has changed.</string>

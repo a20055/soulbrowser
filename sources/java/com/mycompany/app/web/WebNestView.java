@@ -2716,6 +2716,9 @@ public class WebNestView extends MyWebView implements NestedScrollingChild {
         if (!this.f19338c || this.i == 2) {
             return;
         }
+        if (this.f1) {
+            return;
+        }
         this.j = false;
         this.i = 2;
         QuickView quickView = this.Z0;

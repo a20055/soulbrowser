@@ -151,7 +151,7 @@ public class PrefZone extends PrefCore {
         D = r2.d("mTabMiniMode", false);
         E = r2.d("mSwipeDelete", true);
         F = r2.d("mTabUndelete", true);
-        G = r2.d("mBackPlay", false);
+        G = r2.d("mBackPlay", true);
         H = r2.f("mOpenLink4", 0);
         I = r2.f("mOpenImage3", 0);
         J = r2.d("mLinkImage", false);

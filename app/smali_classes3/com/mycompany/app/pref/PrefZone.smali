@@ -860,7 +860,7 @@
 
     .line 230
     .line 231
-    invoke-virtual {p0, p1, v4}, Lcom/mycompany/app/pref/PrefCore;->d(Ljava/lang/String;Z)Z
+    invoke-virtual {p0, p1, v0}, Lcom/mycompany/app/pref/PrefCore;->d(Ljava/lang/String;Z)Z
 
     .line 232
     .line 233

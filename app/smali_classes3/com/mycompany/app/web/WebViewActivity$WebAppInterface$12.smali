@@ -152,7 +152,7 @@
 
     .line 51
     .line 52
-    const-string v2, "soundcloud.com"
+    const-string v2, "youtube.com"
 
     .line 53
     .line 54
@@ -172,7 +172,7 @@
 
     .line 61
     .line 62
-    const-string v2, "promodj.com"
+    const-string v2, "youtu.be"
 
     .line 63
     .line 64
@@ -192,10 +192,50 @@
 
     .line 71
     .line 72
-    const-string v2, "radiorecord.ru"
+    const-string v2, "soundcloud.com"
 
     .line 73
     .line 74
+    invoke-virtual {v1, v2}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    .line 75
+    .line 76
+    .line 77
+    move-result v1
+
+    .line 78
+    if-nez v1, :cond_2
+
+    .line 79
+    .line 80
+    iget-object v1, v0, Lcom/mycompany/app/web/WebViewActivity;->B8:Ljava/lang/String;
+
+    .line 81
+    .line 82
+    const-string v2, "promodj.com"
+
+    .line 83
+    .line 84
+    invoke-virtual {v1, v2}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    .line 85
+    .line 86
+    .line 87
+    move-result v1
+
+    .line 88
+    if-nez v1, :cond_2
+
+    .line 89
+    .line 90
+    iget-object v1, v0, Lcom/mycompany/app/web/WebViewActivity;->B8:Ljava/lang/String;
+
+    .line 91
+    .line 92
+    const-string v2, "radiorecord.ru"
+
+    .line 93
+    .line 94
     invoke-virtual {v1, v2}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
 
     .line 75

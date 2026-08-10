@@ -456,31 +456,6 @@
 
     .line 174
     :cond_8
-    sget-boolean v7, Lcom/mycompany/app/pref/PrefZone;->G:Z
-
-    .line 175
-    .line 176
-    if-eqz v7, :cond_9
-
-    .line 177
-    .line 178
-    sput-boolean v0, Lcom/mycompany/app/pref/PrefZone;->G:Z
-
-    .line 179
-    .line 180
-    const-string v3, "mBackPlay"
-
-    .line 181
-    .line 182
-    invoke-static {p0, v5, v3}, Lcom/mycompany/app/pref/PrefSet;->j(Landroid/content/Context;ILjava/lang/String;)V
-
-    .line 183
-    .line 184
-    .line 185
-    move v3, v6
-
-    .line 186
-    :cond_9
     sget v7, Lcom/mycompany/app/pref/PrefZone;->r:I
 
     .line 187
@@ -1120,36 +1095,6 @@
     .line 194
     .line 195
     .line 196
-    new-instance v6, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
-
-    .line 197
-    .line 198
-    sget v8, Lcom/github/kaki87/soulbrowser/R$string;->back_play_info:I
-
-    .line 199
-    .line 200
-    const/4 v10, 0x1
-
-    .line 201
-    const/4 v11, 0x2
-
-    .line 202
-    const/4 v7, 0x7
-
-    .line 203
-    const/4 v9, 0x0
-
-    .line 204
-    invoke-direct/range {v6 .. v11}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IILjava/lang/String;ZI)V
-
-    .line 205
-    .line 206
-    .line 207
-    invoke-virtual {v1, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 208
-    .line 209
-    .line 210
     new-instance v3, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
 
     .line 211

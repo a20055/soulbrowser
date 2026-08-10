@@ -38380,6 +38380,10 @@
 
     .line 7
     .line 8
+    const/4 p1, 0x0
+
+    invoke-virtual {v0, p1}, Lcom/mycompany/app/web/WebNestView;->setBackPlay(Z)V
+
     invoke-virtual {v0}, Lcom/mycompany/app/web/WebNestView;->C()V
 
     .line 9
@@ -97083,6 +97087,19 @@
 
     .line 145
     :cond_7
+    iget-object v3, p0, Lcom/mycompany/app/web/WebViewActivity;->I2:Lcom/mycompany/app/web/WebNestView;
+
+    if-eqz v3, :cond_7_flags
+
+    const/4 v4, 0x1
+
+    invoke-virtual {v3, v4}, Lcom/mycompany/app/web/WebNestView;->setBackPlay(Z)V
+
+    const-string v5, "(function(){try{Object.defineProperty(document,'hidden',{configurable:true,get:function(){return false;}});Object.defineProperty(document,'visibilityState',{configurable:true,get:function(){return 'visible';}});}catch(e){}if(!window.sb_bp){window.sb_bp=1;document.addEventListener('visibilitychange',function(e){try{e.stopImmediatePropagation();}catch(x){}var v=document.querySelector('video,audio');if(v&&v.paused){var p=v.play();if(p&&p.catch){p.catch(function(){});}}},true);}var v=document.querySelector('video,audio');if(v&&v.paused){var p=v.play();if(p&&p.catch){p.catch(function(){});}}})();"
+
+    invoke-static {v3, v5, v4}, Lcom/mycompany/app/main/MainUtil;->I(Landroid/webkit/WebView;Ljava/lang/String;Z)V
+
+    :cond_7_flags
     iget-boolean v3, p0, Lcom/mycompany/app/web/WebViewActivity;->g1:Z
 
     .line 146
@@ -97113,18 +97130,6 @@
     .line 159
     if-nez v3, :cond_9
 
-    .line 160
-    .line 161
-    iget-boolean v3, p0, Lcom/mycompany/app/web/WebViewActivity;->G8:Z
-
-    .line 162
-    .line 163
-    if-eqz v3, :cond_8
-
-    .line 164
-    .line 165
-    goto :goto_3
-
     .line 166
     :cond_8
     iget-object v1, p0, Lcom/mycompany/app/web/WebViewActivity;->A8:Ljava/lang/String;
@@ -97154,19 +97159,12 @@
 
     .line 178
     :cond_a
-    new-instance v1, Lcom/mycompany/app/web/WebViewActivity$593;
+    const/4 v1, 0x1
 
-    .line 179
-    .line 180
-    invoke-direct {v1, p0}, Lcom/mycompany/app/web/WebViewActivity$593;-><init>(Lcom/mycompany/app/web/WebViewActivity;)V
+    invoke-virtual {p0, v1}, Lcom/mycompany/app/web/WebViewActivity;->J8(Z)V
 
-    .line 181
-    .line 182
-    .line 183
-    invoke-virtual {p0, v1}, Lcom/mycompany/app/main/MainActivity;->m0(Ljava/lang/Runnable;)V
+    goto :goto_4
 
-    .line 184
-    .line 185
     .line 186
     :cond_b
     :goto_4

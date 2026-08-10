@@ -49,107 +49,11 @@
 
     .line 8
     :cond_0
-    const/4 v1, 0x0
+    const-string v1, "(function(){try{Object.defineProperty(document,'hidden',{configurable:true,get:function(){return false;}});Object.defineProperty(document,'visibilityState',{configurable:true,get:function(){return 'visible';}});}catch(e){}var ele=null;var eles=document.querySelectorAll('video,audio');if(eles&&eles.length>0){if(eles.length==1){ele=eles[0];}else{for(var i=0;i<eles.length;i++){if(!eles[i].paused&&eles[i].duration){ele=eles[i];break;}}if(!ele){ele=eles[0];}}}if(ele&&ele.paused){try{var p=ele.play();if(p&&p.catch){p.catch(function(){});}}catch(e){}}if(ele){android.onVideoAddListener(ele.src,false,true);function myVideoPlaying(evt){var src=null;var el=evt.target||evt.srcElement;if(el){src=el.src;}android.onVideoPaused(src,false);}function myVideoPaused(evt){var src=null;var el=evt.target||evt.srcElement;if(el){src=el.src;}android.onVideoPaused(src,true);}ele.addEventListener('playing',myVideoPlaying);ele.addEventListener('pause',myVideoPaused);}else{android.onVideoAddListener(null,false,false);}if(!window.sb_bp){window.sb_bp=1;document.addEventListener('visibilitychange',function(e){try{e.stopImmediatePropagation();}catch(x){}var v=document.querySelector('video,audio');if(v&&v.paused){var p2=v.play();if(p2&&p2.catch){p2.catch(function(){});}}},true);}})();"
 
-    .line 9
-    invoke-static {v1}, Lcom/mycompany/app/main/MainUtil;->X(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object v1
-
-    .line 13
-    const-string v2, "if(ele&&!ele.paused){android.onVideoAddListener(ele.src,false,true);"
-
-    .line 14
-    .line 15
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    const-string v2, "function myVideoPlaying(evt){var src=null;var ele=evt.target||evt.srcElement;if(ele){src=ele.src;}android.onVideoPaused(src,false);}"
-
-    .line 19
-    .line 20
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    const-string v2, "function myVideoPaused(evt){var src=null;var ele=evt.target||evt.srcElement;if(ele){src=ele.src;}android.onVideoPaused(src,true);}"
-
-    .line 24
-    .line 25
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    const-string v2, "ele.addEventListener(\"playing\",myVideoPlaying);"
-
-    .line 29
-    .line 30
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 31
-    .line 32
-    .line 33
-    const-string v2, "ele.addEventListener(\"pause\",myVideoPaused);}"
-
-    .line 34
-    .line 35
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 36
-    .line 37
-    .line 38
-    const-string v2, "else{android.onVideoAddListener(null,false,false);}"
-
-    .line 39
-    .line 40
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 41
-    .line 42
-    .line 43
-    const/4 v2, 0x0
-
-    .line 44
-    const-string v3, "(function(){"
-
-    .line 45
-    .line 46
-    invoke-virtual {v1, v2, v3}, Ljava/lang/StringBuilder;->insert(ILjava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 47
-    .line 48
-    .line 49
-    const-string v2, "})();"
-
-    .line 50
-    .line 51
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 52
-    .line 53
-    .line 54
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 55
-    .line 56
-    .line 57
-    move-result-object v1
-
-    .line 58
     const/4 v2, 0x1
 
-    .line 59
     invoke-static {v0, v1, v2}, Lcom/mycompany/app/main/MainUtil;->I(Landroid/webkit/WebView;Ljava/lang/String;Z)V
 
-    .line 60
-    .line 61
-    .line 62
     return-void
 .end method

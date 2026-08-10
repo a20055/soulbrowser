@@ -9248,6 +9248,13 @@
 
     .line 12
     :cond_1
+    iget-boolean v0, p0, Lcom/mycompany/app/web/WebNestView;->f1:Z
+
+    if-eqz v0, :cond_1_pause
+
+    return-void
+
+    :cond_1_pause
     const/4 v0, 0x0
 
     .line 13

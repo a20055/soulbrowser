@@ -91,11 +91,6 @@ public class SettingMedia extends SettingActivity {
             r.c();
             z = true;
         }
-        if (PrefZone.G) {
-            PrefZone.G = false;
-            PrefSet.j(context, 15, "mBackPlay");
-            z = true;
-        }
         if (PrefZone.r != 3) {
             PrefZone.r = 3;
             PrefSet.j(context, 15, "mYouPos");
@@ -171,7 +166,6 @@ public class SettingMedia extends SettingActivity {
         arrayList.add(new SettingListAdapter.SettingItem(4, 0, str, false, 2));
         arrayList.add(new SettingListAdapter.SettingItem(5, false));
         arrayList.add(new SettingListAdapter.SettingItem(6, R.string.back_play, R.string.not_support_site, 1, PrefZone.G, true));
-        arrayList.add(new SettingListAdapter.SettingItem(7, R.string.back_play_info, (String) null, true, 2));
         arrayList.add(new SettingListAdapter.SettingItem(8, false));
         arrayList.add(new SettingListAdapter.SettingItem(9, 0, "YouTube", i4, false));
         arrayList.add(new SettingListAdapter.SettingItem(10, R.string.youtube_manager, iArr[PrefZone.r], i3, 1));
