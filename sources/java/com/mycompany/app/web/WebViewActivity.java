@@ -11231,7 +11231,7 @@ public class WebViewActivity extends MainActivity {
                     webViewActivity2.G9 = z4;
                     boolean z6 = webViewActivity2.C9;
                     if (z6 && z6 && webViewActivity2.I2 != null) {
-                        if (!z5 && !TextUtils.isEmpty(webViewActivity2.B8) && (webViewActivity2.B8.endsWith("youtube.com") || webViewActivity2.B8.endsWith("youtu.be") || webViewActivity2.B8.endsWith("soundcloud.com") || webViewActivity2.B8.endsWith("promodj.com") || webViewActivity2.B8.endsWith("radiorecord.ru"))) {
+                        if (!z5 && !TextUtils.isEmpty(webViewActivity2.B8) && (webViewActivity2.B8.endsWith("soundcloud.com") || webViewActivity2.B8.endsWith("promodj.com") || webViewActivity2.B8.endsWith("radiorecord.ru"))) {
                             z3 = true;
                         } else {
                             z3 = z5;

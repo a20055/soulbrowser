@@ -97087,6 +97087,14 @@
 
     .line 145
     :cond_7
+    iget-object v3, p0, Lcom/mycompany/app/web/WebViewActivity;->i1:Landroid/content/Context;
+
+    invoke-static {v3}, Lcom/mycompany/app/main/MainUtil;->S5(Landroid/content/Context;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_7_flags
+
     iget-object v3, p0, Lcom/mycompany/app/web/WebViewActivity;->I2:Lcom/mycompany/app/web/WebNestView;
 
     if-eqz v3, :cond_7_flags
@@ -97095,7 +97103,7 @@
 
     invoke-virtual {v3, v4}, Lcom/mycompany/app/web/WebNestView;->setBackPlay(Z)V
 
-    const-string v5, "(function(){try{Object.defineProperty(document,'hidden',{configurable:true,get:function(){return false;}});Object.defineProperty(document,'visibilityState',{configurable:true,get:function(){return 'visible';}});}catch(e){}if(!window.sb_bp){window.sb_bp=1;document.addEventListener('visibilitychange',function(e){try{e.stopImmediatePropagation();}catch(x){}var v=document.querySelector('video,audio');if(v&&v.paused){var p=v.play();if(p&&p.catch){p.catch(function(){});}}},true);}var v=document.querySelector('video,audio');if(v&&v.paused){var p=v.play();if(p&&p.catch){p.catch(function(){});}}})();"
+    const-string v5, "(function(){try{Object.defineProperty(document,'hidden',{configurable:true,get:function(){return false;}});Object.defineProperty(document,'visibilityState',{configurable:true,get:function(){return 'visible';}});}catch(e){}if(!window.sb_bp){window.sb_bp=1;document.addEventListener('visibilitychange',function(e){try{e.stopImmediatePropagation();}catch(x){}},true);}})();"
 
     invoke-static {v3, v5, v4}, Lcom/mycompany/app/main/MainUtil;->I(Landroid/webkit/WebView;Ljava/lang/String;Z)V
 
@@ -97159,9 +97167,29 @@
 
     .line 178
     :cond_a
+    iget-object v1, p0, Lcom/mycompany/app/web/WebViewActivity;->i1:Landroid/content/Context;
+
+    invoke-static {v1}, Lcom/mycompany/app/main/MainUtil;->S5(Landroid/content/Context;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_a_pause
+
     const/4 v1, 0x1
 
     invoke-virtual {p0, v1}, Lcom/mycompany/app/web/WebViewActivity;->J8(Z)V
+
+    goto :goto_4
+
+    :cond_a_pause
+    iget-object v1, p0, Lcom/mycompany/app/web/WebViewActivity;->I2:Lcom/mycompany/app/web/WebNestView;
+
+    if-eqz v1, :cond_a_j8
+
+    invoke-virtual {v1, v0}, Lcom/mycompany/app/web/WebNestView;->setBackPlay(Z)V
+
+    :cond_a_j8
+    invoke-virtual {p0, v0}, Lcom/mycompany/app/web/WebViewActivity;->J8(Z)V
 
     goto :goto_4
 
