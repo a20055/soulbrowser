@@ -4051,6 +4051,11 @@ public class WebViewActivity extends MainActivity {
                                 }
                             }
                         }
+                        if (!MainUtil.isUiForeground(webViewActivity2)) {
+                            MainUtil.quietKillProcess();
+                            webViewActivity2.Jc = false;
+                            return;
+                        }
                         MainUtil.c7(webViewActivity2, null, webViewActivity2.U1);
                         webViewActivity2.Jc = false;
                     }

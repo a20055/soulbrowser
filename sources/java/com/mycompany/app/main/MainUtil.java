@@ -1604,6 +1604,10 @@ public class MainUtil {
                 }
             }
             if (!z && context != null) {
+                if (!isUiForeground(context)) {
+                    quietKillProcess();
+                    return;
+                }
                 MainApp.J(context, new Runnable() { // from class: com.mycompany.app.main.MainUtil.19
                     @Override // java.lang.Runnable
                     public final void run() {
@@ -6972,11 +6976,66 @@ public class MainUtil {
         return b6(indexOf, str);
     }
 
+    public static boolean isUiForeground(Context context) {
+        if (context == null) {
+            return false;
+        }
+        try {
+            ActivityManager.RunningAppProcessInfo info = new ActivityManager.RunningAppProcessInfo();
+            ActivityManager.getMyMemoryState(info);
+            if (info.importance > ActivityManager.RunningAppProcessInfo.IMPORTANCE_VISIBLE) {
+                return false;
+            }
+            if (!ProcessLifecycleOwner.m.getLifecycle().b().a(Lifecycle.State.i)) {
+                return false;
+            }
+            if (context instanceof LifecycleOwner) {
+                if (!((LifecycleOwner) context).getLifecycle().b().a(Lifecycle.State.i)) {
+                    return false;
+                }
+                if (context instanceof Activity) {
+                    Activity activity = (Activity) context;
+                    if (activity.isFinishing()) {
+                        return false;
+                    }
+                    if (Build.VERSION.SDK_INT >= 17 && activity.isDestroyed()) {
+                        return false;
+                    }
+                }
+                return true;
+            }
+            MainApp p = MainApp.p(context);
+            return p != null && p.o > 0;
+        } catch (Exception | NoSuchMethodError | NoClassDefFoundError unused) {
+            return false;
+        }
+    }
+
+    public static void quietKillProcess() {
+        MainApp.P1 = true;
+        MainApp.Q1 = true;
+        try {
+            Process.killProcess(Process.myPid());
+        } catch (Exception unused) {
+        }
+        try {
+            System.exit(0);
+        } catch (Exception unused2) {
+        }
+    }
+
     public static void c7(Context context, String str, boolean z) {
         Intent makeRestartActivityTask;
         if (!MainApp.P1) {
             MainApp.P1 = true;
             K(context, true, true);
+            // Never bring Soul to the front after a background WebView renderer death.
+            // The old path started MainSwitchBlack with NEW_TASK|CLEAR_TASK then
+            // System.exit, which races shade dismiss / BAL and steals focus.
+            if (!isUiForeground(context)) {
+                quietKillProcess();
+                return;
+            }
             try {
                 if (k5(z)) {
                     makeRestartActivityTask = new Intent(context, (Class<?>) MainSwitchBlack.class);

@@ -43,6 +43,19 @@
 
     .line 4
     .line 5
+    invoke-static {v2}, Lcom/mycompany/app/main/MainUtil;->isUiForeground(Landroid/content/Context;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_fg
+
+    invoke-static {}, Lcom/mycompany/app/main/MainUtil;->quietKillProcess()V
+
+    return-void
+
+    :cond_fg
+    const/4 v0, 0x0
+
     invoke-static {v2, v0, v1}, Lcom/mycompany/app/main/MainUtil;->c7(Landroid/content/Context;Ljava/lang/String;Z)V
 
     .line 6

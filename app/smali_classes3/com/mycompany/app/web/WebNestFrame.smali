@@ -3851,6 +3851,22 @@
     .line 27
     .line 28
     :cond_1
+    # OOM / non-crash renderer death: never trampoline while backgrounded.
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object p1
+
+    invoke-static {p1}, Lcom/mycompany/app/main/MainUtil;->isUiForeground(Landroid/content/Context;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_fg_oom
+
+    invoke-static {}, Lcom/mycompany/app/main/MainUtil;->quietKillProcess()V
+
+    return-void
+
+    :cond_fg_oom
     iget-object p1, p0, Lcom/mycompany/app/web/WebNestFrame;->h:Lcom/mycompany/app/web/WebNestFrame$WebFrameListener;
 
     .line 29

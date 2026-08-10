@@ -3727,6 +3727,17 @@
 
     .line 44
     :cond_4
+    invoke-static {v0}, Lcom/mycompany/app/main/MainUtil;->isUiForeground(Landroid/content/Context;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_fg_oom
+
+    invoke-static {}, Lcom/mycompany/app/main/MainUtil;->quietKillProcess()V
+
+    return-void
+
+    :cond_fg_oom
     new-instance p0, Lcom/mycompany/app/main/MainUtil$19;
 
     .line 45
@@ -35045,6 +35056,192 @@
     return p0
 .end method
 
+# True only when the user is actually interacting with Soul.
+# Fail closed: process importance, ProcessLifecycleOwner, and (if Activity)
+# lifecycle must all indicate a visible/resumed UI. MainApp.o alone was not
+# enough - background renderer OOM recovery still stole focus via c7.
+.method public static isUiForeground(Landroid/content/Context;)Z
+    .locals 4
+
+    const/4 v0, 0x0
+
+    if-nez p0, :cond_has_ctx
+
+    return v0
+
+    :cond_has_ctx
+    :try_start_all
+    new-instance v1, Landroid/app/ActivityManager$RunningAppProcessInfo;
+
+    invoke-direct {v1}, Landroid/app/ActivityManager$RunningAppProcessInfo;-><init>()V
+
+    invoke-static {v1}, Landroid/app/ActivityManager;->getMyMemoryState(Landroid/app/ActivityManager$RunningAppProcessInfo;)V
+
+    iget v1, v1, Landroid/app/ActivityManager$RunningAppProcessInfo;->importance:I
+
+    # IMPORTANCE_VISIBLE = 200; anything weaker means we are not UI-foreground
+    const/16 v2, 0xc8
+
+    if-le v1, v2, :cond_importance_ok
+
+    return v0
+
+    :cond_importance_ok
+    sget-object v1, Landroidx/lifecycle/ProcessLifecycleOwner;->m:Landroidx/lifecycle/ProcessLifecycleOwner;
+
+    invoke-virtual {v1}, Landroidx/lifecycle/ProcessLifecycleOwner;->getLifecycle()Landroidx/lifecycle/Lifecycle;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroidx/lifecycle/Lifecycle;->b()Landroidx/lifecycle/Lifecycle$State;
+
+    move-result-object v1
+
+    sget-object v2, Landroidx/lifecycle/Lifecycle$State;->i:Landroidx/lifecycle/Lifecycle$State;
+
+    invoke-virtual {v1, v2}, Landroidx/lifecycle/Lifecycle$State;->a(Landroidx/lifecycle/Lifecycle$State;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_process_resumed
+
+    return v0
+
+    :cond_process_resumed
+    instance-of v1, p0, Landroidx/lifecycle/LifecycleOwner;
+
+    if-nez v1, :cond_lifecycle_owner
+
+    # Non-activity context: still require started-activity count
+    invoke-static {p0}, Lcom/mycompany/app/main/MainApp;->p(Landroid/content/Context;)Lcom/mycompany/app/main/MainApp;
+
+    move-result-object p0
+
+    if-nez p0, :cond_app
+
+    return v0
+
+    :cond_app
+    iget p0, p0, Lcom/mycompany/app/main/MainApp;->o:I
+
+    if-lez p0, :cond_started_count
+
+    return v0
+
+    :cond_started_count
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_lifecycle_owner
+    move-object v1, p0
+
+    check-cast v1, Landroidx/lifecycle/LifecycleOwner;
+
+    invoke-interface {v1}, Landroidx/lifecycle/LifecycleOwner;->getLifecycle()Landroidx/lifecycle/Lifecycle;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroidx/lifecycle/Lifecycle;->b()Landroidx/lifecycle/Lifecycle$State;
+
+    move-result-object v1
+
+    sget-object v2, Landroidx/lifecycle/Lifecycle$State;->i:Landroidx/lifecycle/Lifecycle$State;
+
+    invoke-virtual {v1, v2}, Landroidx/lifecycle/Lifecycle$State;->a(Landroidx/lifecycle/Lifecycle$State;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_activity_resumed
+
+    return v0
+
+    :cond_activity_resumed
+    instance-of v1, p0, Landroid/app/Activity;
+
+    if-nez v1, :cond_is_activity
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_is_activity
+    check-cast p0, Landroid/app/Activity;
+
+    invoke-virtual {p0}, Landroid/app/Activity;->isFinishing()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_not_finishing
+
+    return v0
+
+    :cond_not_finishing
+    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v2, 0x11
+
+    if-ge v1, v2, :cond_check_destroyed
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_check_destroyed
+    invoke-virtual {p0}, Landroid/app/Activity;->isDestroyed()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_alive
+
+    return v0
+
+    :cond_alive
+    const/4 v0, 0x1
+    :try_end_all
+    .catch Ljava/lang/Exception; {:try_start_all .. :try_end_all} :catch_all
+    .catch Ljava/lang/NoSuchMethodError; {:try_start_all .. :try_end_all} :catch_all
+    .catch Ljava/lang/NoClassDefFoundError; {:try_start_all .. :try_end_all} :catch_all
+
+    return v0
+
+    :catch_all
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+# Kill the process without launching any Activity trampoline.
+.method public static quietKillProcess()V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    sput-boolean v0, Lcom/mycompany/app/main/MainApp;->P1:Z
+
+    sput-boolean v0, Lcom/mycompany/app/main/MainApp;->Q1:Z
+
+    :try_start_0
+    invoke-static {}, Landroid/os/Process;->myPid()I
+
+    move-result v0
+
+    invoke-static {v0}, Landroid/os/Process;->killProcess(I)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    const/4 v0, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Ljava/lang/System;->exit(I)V
+    :try_end_1
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
+
+    :catch_1
+    return-void
+.end method
+
 .method public static c7(Landroid/content/Context;Ljava/lang/String;Z)V
     .locals 3
 
@@ -35074,6 +35271,20 @@
     .line 11
     .line 12
     .line 13
+    # If we are not the user's foreground app, never start MainSwitchBlack /
+    # makeRestartActivityTask - that is what pulls Soul to the front after a
+    # background WebView renderer OOM. Quietly kill instead.
+    invoke-static {p0}, Lcom/mycompany/app/main/MainUtil;->isUiForeground(Landroid/content/Context;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_fg_restart
+
+    invoke-static {}, Lcom/mycompany/app/main/MainUtil;->quietKillProcess()V
+
+    return-void
+
+    :cond_fg_restart
     const/4 v1, 0x0
 
     .line 14

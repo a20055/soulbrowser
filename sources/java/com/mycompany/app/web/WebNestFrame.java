@@ -982,6 +982,10 @@ public class WebNestFrame extends FrameLayout {
                     p.e(1);
                     p.e(0);
                 }
+                if (!MainUtil.isUiForeground(getContext())) {
+                    MainUtil.quietKillProcess();
+                    return;
+                }
                 WebFrameListener webFrameListener = this.h;
                 if (webFrameListener != null) {
                     webFrameListener.d();

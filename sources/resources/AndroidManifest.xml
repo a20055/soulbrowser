@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    android:versionCode="485"
-    android:versionName="1.4.85"
+    android:versionCode="2000002"
+    android:versionName="2.0.0-testing.2"
     android:compileSdkVersion="36"
     android:compileSdkVersionCodename="16"
     android:requiredSplitTypes="base__abi,base__density"

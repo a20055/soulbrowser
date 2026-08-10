@@ -138,6 +138,19 @@
 
     .line 48
     .line 49
+    invoke-static {v0}, Lcom/mycompany/app/main/MainUtil;->isUiForeground(Landroid/content/Context;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_fg_restart
+
+    invoke-static {}, Lcom/mycompany/app/main/MainUtil;->quietKillProcess()V
+
+    iput-boolean v1, v0, Lcom/mycompany/app/web/WebViewActivity;->Jc:Z
+
+    return-void
+
+    :cond_fg_restart
     invoke-static {v0, v1, v2}, Lcom/mycompany/app/main/MainUtil;->c7(Landroid/content/Context;Ljava/lang/String;Z)V
 
     .line 50

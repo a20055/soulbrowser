@@ -45,6 +45,17 @@
     move-result-object v0
 
     .line 7
+    invoke-static {v0}, Lcom/mycompany/app/main/MainUtil;->isUiForeground(Landroid/content/Context;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_fg
+
+    invoke-static {}, Lcom/mycompany/app/main/MainUtil;->quietKillProcess()V
+
+    return-void
+
+    :cond_fg
     const/4 v1, 0x0
 
     .line 8
