@@ -7677,10 +7677,7 @@ public class MainUtil {
 
     public static boolean e6(String str) {
         int c2 = MainUrl.c(str);
-        if (c2 < 6 || !str.startsWith(".user.js", c2 - 5) || !URLUtil.isNetworkUrl(str)) {
-            return false;
-        }
-        return !str.startsWith("https://github.com/");
+        return c2 >= 6 && str.startsWith(".user.js", c2 - 5) && URLUtil.isNetworkUrl(str);
     }
 
     public static String e7(String str) {

@@ -105788,7 +105788,7 @@
 .end method
 
 .method public final u2(Ljava/lang/String;)Z
-    .locals 2
+    .locals 3
 
     .line 1
     invoke-static {p1}, Lcom/mycompany/app/main/MainUtil;->e6(Ljava/lang/String;)Z
@@ -105858,24 +105858,102 @@
 
     .line 29
     :cond_3
-    iput-object p1, p0, Lcom/mycompany/app/web/WebViewActivity;->Nh:Ljava/lang/String;
+    iget-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->I2:Lcom/mycompany/app/web/WebNestView;
 
     .line 30
     .line 31
-    new-instance p1, Lcom/mycompany/app/web/WebViewActivity$214;
+    if-eqz v0, :cond_5
 
     .line 32
     .line 33
-    invoke-direct {p1, p0}, Lcom/mycompany/app/web/WebViewActivity$214;-><init>(Lcom/mycompany/app/web/WebViewActivity;)V
+    iget-object v2, p0, Lcom/mycompany/app/web/WebViewActivity;->A8:Ljava/lang/String;
 
     .line 34
     .line 35
-    .line 36
-    invoke-virtual {p0, p1}, Lcom/mycompany/app/main/MainActivity;->m0(Ljava/lang/Runnable;)V
+    invoke-virtual {p1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
+    .line 36
     .line 37
     .line 38
+    move-result v2
+
     .line 39
+    if-nez v2, :cond_4
+
+    .line 40
+    .line 41
+    goto :goto_1
+
+    .line 42
+    :cond_4
+    iput-object p1, p0, Lcom/mycompany/app/web/WebViewActivity;->Nh:Ljava/lang/String;
+
+    .line 43
+    .line 44
+    new-instance p1, Lcom/mycompany/app/web/WebViewActivity$682;
+
+    .line 45
+    .line 46
+    invoke-direct {p1, p0}, Lcom/mycompany/app/web/WebViewActivity$682;-><init>(Lcom/mycompany/app/web/WebViewActivity;)V
+
+    .line 47
+    .line 48
+    .line 49
+    const-string v2, "(function(){try{var b=document.body;if(!b)return false;var ct=(document.contentType||\'\').toLowerCase();var pre=null;if(b.children.length===1&&b.children[0].tagName===\'PRE\'){pre=b.children[0];}if(!pre&&ct.indexOf(\'html\')>=0)return false;var t=pre?(pre.innerText||pre.textContent||\'\'):(b.innerText||b.textContent||\'\');return t.indexOf(\'==UserScript==\')>=0;}catch(e){return false;}})();"
+
+    .line 50
+    .line 51
+    invoke-virtual {v0, v2, p1}, Lcom/mycompany/app/web/WebNestView;->evaluateJavascript(Ljava/lang/String;Landroid/webkit/ValueCallback;)V
+
+    .line 52
+    .line 53
+    .line 54
+    return v1
+
+    .line 55
+    :cond_5
+    :goto_1
+    const-string v0, "https://github.com/"
+
+    .line 56
+    .line 57
+    invoke-virtual {p1, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    .line 58
+    .line 59
+    .line 60
+    move-result v0
+
+    .line 61
+    if-eqz v0, :cond_6
+
+    .line 62
+    .line 63
+    const/4 p1, 0x0
+
+    .line 64
+    return p1
+
+    .line 65
+    :cond_6
+    iput-object p1, p0, Lcom/mycompany/app/web/WebViewActivity;->Nh:Ljava/lang/String;
+
+    .line 66
+    .line 67
+    new-instance p1, Lcom/mycompany/app/web/WebViewActivity$214;
+
+    .line 68
+    .line 69
+    invoke-direct {p1, p0}, Lcom/mycompany/app/web/WebViewActivity$214;-><init>(Lcom/mycompany/app/web/WebViewActivity;)V
+
+    .line 70
+    .line 71
+    .line 72
+    invoke-virtual {p0, p1}, Lcom/mycompany/app/main/MainActivity;->m0(Ljava/lang/Runnable;)V
+
+    .line 73
+    .line 74
+    .line 75
     return v1
 .end method
 

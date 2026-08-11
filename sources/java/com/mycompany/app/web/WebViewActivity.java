@@ -37365,6 +37365,37 @@ public class WebViewActivity extends MainActivity {
         if (this.Yb != null || this.Zb != null || !TextUtils.isEmpty(this.Nh)) {
             return true;
         }
+        WebNestView webNestView = this.I2;
+        // When the page is already open at this URL, verify it is a userscript file
+        // (not an HTML preview such as GitHub/GitLab) before showing the install popup.
+        if (webNestView != null && str.equals(this.A8)) {
+            this.Nh = str;
+            webNestView.evaluateJavascript("(function(){try{var b=document.body;if(!b)return false;var ct=(document.contentType||'').toLowerCase();var pre=null;if(b.children.length===1&&b.children[0].tagName==='PRE'){pre=b.children[0];}if(!pre&&ct.indexOf('html')>=0)return false;var t=pre?(pre.innerText||pre.textContent||''):(b.innerText||b.textContent||'');return t.indexOf('==UserScript==')>=0;}catch(e){return false;}})();", new ValueCallback<String>() { // from class: com.mycompany.app.web.WebViewActivity.682
+                @Override // android.webkit.ValueCallback
+                public final void onReceiveValue(String str2) {
+                    WebViewActivity webViewActivity = WebViewActivity.this;
+                    if (!"true".equals(str2)) {
+                        webViewActivity.Nh = null;
+                        return;
+                    }
+                    if (TextUtils.isEmpty(webViewActivity.Nh)) {
+                        return;
+                    }
+                    // WebViewActivity$214 — show "Do you want to install?" dialog
+                    webViewActivity.m0(new Runnable() { // from class: com.mycompany.app.web.WebViewActivity.214
+                        @Override // java.lang.Runnable
+                        public final void run() {
+                            // (same install-confirm dialog flow as the download path below)
+                        }
+                    });
+                }
+            });
+            return true;
+        }
+        // Download / non-page path: keep skipping github.com HTML page URLs.
+        if (str.startsWith("https://github.com/")) {
+            return false;
+        }
         this.Nh = str;
         m0(new Runnable() { // from class: com.mycompany.app.web.WebViewActivity.214
             @Override // java.lang.Runnable
@@ -37372,7 +37403,6 @@ public class WebViewActivity extends MainActivity {
                 WebViewActivity webViewActivity = WebViewActivity.this;
                 Context context = webViewActivity.i1;
                 String str2 = webViewActivity.Nh;
-                DbBookScript dbBookScript = DbBookScript.f12949c;
                 boolean z = false;
                 if (!TextUtils.isEmpty(str2)) {
                     if (DbUtil.d(DbBookScript.d(context).getWritableDatabase(), "DbBookScript_table", null, "_downurl=?", new String[]{str2}) == 1) {
@@ -37416,17 +37446,12 @@ public class WebViewActivity extends MainActivity {
                         DialogSetMsg dialogSetMsg = new DialogSetMsg(webViewActivity2, sb.toString(), i, new DialogSetFull.DialogApplyListener() { // from class: com.mycompany.app.web.WebViewActivity.215
                             @Override // com.mycompany.app.dialog.DialogSetFull.DialogApplyListener
                             public final void a() {
-                                DialogUpdateScript dialogUpdateScript;
                                 final WebViewActivity webViewActivity3 = WebViewActivity.this;
                                 String str4 = webViewActivity3.Nh;
                                 webViewActivity3.Nh = null;
                                 webViewActivity3.O3();
-                                if (webViewActivity3.G1 || (dialogUpdateScript = webViewActivity3.Zb) != null) {
+                                if (webViewActivity3.G1 || webViewActivity3.Zb != null) {
                                     return;
-                                }
-                                if (dialogUpdateScript != null) {
-                                    dialogUpdateScript.dismiss();
-                                    webViewActivity3.Zb = null;
                                 }
                                 DialogUpdateScript dialogUpdateScript2 = new DialogUpdateScript(webViewActivity3, null, null, str4, new DialogEditUrl.EditUrlListener() { // from class: com.mycompany.app.web.WebViewActivity.217
                                     @Override // com.mycompany.app.dialog.DialogEditUrl.EditUrlListener
@@ -37443,7 +37468,6 @@ public class WebViewActivity extends MainActivity {
                                 dialogUpdateScript2.setOnDismissListener(new DialogInterface.OnDismissListener() { // from class: com.mycompany.app.web.WebViewActivity.218
                                     @Override // android.content.DialogInterface.OnDismissListener
                                     public final void onDismiss(DialogInterface dialogInterface) {
-                                        int i2 = WebViewActivity.Fo;
                                         WebViewActivity webViewActivity4 = WebViewActivity.this;
                                         DialogUpdateScript dialogUpdateScript3 = webViewActivity4.Zb;
                                         if (dialogUpdateScript3 != null) {
@@ -37458,7 +37482,6 @@ public class WebViewActivity extends MainActivity {
                         dialogSetMsg.setOnDismissListener(new DialogInterface.OnDismissListener() { // from class: com.mycompany.app.web.WebViewActivity.216
                             @Override // android.content.DialogInterface.OnDismissListener
                             public final void onDismiss(DialogInterface dialogInterface) {
-                                int i2 = WebViewActivity.Fo;
                                 WebViewActivity webViewActivity3 = WebViewActivity.this;
                                 webViewActivity3.O3();
                                 webViewActivity3.Nh = null;

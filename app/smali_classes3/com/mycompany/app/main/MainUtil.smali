@@ -38757,33 +38757,9 @@
     .line 22
     .line 23
     .line 24
-    move-result v0
-
-    .line 25
-    if-nez v0, :cond_2
-
-    .line 26
-    .line 27
-    return v2
-
-    .line 28
-    :cond_2
-    const-string v0, "https://github.com/"
-
-    .line 29
-    .line 30
-    invoke-virtual {p0, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
-
-    .line 31
-    .line 32
-    .line 33
     move-result p0
 
-    .line 34
-    xor-int/lit8 p0, p0, 0x1
-
-    .line 35
-    .line 36
+    .line 25
     return p0
 .end method
 
