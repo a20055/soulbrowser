@@ -3944,6 +3944,16 @@
     :cond_5
     new-instance v0, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;
 
+    const/16 v1, 0x9
+
+    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->delete_tab:I
+
+    invoke-direct {v0, v1, v2}, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;-><init>(II)V
+
+    invoke-virtual {v5, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    new-instance v0, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;
+
     .line 78
     .line 79
     const/4 v1, 0x3
@@ -4208,7 +4218,7 @@
     :goto_add_edit
     new-instance v0, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;
 
-    const/16 v1, 0x9
+    const/16 v1, 0x64
 
     sget-boolean v2, Lcom/mycompany/app/main/MainApp;->K1:Z
 
@@ -4255,7 +4265,7 @@
 
     invoke-direct {v5}, Ljava/util/ArrayList;-><init>()V
 
-    const/16 v0, 0x9
+    const/16 v0, 0xa
 
     new-array v1, v0, [I
 
@@ -4310,6 +4320,12 @@
     sget v2, Lcom/github/kaki87/soulbrowser/R$string;->open_with:I
 
     const/16 v6, 0x8
+
+    aput v2, v1, v6
+
+    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->delete_tab:I
+
+    const/16 v6, 0x9
 
     aput v2, v1, v6
 

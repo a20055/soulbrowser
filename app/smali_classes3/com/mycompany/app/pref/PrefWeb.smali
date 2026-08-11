@@ -754,7 +754,7 @@
 
     .line 202
     .line 203
-    const/16 v2, 0x1ff
+    const/16 v2, 0x3ff
 
     .line 204
     .line 205
@@ -765,6 +765,13 @@
     .line 208
     move-result p1
 
+    const/16 v2, 0x1ff
+
+    if-ne p1, v2, :cond_tab_menu
+
+    const/16 p1, 0x3ff
+
+    :cond_tab_menu
     .line 209
     sput p1, Lcom/mycompany/app/pref/PrefWeb;->a0:I
 

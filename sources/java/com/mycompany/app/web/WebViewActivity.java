@@ -11846,6 +11846,7 @@ public class WebViewActivity extends MainActivity {
                     }
                     arrayList.add(new MyPopupAdapter.PopMenuItem(2, R.string.delete_all_tab));
                 }
+                arrayList.add(new MyPopupAdapter.PopMenuItem(9, R.string.delete_tab));
                 arrayList.add(new MyPopupAdapter.PopMenuItem(3, R.string.new_url));
                 arrayList.add(new MyPopupAdapter.PopMenuItem(4, R.string.group_url));
                 arrayList.add(new MyPopupAdapter.PopMenuItem(5, R.string.back_url));
@@ -11871,9 +11872,20 @@ public class WebViewActivity extends MainActivity {
                         WebViewActivity webViewActivity2 = WebViewActivity.this;
                         webViewActivity2.e4();
                         int i5 = i2;
-                        if (i3 == 9) {
+                        if (i3 == 100) {
                             D1edit(webViewActivity2, view2);
                             return false;
+                        }
+                        if (i3 == 9) {
+                            webViewActivity2.U4();
+                            if (z) {
+                                webViewActivity2.x9(i5);
+                            } else if (i5 == webViewActivity2.P2) {
+                                webViewActivity2.d6(null, 38);
+                            } else {
+                                webViewActivity2.A2(i5);
+                            }
+                            return true;
                         }
                         if (i3 == 0) {
                             webViewActivity2.U4();
@@ -25029,7 +25041,7 @@ public class WebViewActivity extends MainActivity {
             }
         }
         int i2 = MainApp.K1 ? R.drawable.outline_settings_dark_24 : R.drawable.outline_settings_black_24;
-        arrayList.add(0, new MyPopupAdapter.PopMenuItem(9, i2, ""));
+        arrayList.add(0, new MyPopupAdapter.PopMenuItem(100, i2, ""));
     }
 
     /** Opens the toggle menu for enabling/disabling tab-bar long-press items. */
@@ -25040,9 +25052,9 @@ public class WebViewActivity extends MainActivity {
             return;
         }
         ArrayList arrayList = new ArrayList();
-        int[] iArr = {R.string.group_other_tab, R.string.delete_other_tab, R.string.delete_all_tab, R.string.new_url, R.string.group_url, R.string.back_url, R.string.copy_url, R.string.share_url, R.string.open_with};
+        int[] iArr = {R.string.group_other_tab, R.string.delete_other_tab, R.string.delete_all_tab, R.string.new_url, R.string.group_url, R.string.back_url, R.string.copy_url, R.string.share_url, R.string.open_with, R.string.delete_tab};
         int i2 = PrefWeb.a0;
-        for (int i3 = 0; i3 < 9; i3++) {
+        for (int i3 = 0; i3 < 10; i3++) {
             i = iArr[i3];
             if ((i2 & (1 << i3)) != 0) {
                 z = true;
@@ -25066,7 +25078,7 @@ public class WebViewActivity extends MainActivity {
             public final boolean b(View view2, int i4) {
                 WebViewActivity webViewActivity2 = WebViewActivity.this;
                 MyPopupMenu myPopupMenu2 = webViewActivity2.aA;
-                if (i4 < 0 || i4 >= 9 || myPopupMenu2 == null) {
+                if (i4 < 0 || i4 >= 10 || myPopupMenu2 == null) {
                     return true;
                 }
                 boolean z2 = !myPopupMenu2.d(i4);
