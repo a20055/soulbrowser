@@ -126,6 +126,12 @@
 .end method
 
 .method public static a(Lcom/mycompany/app/view/MyAdNative;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public static a_disabled(Lcom/mycompany/app/view/MyAdNative;)V
     .locals 4
 
     .line 1
@@ -2457,6 +2463,14 @@
 .end method
 
 .method public final p()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final p_disabled()Z
     .locals 9
 
     .line 1

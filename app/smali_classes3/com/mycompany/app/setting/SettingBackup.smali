@@ -280,124 +280,6 @@
     .line 71
     .line 72
     .line 73
-    new-instance v2, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
-
-    .line 74
-    .line 75
-    const/4 v3, 0x4
-
-    .line 76
-    invoke-direct {v2, v3, v0}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IZ)V
-
-    .line 77
-    .line 78
-    .line 79
-    invoke-virtual {v8, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 80
-    .line 81
-    .line 82
-    new-instance v2, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
-
-    .line 83
-    .line 84
-    iget v3, p0, Lcom/mycompany/app/setting/SettingBackup;->j2:I
-
-    .line 85
-    .line 86
-    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
-
-    .line 87
-    .line 88
-    .line 89
-    const/16 v4, 0x16
-
-    .line 90
-    .line 91
-    iput v4, v2, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;->a:I
-
-    .line 92
-    .line 93
-    const/4 v4, 0x5
-
-    .line 94
-    iput v4, v2, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;->b:I
-
-    .line 95
-    .line 96
-    const-string v4, "Google Drive"
-
-    .line 97
-    .line 98
-    iput-object v4, v2, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;->d:Ljava/lang/String;
-
-    .line 99
-    .line 100
-    iput v1, v2, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;->e:I
-
-    .line 101
-    .line 102
-    iput v3, v2, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;->z:I
-
-    .line 103
-    .line 104
-    invoke-virtual {v8, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 105
-    .line 106
-    .line 107
-    new-instance v9, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
-
-    .line 108
-    .line 109
-    sget v11, Lcom/github/kaki87/soulbrowser/R$string;->backup_import:I
-
-    .line 110
-    .line 111
-    const/4 v10, 0x6
-
-    .line 112
-    invoke-direct/range {v9 .. v14}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIIII)V
-
-    .line 113
-    .line 114
-    .line 115
-    invoke-virtual {v8, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 116
-    .line 117
-    .line 118
-    new-instance v1, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
-
-    .line 119
-    .line 120
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->backup_export:I
-
-    .line 121
-    .line 122
-    const/4 v6, 0x2
-
-    .line 123
-    const/4 v2, 0x7
-
-    .line 124
-    const/4 v4, 0x0
-
-    .line 125
-    invoke-direct/range {v1 .. v6}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIIII)V
-
-    .line 126
-    .line 127
-    .line 128
-    const/16 v2, 0x8
-
-    .line 129
-    .line 130
-    invoke-static {v8, v1, v2, v0}, Lcom/mycompany/app/dialog/a;->u(Ljava/util/ArrayList;Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;IZ)V
-
-    .line 131
-    .line 132
-    .line 133
     return-object v8
 .end method
 
@@ -519,6 +401,12 @@
 .end method
 
 .method public final S0(I)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final S0_disabled(I)V
     .locals 4
 
     .line 1
@@ -1091,6 +979,12 @@
 .end method
 
 .method public final W0()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final W0_disabled()V
     .locals 3
 
     .line 1

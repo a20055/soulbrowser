@@ -30,6 +30,12 @@
 
 # virtual methods
 .method public final run()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final run_disabled()V
     .locals 5
 
     .line 1

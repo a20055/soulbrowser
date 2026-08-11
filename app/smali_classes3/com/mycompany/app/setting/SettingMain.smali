@@ -1184,75 +1184,6 @@
     .line 566
     invoke-direct {v9}, Ljava/util/ArrayList;-><init>()V
 
-    .line 567
-    .line 568
-    .line 569
-    new-instance v0, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
-
-    .line 570
-    .line 571
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->remove_ads:I
-
-    .line 572
-    .line 573
-    const/4 v2, 0x6
-
-    .line 574
-    const/4 v3, 0x1
-
-    .line 575
-    invoke-direct/range {v0 .. v6}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(Landroid/content/Context;IIIILjava/lang/String;)V
-
-    .line 576
-    .line 577
-    .line 578
-    invoke-virtual {v9, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 579
-    .line 580
-    .line 581
-    new-instance v0, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
-
-    .line 582
-    .line 583
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->donate_1:I
-
-    .line 584
-    .line 585
-    const/4 v3, 0x6
-
-    .line 586
-    invoke-direct/range {v0 .. v6}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(Landroid/content/Context;IIIILjava/lang/String;)V
-
-    .line 587
-    .line 588
-    .line 589
-    invoke-virtual {v9, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 590
-    .line 591
-    .line 592
-    new-instance v0, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
-
-    .line 593
-    .line 594
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->donate_2:I
-
-    .line 595
-    .line 596
-    const/4 v3, 0x7
-
-    .line 597
-    invoke-direct/range {v0 .. v6}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(Landroid/content/Context;IIIILjava/lang/String;)V
-
-    .line 598
-    .line 599
-    .line 600
-    invoke-virtual {v9, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 601
-    .line 602
-    .line 603
     invoke-virtual {v7, v9}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
 
     .line 604
@@ -6092,35 +6023,8 @@
     .line 87
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 88
-    .line 89
-    .line 90
     new-instance v1, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
 
-    .line 91
-    .line 92
-    sget v8, Lcom/github/kaki87/soulbrowser/R$string;->purchase:I
-
-    .line 93
-    .line 94
-    sget v9, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_credit_card_dark_24:I
-
-    .line 95
-    .line 96
-    invoke-direct {v1, v7, v8, v9, v3}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIII)V
-
-    .line 97
-    .line 98
-    .line 99
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 100
-    .line 101
-    .line 102
-    new-instance v1, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
-
-    .line 103
-    .line 104
     sget v7, Lcom/github/kaki87/soulbrowser/R$string;->clean_mode:I
 
     .line 105
@@ -6129,7 +6033,7 @@
 
     .line 107
     .line 108
-    invoke-direct {v1, v6, v7, v8, v2}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIII)V
+    invoke-direct {v1, v6, v7, v8, v3}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIII)V
 
     .line 109
     .line 110
@@ -6871,35 +6775,8 @@
     .line 509
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 510
-    .line 511
-    .line 512
     new-instance v1, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
 
-    .line 513
-    .line 514
-    sget v8, Lcom/github/kaki87/soulbrowser/R$string;->purchase:I
-
-    .line 515
-    .line 516
-    sget v9, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_credit_card_black_24:I
-
-    .line 517
-    .line 518
-    invoke-direct {v1, v7, v8, v9, v3}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIII)V
-
-    .line 519
-    .line 520
-    .line 521
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 522
-    .line 523
-    .line 524
-    new-instance v1, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
-
-    .line 525
-    .line 526
     sget v7, Lcom/github/kaki87/soulbrowser/R$string;->clean_mode:I
 
     .line 527
@@ -6908,7 +6785,7 @@
 
     .line 529
     .line 530
-    invoke-direct {v1, v6, v7, v8, v2}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIII)V
+    invoke-direct {v1, v6, v7, v8, v3}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIII)V
 
     .line 531
     .line 532

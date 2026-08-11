@@ -32,6 +32,18 @@
 .method public final run()V
     .locals 2
 
+    iget-object v0, p0, Lcom/mycompany/app/web/WebViewActivity$520;->c:Lcom/mycompany/app/web/WebViewActivity;
+
+    const/4 v1, 0x0
+
+    iput-boolean v1, v0, Lcom/mycompany/app/web/WebViewActivity;->b2:Z
+
+    return-void
+.end method
+
+.method public final run_disabled()V
+    .locals 2
+
     .line 1
     iget-object v0, p0, Lcom/mycompany/app/web/WebViewActivity$520;->c:Lcom/mycompany/app/web/WebViewActivity;
 

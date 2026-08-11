@@ -95,6 +95,8 @@
     .line 11
     iput p3, p0, Lcom/mycompany/app/help/PayHelper;->e:I
 
+    return-void
+
     .line 12
     .line 13
     sget-object v0, Lcom/mycompany/app/db/book/DbBookPay;->c:Lcom/mycompany/app/db/book/DbBookPay;
@@ -1768,10 +1770,13 @@
 .end method
 
 .method public final g(Z)V
-    .locals 3
+    .locals 0
 
-    .line 1
-    iget-object v0, p0, Lcom/mycompany/app/help/PayHelper;->b:Lcom/android/billingclient/api/BillingClient;
+    return-void
+.end method
+
+.method public final g_disabled(Z)V
+    .locals 3
 
     .line 2
     .line 3
@@ -1923,6 +1928,12 @@
 .end method
 
 .method public final i()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final i_disabled()V
     .locals 4
 
     .line 1

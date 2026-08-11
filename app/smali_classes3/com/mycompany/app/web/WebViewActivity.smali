@@ -18400,6 +18400,12 @@
 .method public static t1(Lcom/mycompany/app/web/WebViewActivity;)V
     .locals 5
 
+    return-void
+.end method
+
+.method public static t1_disabled(Lcom/mycompany/app/web/WebViewActivity;)V
+    .locals 5
+
     .line 1
     sget-boolean v0, Lcom/mycompany/app/pref/PrefSync;->j:Z
 
@@ -19078,6 +19084,12 @@
 .end method
 
 .method public static u1(Lcom/mycompany/app/web/WebViewActivity;Z)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public static u1_disabled(Lcom/mycompany/app/web/WebViewActivity;Z)V
     .locals 10
 
     .line 1
@@ -72308,51 +72320,7 @@
 
     .line 233
     .line 234
-    iget-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->i1:Landroid/content/Context;
-
-    .line 235
-    .line 236
-    new-instance v1, Lcom/mycompany/app/web/WebViewActivity$10;
-
-    .line 237
-    .line 238
-    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
-
-    .line 239
-    .line 240
-    .line 241
-    invoke-static {v0, v1}, Lcom/google/android/gms/security/ProviderInstaller;->b(Landroid/content/Context;Lcom/google/android/gms/security/ProviderInstaller$ProviderInstallListener;)V
-
-    .line 242
-    .line 243
-    .line 244
     :cond_10
-    iget-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->u9:Lcom/mycompany/app/help/PayHelper;
-
-    .line 245
-    .line 246
-    if-eqz v0, :cond_11
-
-    .line 247
-    .line 248
-    goto :goto_5
-
-    .line 249
-    :cond_11
-    new-instance v0, Lcom/mycompany/app/web/WebViewActivity$17;
-
-    .line 250
-    .line 251
-    invoke-direct {v0, p0}, Lcom/mycompany/app/web/WebViewActivity$17;-><init>(Lcom/mycompany/app/web/WebViewActivity;)V
-
-    .line 252
-    .line 253
-    .line 254
-    invoke-virtual {p0, v0}, Lcom/mycompany/app/main/MainActivity;->m0(Ljava/lang/Runnable;)V
-
-    .line 255
-    .line 256
-    .line 257
     :goto_5
     iget-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->Ca:Landroid/view/GestureDetector;
 

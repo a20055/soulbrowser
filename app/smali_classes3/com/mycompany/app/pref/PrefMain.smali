@@ -416,66 +416,20 @@
 
     .line 52
     .line 53
-    const-string p1, "mShowAdsNews"
+    const/4 p1, 0x0
 
-    .line 54
-    .line 55
-    invoke-virtual {p0, p1, v0}, Lcom/mycompany/app/pref/PrefCore;->f(Ljava/lang/String;I)I
-
-    .line 56
-    .line 57
-    .line 58
-    move-result p1
-
-    .line 59
     sput p1, Lcom/mycompany/app/pref/PrefMain;->o:I
 
     .line 60
     .line 61
-    const-string p1, "mShowAdsImage"
-
-    .line 62
-    .line 63
-    invoke-virtual {p0, p1, v0}, Lcom/mycompany/app/pref/PrefCore;->f(Ljava/lang/String;I)I
-
-    .line 64
-    .line 65
-    .line 66
-    move-result p1
-
-    .line 67
     sput p1, Lcom/mycompany/app/pref/PrefMain;->p:I
 
     .line 68
     .line 69
-    const-string p1, "mShowAdsDcLog"
-
-    .line 70
-    .line 71
-    invoke-virtual {p0, p1, v0}, Lcom/mycompany/app/pref/PrefCore;->f(Ljava/lang/String;I)I
-
-    .line 72
-    .line 73
-    .line 74
-    move-result p1
-
-    .line 75
     sput p1, Lcom/mycompany/app/pref/PrefMain;->q:I
 
     .line 76
     .line 77
-    const-string p1, "mShowAdsDcIp"
-
-    .line 78
-    .line 79
-    invoke-virtual {p0, p1, v0}, Lcom/mycompany/app/pref/PrefCore;->f(Ljava/lang/String;I)I
-
-    .line 80
-    .line 81
-    .line 82
-    move-result p1
-
-    .line 83
     sput p1, Lcom/mycompany/app/pref/PrefMain;->r:I
 
     .line 84

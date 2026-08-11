@@ -30,10 +30,13 @@
 
 # virtual methods
 .method public final run()V
-    .locals 4
+    .locals 0
 
-    .line 1
-    sget v0, Lcom/mycompany/app/web/WebViewActivity;->Fo:I
+    return-void
+.end method
+
+.method public final run_disabled()V
+    .locals 4
 
     .line 2
     .line 3
