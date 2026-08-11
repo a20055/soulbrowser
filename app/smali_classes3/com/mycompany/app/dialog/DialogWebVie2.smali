@@ -1083,11 +1083,7 @@
 
     .line 164
     .line 165
-    const-string p0, ".pdf"
-
-    .line 166
-    .line 167
-    invoke-virtual {p2, p0}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+    invoke-static {p2}, Lcom/mycompany/app/web/PdfPreview;->isPdfUrl(Ljava/lang/String;)Z
 
     .line 168
     .line 169

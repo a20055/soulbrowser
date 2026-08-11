@@ -49204,28 +49204,17 @@
 
     .line 9
     :cond_0
-    const-string v0, ".pdf"
+    # Prefer shared detector (strips query/hash before .pdf check).
+    invoke-static {p0}, Lcom/mycompany/app/web/PdfPreview;->isPdfUrl(Ljava/lang/String;)Z
 
-    .line 10
-    .line 11
-    invoke-virtual {p0, v0}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
-
-    .line 12
-    .line 13
-    .line 14
     move-result v0
 
-    .line 15
     if-eqz v0, :cond_1
 
-    .line 16
-    .line 17
     const/4 p0, 0x1
 
-    .line 18
     return p0
 
-    .line 19
     :cond_1
     invoke-static {p0, v1}, Lcom/mycompany/app/main/MainUtil;->U3(Ljava/lang/String;Z)Ljava/lang/String;
 

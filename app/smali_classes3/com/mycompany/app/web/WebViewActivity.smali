@@ -84631,6 +84631,43 @@
 
     .line 159
     :cond_4
+    # Preview PDF in-app instead of forcing the download dialog.
+    iget-object v2, v0, Lcom/mycompany/app/web/WebViewActivity;->ok:Ljava/lang/String;
+
+    iget-object v3, v0, Lcom/mycompany/app/web/WebViewActivity;->qk:Ljava/lang/String;
+
+    invoke-static {v2, v3}, Lcom/mycompany/app/web/PdfPreview;->isPdf(Ljava/lang/String;Ljava/lang/String;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_5
+
+    iget-object v3, v0, Lcom/mycompany/app/web/WebViewActivity;->I2:Lcom/mycompany/app/web/WebNestView;
+
+    const/4 v4, 0x0
+
+    if-eqz v3, :cond_6
+
+    invoke-virtual {v3}, Landroid/webkit/WebView;->getSettings()Landroid/webkit/WebSettings;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_6
+
+    invoke-virtual {v3}, Landroid/webkit/WebSettings;->getUserAgentString()Ljava/lang/String;
+
+    move-result-object v4
+
+    :cond_6
+    new-instance v3, Lcom/mycompany/app/web/WebViewActivity$PdfFallback;
+
+    invoke-direct {v3, v0, v1}, Lcom/mycompany/app/web/WebViewActivity$PdfFallback;-><init>(Lcom/mycompany/app/web/WebViewActivity;Lcom/mycompany/app/view/MyWebCoord;)V
+
+    invoke-static {v0, v2, v4, v3}, Lcom/mycompany/app/web/PdfPreview;->open(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Lcom/mycompany/app/web/PdfPreview$Fallback;)V
+
+    return-void
+
+    :cond_5
     new-instance v2, Lcom/mycompany/app/web/WebViewActivity$358;
 
     .line 160
