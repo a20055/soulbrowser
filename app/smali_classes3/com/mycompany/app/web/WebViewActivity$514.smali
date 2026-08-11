@@ -591,6 +591,10 @@
 
     .line 268
     .line 269
+    invoke-virtual {v1, v10}, Lcom/mycompany/app/web/WebViewActivity;->s3(Z)Ljava/lang/String;
+
+    move-result-object v3
+
     new-instance v2, Lcom/mycompany/app/web/WebViewActivity$562;
 
     .line 270
@@ -600,7 +604,7 @@
     .line 272
     .line 273
     .line 274
-    invoke-direct {v0, v1, v2}, Lcom/mycompany/app/dialog/DialogSetDark;-><init>(Lcom/mycompany/app/main/MainActivity;Lcom/mycompany/app/dialog/DialogSetDark$SetDarkListener;)V
+    invoke-direct {v0, v1, v3, v2}, Lcom/mycompany/app/dialog/DialogSetDark;-><init>(Lcom/mycompany/app/main/MainActivity;Ljava/lang/String;Lcom/mycompany/app/dialog/DialogSetDark$SetDarkListener;)V
 
     .line 275
     .line 276

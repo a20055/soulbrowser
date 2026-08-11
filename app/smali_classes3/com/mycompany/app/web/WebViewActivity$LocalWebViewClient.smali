@@ -770,6 +770,8 @@
 
     .line 11
     :cond_0
+    invoke-virtual {v1, p2}, Lcom/mycompany/app/web/WebNestView;->syncSiteDark(Ljava/lang/String;)V
+
     invoke-static {p3, p1, p2}, Lcom/mycompany/app/web/WebViewActivity;->w0(Lcom/mycompany/app/web/WebViewActivity;Landroid/webkit/WebView;Ljava/lang/String;)V
 
     .line 12

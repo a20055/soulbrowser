@@ -1369,6 +1369,7 @@ Please try again later."</string>
     <string name="web_content">Web content</string>
     <string name="web_edit_hint">Search or type URL</string>
     <string name="web_page">Web page</string>
+    <string name="web_page_dark_info">When set to Light, global web page display cannot be overriden for specific sites.</string>
     <string name="web_stream">(Web streaming)</string>
     <string name="web_title">Web</string>
     <string name="website0">https://developers.google.com/speed/public-dns</string>

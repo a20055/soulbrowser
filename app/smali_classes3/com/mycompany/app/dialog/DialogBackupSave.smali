@@ -119,7 +119,7 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 20
+    .locals 21
 
     .line 1
     const-string v15, "PrefZtwo"
@@ -226,83 +226,87 @@
 
     .line 52
     .line 53
-    const-string v18, "DbBookUser.db"
+    const-string v18, "DbBookTrans.db"
 
     .line 54
     .line 55
-    const-string v19, "DbRecentLang.db"
+    const-string v19, "DbBookUser.db"
 
     .line 56
     .line 57
-    const-string v1, "DbAdsCmd.db"
+    const-string v20, "DbRecentLang.db"
 
     .line 58
     .line 59
-    const-string v2, "DbBookAds.db"
+    const-string v1, "DbAdsCmd.db"
 
     .line 60
     .line 61
-    const-string v3, "DbBookAgent.db"
+    const-string v2, "DbBookAds.db"
 
     .line 62
     .line 63
-    const-string v4, "DbBookBlock.db"
+    const-string v3, "DbBookAgent.db"
 
     .line 64
     .line 65
-    const-string v5, "DbBookDc.db"
+    const-string v4, "DbBookBlock.db"
 
     .line 66
     .line 67
-    const-string v6, "DbBookFilter.db"
+    const-string v5, "DbBookDc.db"
 
     .line 68
     .line 69
-    const-string v7, "DbBookJava.db"
+    const-string v6, "DbBookFilter.db"
 
     .line 70
     .line 71
-    const-string v8, "DbBookLink.db"
+    const-string v7, "DbBookJava.db"
 
     .line 72
     .line 73
-    const-string v9, "DbBookLocale.db"
+    const-string v8, "DbBookLink.db"
 
     .line 74
     .line 75
-    const-string v10, "DbBookMemo.db"
+    const-string v9, "DbBookLocale.db"
 
     .line 76
     .line 77
-    const-string v11, "DbBookOver.db"
+    const-string v10, "DbBookMemo.db"
 
     .line 78
     .line 79
-    const-string v12, "DbBookPop.db"
+    const-string v11, "DbBookOver.db"
 
     .line 80
     .line 81
-    const-string v13, "DbBookRecent.db"
+    const-string v12, "DbBookPop.db"
 
     .line 82
     .line 83
-    const-string v14, "DbBookScript.db"
+    const-string v13, "DbBookRecent.db"
 
     .line 84
     .line 85
-    const-string v15, "DbBookSearch.db"
+    const-string v14, "DbBookScript.db"
 
     .line 86
     .line 87
-    const-string v16, "DbBookTmem.db"
+    const-string v15, "DbBookSearch.db"
 
     .line 88
     .line 89
-    const-string v17, "DbBookTrans.db"
+    const-string v16, "DbBookTheme.db"
 
     .line 90
     .line 91
-    filled-new-array/range {v1 .. v19}, [Ljava/lang/String;
+    const-string v17, "DbBookTmem.db"
+
+    .line 92
+    .line 93
+    filled-new-array/range {v1 .. v20}, [Ljava/lang/String;
 
     .line 92
     .line 93

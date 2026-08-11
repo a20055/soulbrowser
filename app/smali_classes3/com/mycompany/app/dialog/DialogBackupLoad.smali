@@ -3524,6 +3524,42 @@
 
     .line 463
     :cond_2d
+    const-string v1, "DbBookTheme.db"
+
+    invoke-virtual {v1, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_theme_miss
+
+    iget-object p2, p0, Lcom/mycompany/app/dialog/DialogBackupLoad;->h0:Lcom/mycompany/app/view/MyButtonCheck;
+
+    if-eqz p2, :cond_theme_null
+
+    iget-boolean p2, p2, Lcom/mycompany/app/view/MyButtonCheck;->D:Z
+
+    if-nez p2, :cond_theme_ok
+
+    goto :goto_theme_null
+
+    :cond_theme_ok
+    invoke-static {p1}, Lcom/mycompany/app/db/book/DbBookTheme;->a(Landroid/content/Context;)Lcom/mycompany/app/db/book/DbBookTheme;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Landroid/database/sqlite/SQLiteOpenHelper;->getWritableDatabase()Landroid/database/sqlite/SQLiteDatabase;
+
+    move-result-object p1
+
+    const-string p2, "DbBookTheme_table"
+
+    goto/16 :goto_1b
+
+    :cond_theme_null
+    :goto_theme_null
+    return-object v0
+
+    :cond_theme_miss
     const-string v1, "DbBookTmem.db"
 
     .line 464

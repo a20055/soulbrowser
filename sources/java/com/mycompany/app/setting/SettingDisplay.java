@@ -210,7 +210,7 @@ public class SettingDisplay extends SettingActivity {
         ArrayList arrayList = new ArrayList();
         arrayList.add(new SettingListAdapter.SettingItem(0, true));
         arrayList.add(new SettingListAdapter.SettingItem("UI", 1, 1, string2, z2, (String) null));
-        arrayList.add(new SettingListAdapter.SettingItem(2, R.string.web_page, iArr[PrefWeb.L], z2));
+        arrayList.add(new SettingListAdapter.SettingItem(getString(R.string.web_page), 2, 0, getString(iArr[PrefWeb.L]), z2, getString(R.string.web_page_dark_info)));
         arrayList.add(new SettingListAdapter.SettingItem(3, R.string.screen_info_system, 0, 2, PrefWeb.J, true));
         arrayList.add(new SettingListAdapter.SettingItem(4, false));
         arrayList.add(new SettingListAdapter.SettingItem(5, R.string.dark_image, R.string.img_brt_info, 1, PrefWeb.M, true));

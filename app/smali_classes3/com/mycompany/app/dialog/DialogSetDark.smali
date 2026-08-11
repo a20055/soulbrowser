@@ -14,6 +14,10 @@
 # static fields
 .field public static final synthetic y0:I
 
+.field public static final D0:[I
+
+.field public static final E0:[I
+
 
 # instance fields
 .field public a0:Lcom/mycompany/app/main/MainActivity;
@@ -64,10 +68,44 @@
 
 .field public x0:Z
 
+.field public z0:Ljava/lang/String;
+
+.field public A0:I
+
 
 # direct methods
-.method public constructor <init>(Lcom/mycompany/app/main/MainActivity;Lcom/mycompany/app/dialog/DialogSetDark$SetDarkListener;)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 4
+
+    const/4 v0, 0x0
+
+    const/4 v1, 0x1
+
+    const/4 v2, 0x2
+
+    filled-new-array {v0, v1, v2}, [I
+
+    move-result-object v0
+
+    sput-object v0, Lcom/mycompany/app/dialog/DialogSetDark;->D0:[I
+
+    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->theme_light:I
+
+    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->theme_dark:I
+
+    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->default_title:I
+
+    filled-new-array {v0, v1, v2}, [I
+
+    move-result-object v0
+
+    sput-object v0, Lcom/mycompany/app/dialog/DialogSetDark;->E0:[I
+
+    return-void
+.end method
+
+.method public constructor <init>(Lcom/mycompany/app/main/MainActivity;Ljava/lang/String;Lcom/mycompany/app/dialog/DialogSetDark$SetDarkListener;)V
+    .locals 3
 
     .line 1
     invoke-direct {p0, p1}, Lcom/mycompany/app/view/MyDialogBottom;-><init>(Landroid/content/Context;)V
@@ -91,7 +129,15 @@
 
     .line 11
     .line 12
-    iput-object p2, p0, Lcom/mycompany/app/dialog/DialogSetDark;->c0:Lcom/mycompany/app/dialog/DialogSetDark$SetDarkListener;
+    iput-object p3, p0, Lcom/mycompany/app/dialog/DialogSetDark;->c0:Lcom/mycompany/app/dialog/DialogSetDark$SetDarkListener;
+
+    const/4 p3, 0x1
+
+    invoke-static {p2, p3}, Lcom/mycompany/app/main/MainUtil;->I1(Ljava/lang/String;Z)Ljava/lang/String;
+
+    move-result-object p2
+
+    iput-object p2, p0, Lcom/mycompany/app/dialog/DialogSetDark;->z0:Ljava/lang/String;
 
     .line 13
     .line 14
@@ -143,11 +189,36 @@
 
     .line 35
     .line 36
-    sget p1, Lcom/mycompany/app/pref/PrefWeb;->L:I
+    const/4 p1, 0x2
 
+    iget-object v0, p0, Lcom/mycompany/app/dialog/DialogSetDark;->z0:Ljava/lang/String;
+
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_host_default
+
+    iget-object v1, p0, Lcom/mycompany/app/dialog/DialogSetDark;->b0:Landroid/content/Context;
+
+    invoke-static {v1, v0}, Lcom/mycompany/app/db/book/DbBookTheme;->b(Landroid/content/Context;Ljava/lang/String;)I
+
+    move-result v0
+
+    if-gez v0, :cond_host_theme
+
+    goto :goto_host_default
+
+    :cond_host_theme
+    move p1, v0
+
+    :cond_host_default
+    :goto_host_default
     .line 37
     .line 38
     iput p1, p0, Lcom/mycompany/app/dialog/DialogSetDark;->u0:I
+
+    iput p1, p0, Lcom/mycompany/app/dialog/DialogSetDark;->A0:I
 
     .line 39
     .line 40
@@ -342,11 +413,31 @@
 
     .line 49
     .line 50
-    aget v4, v9, v4
+    sget-object v5, Lcom/mycompany/app/dialog/DialogSetDark;->E0:[I
 
+    aget v4, v5, v4
+
+    sget v6, Lcom/mycompany/app/pref/PrefWeb;->L:I
+
+    const/4 v8, 0x1
+
+    if-ne v6, v8, :cond_web_force_dis
+
+    move v6, v7
+
+    goto :cond_web_dis_done
+
+    :cond_web_force_dis
+    const/4 v6, 0x2
+
+    aget v4, v5, v6
+
+    const/4 v6, 0x1
+
+    :cond_web_dis_done
     .line 51
     .line 52
-    invoke-direct {v2, v10, v3, v4, v7}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIIZ)V
+    invoke-direct {v2, v10, v3, v4, v6}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIIZ)V
 
     .line 53
     .line 54
@@ -573,7 +664,7 @@
 .end method
 
 .method public final F(Z)V
-    .locals 4
+    .locals 5
 
     .line 1
     sget-boolean v0, Lcom/mycompany/app/pref/PrefWeb;->J:Z
@@ -603,7 +694,7 @@
 
     .line 13
     .line 14
-    sget v0, Lcom/mycompany/app/pref/PrefWeb;->L:I
+    iget v0, p0, Lcom/mycompany/app/dialog/DialogSetDark;->A0:I
 
     .line 15
     .line 16
@@ -667,11 +758,45 @@
 
     .line 41
     .line 42
+    iget-object v0, p0, Lcom/mycompany/app/dialog/DialogSetDark;->z0:Ljava/lang/String;
+
+    iget v3, p0, Lcom/mycompany/app/dialog/DialogSetDark;->u0:I
+
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_save_site
+
+    const/4 v0, 0x2
+
+    if-ne v3, v0, :cond_save_global_web
+
+    goto :goto_after_web_save
+
+    :cond_save_global_web
+    sput v3, Lcom/mycompany/app/pref/PrefWeb;->L:I
+
+    goto :goto_after_web_save
+
+    :cond_save_site
+    iget-object v1, p0, Lcom/mycompany/app/dialog/DialogSetDark;->b0:Landroid/content/Context;
+
+    const/4 v4, 0x2
+
+    if-ne v3, v4, :cond_upsert_site
+
+    invoke-static {v1, v0}, Lcom/mycompany/app/db/book/DbBookTheme;->d(Landroid/content/Context;Ljava/lang/String;)V
+
+    goto :goto_after_web_save
+
+    :cond_upsert_site
+    invoke-static {v1, v0, v3}, Lcom/mycompany/app/db/book/DbBookTheme;->c(Landroid/content/Context;Ljava/lang/String;I)V
+
+    :goto_after_web_save
     iget v0, p0, Lcom/mycompany/app/dialog/DialogSetDark;->u0:I
 
-    .line 43
-    .line 44
-    sput v0, Lcom/mycompany/app/pref/PrefWeb;->L:I
+    iput v0, p0, Lcom/mycompany/app/dialog/DialogSetDark;->A0:I
 
     .line 45
     .line 46
@@ -729,6 +854,14 @@
     .line 72
     .line 73
     .line 74
+    iget-object v1, p0, Lcom/mycompany/app/dialog/DialogSetDark;->z0:Ljava/lang/String;
+
+    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_skip_theme_web
+
     const-string v1, "mThemeWeb"
 
     .line 75
@@ -739,6 +872,7 @@
     .line 78
     invoke-virtual {v0, v3, v1}, Lcom/mycompany/app/pref/PrefCore;->n(ILjava/lang/String;)V
 
+    :cond_skip_theme_web
     .line 79
     .line 80
     .line 81
@@ -1277,6 +1411,15 @@
 
     .line 6
     :cond_0
+    const/4 v0, 0x1
+
+    if-ne p2, v0, :cond_h_web_ok
+
+    sget v1, Lcom/mycompany/app/pref/PrefWeb;->L:I
+
+    if-ne v1, v0, :goto_3
+
+    :cond_h_web_ok
     iget-object v0, p0, Lcom/mycompany/app/dialog/DialogSetDark;->n0:Lcom/mycompany/app/view/MyPopupMenu;
 
     .line 7
@@ -1352,14 +1495,12 @@
     .line 38
     .line 39
     .line 40
-    sget-object v1, Lcom/mycompany/app/setting/SettingDisplay;->p2:[I
-
-    .line 41
-    .line 42
     const/4 v1, 0x0
 
     .line 43
     move v2, v1
+
+    if-nez p2, :cond_web_popup
 
     .line 44
     :goto_1
@@ -1420,6 +1561,40 @@
     .line 69
     .line 70
     goto :goto_1
+
+    :cond_web_popup
+    :goto_web_1
+    const/4 v3, 0x3
+
+    if-ge v2, v3, :cond_6
+
+    sget-object v3, Lcom/mycompany/app/dialog/DialogSetDark;->D0:[I
+
+    aget v3, v3, v2
+
+    new-instance v4, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;
+
+    sget-object v6, Lcom/mycompany/app/dialog/DialogSetDark;->E0:[I
+
+    aget v6, v6, v3
+
+    if-ne v0, v3, :cond_web_unsel
+
+    const/4 v3, 0x1
+
+    goto :goto_web_2
+
+    :cond_web_unsel
+    move v3, v1
+
+    :goto_web_2
+    invoke-direct {v4, v2, v6, v3}, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;-><init>(IIZ)V
+
+    invoke-virtual {v5, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_web_1
 
     .line 71
     :cond_6

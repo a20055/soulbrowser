@@ -44163,6 +44163,101 @@
     return p0
 .end method
 
+.method public static resolveWebDark(Landroid/content/Context;Ljava/lang/String;)Z
+    .locals 3
+
+    sget-boolean v0, Lcom/mycompany/app/pref/PrefWeb;->J:Z
+
+    const/4 v1, 0x1
+
+    const/4 v2, 0x0
+
+    if-eqz v0, :cond_resolve_site
+
+    if-nez p0, :cond_resolve_sys_ctx
+
+    return v2
+
+    :cond_resolve_sys_ctx
+    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p0
+
+    if-nez p0, :cond_resolve_sys_res
+
+    return v2
+
+    :cond_resolve_sys_res
+    invoke-virtual {p0}, Landroid/content/res/Resources;->getConfiguration()Landroid/content/res/Configuration;
+
+    move-result-object p0
+
+    iget p0, p0, Landroid/content/res/Configuration;->uiMode:I
+
+    and-int/lit8 p0, p0, 0x30
+
+    const/16 p1, 0x20
+
+    if-ne p0, p1, :cond_resolve_sys_light
+
+    return v1
+
+    :cond_resolve_sys_light
+    return v2
+
+    :cond_resolve_site
+    if-eqz p0, :cond_resolve_default
+
+    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_resolve_host
+
+    goto :goto_resolve_default
+
+    :cond_resolve_host
+    invoke-static {p1, v1}, Lcom/mycompany/app/main/MainUtil;->I1(Ljava/lang/String;Z)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_resolve_lookup
+
+    goto :goto_resolve_default
+
+    :cond_resolve_lookup
+    invoke-static {p0, p1}, Lcom/mycompany/app/db/book/DbBookTheme;->b(Landroid/content/Context;Ljava/lang/String;)I
+
+    move-result p0
+
+    if-gez p0, :cond_resolve_site_val
+
+    goto :goto_resolve_default
+
+    :cond_resolve_site_val
+    if-ne p0, v1, :cond_resolve_site_light
+
+    return v1
+
+    :cond_resolve_site_light
+    return v2
+
+    :cond_resolve_default
+    :goto_resolve_default
+    sget p0, Lcom/mycompany/app/pref/PrefWeb;->L:I
+
+    if-ne p0, v1, :cond_resolve_def_light
+
+    return v1
+
+    :cond_resolve_def_light
+    return v2
+.end method
+
 .method public static h6(Landroid/content/Context;Ljava/lang/String;)Z
     .locals 2
 

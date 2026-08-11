@@ -351,7 +351,7 @@
 
     .line 147
     .line 148
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->web_page:I
+    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->web_page:I
 
     .line 149
     .line 150
@@ -359,11 +359,33 @@
 
     .line 151
     .line 152
+    sget-object p2, Lcom/mycompany/app/dialog/DialogSetDark;->E0:[I
+
+    aget v1, p2, p4
+
+    sget p4, Lcom/mycompany/app/pref/PrefWeb;->L:I
+
+    const/4 v3, 0x1
+
+    if-ne p4, v3, :cond_web4_force
+
+    move p4, v7
+
+    move p2, v1
+
+    goto :cond_web4_done
+
+    :cond_web4_force
+    const/4 p4, 0x2
+
     aget p2, p2, p4
 
+    const/4 p4, 0x1
+
+    :cond_web4_done
     .line 153
     .line 154
-    invoke-direct {p3, v0, v1, p2, v7}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIIZ)V
+    invoke-direct {p3, v0, v2, p2, p4}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIIZ)V
 
     .line 155
     .line 156

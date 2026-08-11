@@ -8713,7 +8713,7 @@
 .end method
 
 .method public static P8(Lcom/mycompany/app/web/WebNestView;)V
-    .locals 1
+    .locals 3
 
     .line 1
     if-nez p0, :cond_0
@@ -8724,20 +8724,35 @@
 
     .line 4
     :cond_0
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-virtual {p0}, Lcom/mycompany/app/web/WebNestView;->getUrl()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v0, v1}, Lcom/mycompany/app/main/MainUtil;->resolveWebDark(Landroid/content/Context;Ljava/lang/String;)Z
+
+    move-result v0
+
     invoke-virtual {p0}, Landroid/webkit/WebView;->getSettings()Landroid/webkit/WebSettings;
 
     .line 5
     .line 6
     .line 7
-    move-result-object p0
+    move-result-object v1
 
     .line 8
-    sget-boolean v0, Lcom/mycompany/app/main/MainApp;->L1:Z
+    invoke-static {v1, v0}, Lcom/mycompany/app/main/MainUtil;->X7(Landroid/webkit/WebSettings;Z)V
 
-    .line 9
-    .line 10
-    invoke-static {p0, v0}, Lcom/mycompany/app/main/MainUtil;->X7(Landroid/webkit/WebSettings;Z)V
+    iget-boolean v1, p0, Lcom/mycompany/app/web/WebNestView;->F:Z
 
+    if-eq v1, v0, :cond_p8_done
+
+    invoke-virtual {p0, v0}, Lcom/mycompany/app/web/WebNestView;->setDarkWeb(Z)V
+
+    :cond_p8_done
     .line 11
     .line 12
     .line 13
@@ -81680,6 +81695,13 @@
     .line 36
     :cond_2
     :goto_0
+    iget-object p1, p0, Lcom/mycompany/app/web/WebViewActivity;->I2:Lcom/mycompany/app/web/WebNestView;
+
+    if-eqz p1, :cond_k2_after_sync
+
+    invoke-virtual {p1}, Lcom/mycompany/app/web/WebNestView;->syncSiteDark()V
+
+    :cond_k2_after_sync
     sget-boolean p1, Lcom/mycompany/app/main/MainApp;->L1:Z
 
     .line 37
@@ -81722,16 +81744,6 @@
     .line 56
     .line 57
     :cond_3
-    iget-object p1, p0, Lcom/mycompany/app/web/WebViewActivity;->I2:Lcom/mycompany/app/web/WebNestView;
-
-    .line 58
-    .line 59
-    sget-boolean p2, Lcom/mycompany/app/main/MainApp;->L1:Z
-
-    .line 60
-    .line 61
-    invoke-virtual {p1, p2}, Lcom/mycompany/app/web/WebNestView;->setDarkWeb(Z)V
-
     .line 62
     .line 63
     .line 64

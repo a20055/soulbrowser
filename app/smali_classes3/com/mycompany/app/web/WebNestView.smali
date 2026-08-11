@@ -834,7 +834,7 @@
 
     .line 11
     :cond_0
-    sget-boolean v0, Lcom/mycompany/app/main/MainApp;->L1:Z
+    iget-boolean v0, p0, Lcom/mycompany/app/web/WebNestView;->F:Z
 
     .line 12
     .line 13
@@ -2546,7 +2546,7 @@
 
     .line 8
     .line 9
-    sget-boolean v0, Lcom/mycompany/app/main/MainApp;->L1:Z
+    iget-boolean v0, p0, Lcom/mycompany/app/web/WebNestView;->F:Z
 
     .line 10
     .line 11
@@ -3697,7 +3697,7 @@
 
     .line 46
     :cond_3
-    sget-boolean v0, Lcom/mycompany/app/main/MainApp;->L1:Z
+    iget-boolean v0, p0, Lcom/mycompany/app/web/WebNestView;->F:Z
 
     .line 47
     .line 48
@@ -9103,7 +9103,7 @@
 
     .line 215
     .line 216
-    sget-boolean v1, Lcom/mycompany/app/main/MainApp;->L1:Z
+    iget-boolean v1, p0, Lcom/mycompany/app/web/WebNestView;->F:Z
 
     .line 217
     .line 218
@@ -9164,7 +9164,7 @@
 
     .line 243
     .line 244
-    sget-boolean v1, Lcom/mycompany/app/main/MainApp;->L1:Z
+    iget-boolean v1, p0, Lcom/mycompany/app/web/WebNestView;->F:Z
 
     .line 245
     .line 246
@@ -10859,6 +10859,41 @@
     .line 24
     .line 25
     :cond_2
+    return-void
+.end method
+
+.method public final syncSiteDark()V
+    .locals 1
+
+    invoke-virtual {p0}, Lcom/mycompany/app/web/WebNestView;->getUrl()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v0}, Lcom/mycompany/app/web/WebNestView;->syncSiteDark(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final syncSiteDark(Ljava/lang/String;)V
+    .locals 2
+
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-static {v0, p1}, Lcom/mycompany/app/main/MainUtil;->resolveWebDark(Landroid/content/Context;Ljava/lang/String;)Z
+
+    move-result v0
+
+    iget-boolean v1, p0, Lcom/mycompany/app/web/WebNestView;->F:Z
+
+    if-ne v0, v1, :cond_sync_apply
+
+    return-void
+
+    :cond_sync_apply
+    invoke-virtual {p0, v0}, Lcom/mycompany/app/web/WebNestView;->setDarkWeb(Z)V
+
     return-void
 .end method
 

@@ -1276,31 +1276,42 @@
 
     .line 599
     .line 600
-    new-instance p3, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
+    new-instance v2, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
 
     .line 601
     .line 602
-    sget p4, Lcom/github/kaki87/soulbrowser/R$string;->web_page:I
+    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->web_page:I
 
-    .line 603
-    .line 604
+    invoke-virtual {v1, v3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v3
+
     sget v0, Lcom/mycompany/app/pref/PrefWeb;->L:I
 
     .line 605
     .line 606
     aget p1, p1, v0
 
-    .line 607
-    .line 608
-    const/4 v0, 0x2
+    invoke-virtual {v1, p1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
-    .line 609
-    invoke-direct {p3, v0, p4, p1, v7}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIIZ)V
+    move-result-object v6
+
+    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->web_page_dark_info:I
+
+    invoke-virtual {v1, p1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v8
+
+    const/4 v4, 0x2
+
+    const/4 v5, 0x0
+
+    invoke-direct/range {v2 .. v8}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(Ljava/lang/String;IILjava/lang/String;ZLjava/lang/String;)V
 
     .line 610
     .line 611
     .line 612
-    invoke-virtual {p2, p3}, Lcom/mycompany/app/setting/SettingListAdapter;->D(Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;)V
+    invoke-virtual {p2, v2}, Lcom/mycompany/app/setting/SettingListAdapter;->D(Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;)V
 
     .line 613
     .line 614

@@ -22,6 +22,7 @@ import com.mycompany.app.db.book.DbBookFilter;
 import com.mycompany.app.db.book.DbBookHistory;
 import com.mycompany.app.db.book.DbBookIcon;
 import com.mycompany.app.db.book.DbBookJava;
+import com.mycompany.app.db.book.DbBookTheme;
 import com.mycompany.app.db.book.DbBookLink;
 import com.mycompany.app.db.book.DbBookLocale;
 import com.mycompany.app.db.book.DbBookMemo;
@@ -1114,6 +1115,13 @@ public class DialogBackupLoad extends MyDialogBottom {
             }
             sQLiteDatabase = DbBookJava.a(context).getWritableDatabase();
             str2 = "DbBookJava_table";
+        } else if ("DbBookTheme.db".equals(str)) {
+            MyButtonCheck myButtonCheckTheme = this.h0;
+            if (myButtonCheckTheme == null || !myButtonCheckTheme.D) {
+                return null;
+            }
+            sQLiteDatabase = DbBookTheme.a(context).getWritableDatabase();
+            str2 = "DbBookTheme_table";
         } else if ("DbBookLink.db".equals(str)) {
             MyButtonCheck myButtonCheck9 = this.h0;
             if (myButtonCheck9 == null || !myButtonCheck9.D) {

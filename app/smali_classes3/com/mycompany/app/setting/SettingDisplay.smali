@@ -1089,17 +1089,31 @@
     .line 120
     sget v2, Lcom/github/kaki87/soulbrowser/R$string;->web_page:I
 
-    .line 121
-    .line 122
+    invoke-virtual {v0, v2}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v2
+
     sget v3, Lcom/mycompany/app/pref/PrefWeb;->L:I
 
     .line 123
     .line 124
     aget v3, v8, v3
 
-    .line 125
-    .line 126
-    invoke-direct {v1, v10, v2, v3, v6}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIIZ)V
+    invoke-virtual {v0, v3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v5
+
+    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->web_page_dark_info:I
+
+    invoke-virtual {v0, v3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v7
+
+    const/4 v3, 0x2
+
+    const/4 v4, 0x0
+
+    invoke-direct/range {v1 .. v7}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(Ljava/lang/String;IILjava/lang/String;ZLjava/lang/String;)V
 
     .line 127
     .line 128
