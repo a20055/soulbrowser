@@ -56,6 +56,8 @@
 
 .field public static Z:Z
 
+.field public static a0:I
+
 .field public static i:Ljava/lang/String;
 
 .field public static j:Z
@@ -748,6 +750,26 @@
 
     .line 200
     .line 201
+    const-string p1, "mTabBarMenu"
+
+    .line 202
+    .line 203
+    const/16 v2, 0x1ff
+
+    .line 204
+    .line 205
+    invoke-virtual {p0, p1, v2}, Lcom/mycompany/app/pref/PrefCore;->f(Ljava/lang/String;I)I
+
+    .line 206
+    .line 207
+    .line 208
+    move-result p1
+
+    .line 209
+    sput p1, Lcom/mycompany/app/pref/PrefWeb;->a0:I
+
+    .line 210
+    .line 211
     const-string p1, "mCookieType"
 
     .line 202

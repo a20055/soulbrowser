@@ -612,4 +612,24 @@ public class MyPopupMenu extends MyPopupWrap {
         }
         return false;
     }
+
+    /** Updates a toggle item's on/off state and refreshes its row. */
+    public final void e(int i, boolean z) {
+        ArrayList arrayList = this.g;
+        if (arrayList == null || arrayList.isEmpty()) {
+            return;
+        }
+        int size = arrayList.size();
+        for (int i2 = 0; i2 < size; i2++) {
+            MyPopupAdapter.PopMenuItem popMenuItem = (MyPopupAdapter.PopMenuItem) arrayList.get(i2);
+            if (popMenuItem != null && popMenuItem.f18880a == i) {
+                popMenuItem.e = z;
+                MyPopupAdapter myPopupAdapter = this.l;
+                if (myPopupAdapter != null) {
+                    myPopupAdapter.h(i2);
+                }
+                return;
+            }
+        }
+    }
 }

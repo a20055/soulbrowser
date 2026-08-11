@@ -679,3 +679,57 @@
     :goto_0
     return v1
 .end method
+
+.method public final e(IZ)V
+    .locals 5
+
+    iget-object v0, p0, Lcom/mycompany/app/view/MyPopupMenu;->g:Ljava/util/ArrayList;
+
+    if-eqz v0, :cond_ret
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v1
+
+    if-nez v1, :cond_scan
+
+    :cond_ret
+    return-void
+
+    :cond_scan
+    const/4 v2, 0x0
+
+    :goto_i
+    if-ge v2, v1, :cond_ret
+
+    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;
+
+    if-nez v3, :cond_next
+
+    goto :goto_inc
+
+    :cond_next
+    iget v4, v3, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;->a:I
+
+    if-ne v4, p1, :cond_inc
+
+    iput-boolean p2, v3, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;->e:Z
+
+    iget-object p1, p0, Lcom/mycompany/app/view/MyPopupMenu;->l:Lcom/mycompany/app/view/MyPopupAdapter;
+
+    if-eqz p1, :cond_ret
+
+    invoke-virtual {p1, v2}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->h(I)V
+
+    return-void
+
+    :cond_inc
+    :goto_inc
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_i
+.end method

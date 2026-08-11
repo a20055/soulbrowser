@@ -68,9 +68,11 @@
 .end method
 
 .method public final b(Landroid/view/View;I)Z
-    .locals 5
+    .locals 6
 
     .line 1
+    move-object v5, p1
+
     sget p1, Lcom/mycompany/app/web/WebViewActivity;->Fo:I
 
     .line 2
@@ -488,6 +490,17 @@
 
     .line 193
     :cond_12
+    const/16 v0, 0x9
+
+    if-ne p2, v0, :cond_edit_next
+
+    invoke-static {p1, v5}, Lcom/mycompany/app/web/WebViewActivity;->D1edit(Lcom/mycompany/app/web/WebViewActivity;Landroid/view/View;)V
+
+    const/4 p1, 0x0
+
+    return p1
+
+    :cond_edit_next
     const/16 v0, 0x8
 
     .line 194

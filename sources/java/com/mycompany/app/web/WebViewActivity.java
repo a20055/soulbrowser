@@ -985,6 +985,8 @@ public class WebViewActivity extends MainActivity {
     public boolean Y3;
     public int Y4;
     public MyPopupMenu Y5;
+    /** Edit submenu for toggling which tab-bar long-press items are shown. */
+    public MyPopupMenu aA;
     public DialogSetDesk Y6;
     public DialogDownFont Y7;
     public boolean Y8;
@@ -11852,6 +11854,7 @@ public class WebViewActivity extends MainActivity {
                     arrayList.add(new MyPopupAdapter.PopMenuItem(7, R.string.share_url));
                     arrayList.add(new MyPopupAdapter.PopMenuItem(8, R.string.open_with));
                 }
+                D1filter(arrayList);
                 MyPopupMenu myPopupMenu = new MyPopupMenu(webViewActivity, webViewActivity.e2, view, arrayList, MainUtil.k5(webViewActivity.U1), new MyPopupMenu.MyPopupListener() { // from class: com.mycompany.app.web.WebViewActivity.314
                     @Override // com.mycompany.app.view.MyPopupMenu.MyPopupListener
                     public final void a() {
@@ -11868,6 +11871,10 @@ public class WebViewActivity extends MainActivity {
                         WebViewActivity webViewActivity2 = WebViewActivity.this;
                         webViewActivity2.e4();
                         int i5 = i2;
+                        if (i3 == 9) {
+                            D1edit(webViewActivity2, view2);
+                            return false;
+                        }
                         if (i3 == 0) {
                             webViewActivity2.U4();
                             webViewActivity2.y9(i, i5, 3);
@@ -24996,12 +25003,88 @@ public class WebViewActivity extends MainActivity {
     }
 
     public final void W4() {
+        if (this.aA != null) {
+            this.Z0 = null;
+            this.aA.a();
+            this.aA = null;
+        }
         if (this.Y5 != null) {
             this.Z0 = null;
             W7();
             this.Y5.a();
             this.Y5 = null;
         }
+    }
+
+    /** Drops disabled tab-bar long-press items, then appends Edit. */
+    public static void D1filter(ArrayList arrayList) {
+        if (arrayList == null) {
+            return;
+        }
+        int i = PrefWeb.a0;
+        for (int size = arrayList.size() - 1; size >= 0; size--) {
+            MyPopupAdapter.PopMenuItem popMenuItem = (MyPopupAdapter.PopMenuItem) arrayList.get(size);
+            if (popMenuItem != null && (i & (1 << popMenuItem.f18880a)) == 0) {
+                arrayList.remove(size);
+            }
+        }
+        int i2 = MainApp.K1 ? R.drawable.outline_settings_dark_24 : R.drawable.outline_settings_black_24;
+        arrayList.add(0, new MyPopupAdapter.PopMenuItem(9, i2, ""));
+    }
+
+    /** Opens the toggle menu for enabling/disabling tab-bar long-press items. */
+    public static void D1edit(WebViewActivity webViewActivity, View view) {
+        int i;
+        boolean z;
+        if (webViewActivity == null || view == null || webViewActivity.aA != null) {
+            return;
+        }
+        ArrayList arrayList = new ArrayList();
+        int[] iArr = {R.string.group_other_tab, R.string.delete_other_tab, R.string.delete_all_tab, R.string.new_url, R.string.group_url, R.string.back_url, R.string.copy_url, R.string.share_url, R.string.open_with};
+        int i2 = PrefWeb.a0;
+        for (int i3 = 0; i3 < 9; i3++) {
+            i = iArr[i3];
+            if ((i2 & (1 << i3)) != 0) {
+                z = true;
+            } else {
+                z = false;
+            }
+            arrayList.add(new MyPopupAdapter.PopMenuItem(i3, i, 0, z));
+        }
+        MyPopupMenu myPopupMenu = new MyPopupMenu(webViewActivity, webViewActivity.e2, view, arrayList, MainUtil.k5(webViewActivity.U1), new MyPopupMenu.MyPopupListener() { // from class: com.mycompany.app.web.WebViewActivity.900
+            @Override // com.mycompany.app.view.MyPopupMenu.MyPopupListener
+            public final void a() {
+                WebViewActivity webViewActivity2 = WebViewActivity.this;
+                if (webViewActivity2.aA != null) {
+                    webViewActivity2.Z0 = null;
+                    webViewActivity2.aA.a();
+                    webViewActivity2.aA = null;
+                }
+            }
+
+            @Override // com.mycompany.app.view.MyPopupMenu.MyPopupListener
+            public final boolean b(View view2, int i4) {
+                WebViewActivity webViewActivity2 = WebViewActivity.this;
+                MyPopupMenu myPopupMenu2 = webViewActivity2.aA;
+                if (i4 < 0 || i4 >= 9 || myPopupMenu2 == null) {
+                    return true;
+                }
+                boolean z2 = !myPopupMenu2.d(i4);
+                int i5 = PrefWeb.a0;
+                if (z2) {
+                    i5 |= 1 << i4;
+                } else {
+                    i5 &= ~(1 << i4);
+                }
+                PrefWeb.a0 = i5;
+                PrefSet.f(webViewActivity2.i1, 14, i5, "mTabBarMenu");
+                myPopupMenu2.e(i4, z2);
+                return false;
+            }
+        });
+        myPopupMenu.m = 3;
+        webViewActivity.aA = myPopupMenu;
+        webViewActivity.Z0 = myPopupMenu;
     }
 
     public final boolean W5() {

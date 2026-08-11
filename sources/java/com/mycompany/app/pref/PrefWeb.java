@@ -34,6 +34,8 @@ public class PrefWeb extends PrefCore {
     public static int X;
     public static int Y;
     public static boolean Z;
+    /** Bitmask of enabled tab-bar long-press menu items (ids 0–8). Default: all on. */
+    public static int a0;
     public static String i;
     public static boolean j;
     public static String k;
@@ -115,6 +117,7 @@ public class PrefWeb extends PrefCore {
         C = r2.f("mTabSwipeUp3", 30);
         D = r2.f("mTabSwipeDn3", 38);
         E = r2.d("mTabMulti", false);
+        a0 = r2.f("mTabBarMenu", 0x1ff);
         F = r2.f("mCookieType", 0);
         G = r2.f("mThirdType", 0);
         H = r2.d("mEnableJs", true);
