@@ -552,7 +552,7 @@
 
     .line 2
     .line 3
-    const/high16 p0, -0x10000
+    sget p0, Lcom/mycompany/app/pref/PrefWeb;->b0:I
 
     .line 4
     .line 5
@@ -1470,7 +1470,7 @@
 
     .line 183
     .line 184
-    const/high16 v2, -0x10000
+    sget v2, Lcom/mycompany/app/pref/PrefWeb;->b0:I
 
     .line 185
     .line 186

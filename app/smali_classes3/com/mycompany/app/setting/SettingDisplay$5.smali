@@ -1364,6 +1364,43 @@
     .line 636
     return-void
 
+    :pswitch_e
+    invoke-virtual {v1}, Lcom/mycompany/app/setting/SettingDisplay;->T0()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_folder_color
+
+    goto/16 :goto_8
+
+    :cond_folder_color
+    invoke-virtual {v1}, Lcom/mycompany/app/setting/SettingDisplay;->V0()V
+
+    sget p1, Lcom/mycompany/app/pref/PrefWeb;->b0:I
+
+    if-nez p1, :cond_folder_color_seed
+
+    const/high16 p1, -0x10000
+
+    :cond_folder_color_seed
+    new-instance p2, Lcom/mycompany/app/dialog/DialogQuickColor;
+
+    new-instance p3, Lcom/mycompany/app/setting/SettingDisplay$24;
+
+    invoke-direct {p3, v1}, Lcom/mycompany/app/setting/SettingDisplay$24;-><init>(Lcom/mycompany/app/setting/SettingDisplay;)V
+
+    invoke-direct {p2, v1, p1, p3}, Lcom/mycompany/app/dialog/DialogQuickColor;-><init>(Landroid/app/Activity;ILcom/mycompany/app/dialog/DialogQuickColor$QuickColorListener;)V
+
+    iput-object p2, v1, Lcom/mycompany/app/setting/SettingDisplay;->u2:Lcom/mycompany/app/dialog/DialogQuickColor;
+
+    new-instance p1, Lcom/mycompany/app/setting/SettingDisplay$25;
+
+    invoke-direct {p1, v1}, Lcom/mycompany/app/setting/SettingDisplay$25;-><init>(Lcom/mycompany/app/setting/SettingDisplay;)V
+
+    invoke-virtual {p2, p1}, Lcom/mycompany/app/view/MyDialogBottom;->setOnDismissListener(Landroid/content/DialogInterface$OnDismissListener;)V
+
+    return-void
+
     .line 637
     :pswitch_data_0
     .packed-switch 0x1
@@ -1384,5 +1421,7 @@
         :pswitch_3
         :pswitch_2
         :pswitch_1
+        :pswitch_0
+        :pswitch_e
     .end packed-switch
 .end method

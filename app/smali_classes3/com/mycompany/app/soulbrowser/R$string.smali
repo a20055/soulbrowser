@@ -2162,6 +2162,8 @@
 
 .field public static web_page_dark_info:I = 0x7f12058f
 
+.field public static folder_color:I = 0x7f120590
+
 .field public static web_stream:I = 0x7f12056c
 
 .field public static web_title:I = 0x7f12056d

@@ -20,6 +20,7 @@ import com.mycompany.app.main.MainItem;
 import com.mycompany.app.main.MainListLoader;
 import com.mycompany.app.main.MainUtil;
 import com.mycompany.app.pref.PrefEditor;
+import com.mycompany.app.pref.PrefWeb;
 import com.mycompany.app.pref.PrefZone;
 import com.mycompany.app.soulbrowser.R;
 import com.mycompany.app.view.MyButtonCheck;
@@ -984,7 +985,7 @@ public class WebTabAdapter extends RecyclerView.Adapter<WebTabHolder> {
                 i5 = 0;
             }
             if (i5 == 0) {
-                i5 = -65536;
+                i5 = PrefWeb.b0;
             }
             i2 = i5;
         } else {

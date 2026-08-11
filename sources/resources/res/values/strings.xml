@@ -500,6 +500,7 @@
     <string name="guide_right_2">Using a copyrighted work without permission from the copyright owner is a copyright infringement. You are responsible for all copyright infringement.</string>
     <string name="guide_right_3">If you have any questions about copyright, please contact the site.</string>
     <string name="header_color">Header color</string>
+    <string name="folder_color">Default tab group color</string>
     <string name="header_title">Header</string>
     <string name="hide_bottom_view_on_scroll_behavior">com.google.android.material.behavior.HideBottomViewOnScrollBehavior</string>
     <string name="history">History</string>

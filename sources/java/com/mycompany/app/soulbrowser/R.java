@@ -6162,6 +6162,7 @@ public final class R {
         public static int finishing = 0x7f1201d3;
         public static int float_button = 0x7f1201d4;
         public static int folder_dir = 0x7f1201d5;
+        public static int folder_color = 0x7f120590;
         public static int folder_top = 0x7f1201d6;
         public static int font = 0x7f1201d7;
         public static int font_bold = 0x7f1201d8;

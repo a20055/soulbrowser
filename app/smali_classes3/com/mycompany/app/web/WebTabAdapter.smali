@@ -6372,7 +6372,7 @@
 
     .line 108
     .line 109
-    const/high16 v1, -0x10000
+    sget v1, Lcom/mycompany/app/pref/PrefWeb;->b0:I
 
     .line 110
     .line 111

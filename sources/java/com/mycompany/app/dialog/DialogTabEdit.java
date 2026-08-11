@@ -20,6 +20,7 @@ import com.mycompany.app.main.MainApp;
 import com.mycompany.app.main.MainUtil;
 import com.mycompany.app.pref.PrefAlbum;
 import com.mycompany.app.pref.PrefSet;
+import com.mycompany.app.pref.PrefWeb;
 import com.mycompany.app.soulbrowser.R;
 import com.mycompany.app.view.MyDialogBottom;
 import com.mycompany.app.view.MyDialogLinear;
@@ -295,7 +296,7 @@ public class DialogTabEdit extends MyDialogBottom {
                                 }
                                 int i4 = dialogTabEdit3.g0;
                                 if (i4 == 0) {
-                                    i4 = -65536;
+                                    i4 = PrefWeb.b0;
                                 }
                                 DialogQuickColor dialogQuickColor = new DialogQuickColor(dialogTabEdit3.a0, i4, new DialogQuickColor.QuickColorListener() { // from class: com.mycompany.app.dialog.DialogTabEdit.6
                                     @Override // com.mycompany.app.dialog.DialogQuickColor.QuickColorListener
@@ -321,7 +322,7 @@ public class DialogTabEdit extends MyDialogBottom {
                                 });
                             }
                         });
-                        dialogTabEdit2.j0.o(0, DbBookQuick.f(dialogTabEdit2.g0));
+                        dialogTabEdit2.j0.o(0, DbBookQuick.f(dialogTabEdit2.g0 == 0 ? PrefWeb.b0 : dialogTabEdit2.g0));
                         dialogTabEdit2.m0.setElineColor(-14784824);
                         dialogTabEdit2.m0.setText(dialogTabEdit2.f0);
                         dialogTabEdit2.m0.setSelectAllOnFocus(true);

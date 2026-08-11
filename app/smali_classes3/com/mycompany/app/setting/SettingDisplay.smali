@@ -52,6 +52,8 @@
 
 .field public o2:I
 
+.field public u2:Lcom/mycompany/app/dialog/DialogQuickColor;
+
 
 # direct methods
 .method static constructor <clinit>()V
@@ -541,6 +543,21 @@
 
     .line 126
     :cond_8
+    sget v7, Lcom/mycompany/app/pref/PrefWeb;->b0:I
+
+    const/high16 v8, -0x10000
+
+    if-eq v7, v8, :cond_8b
+
+    sput v8, Lcom/mycompany/app/pref/PrefWeb;->b0:I
+
+    const-string v4, "mTabFolderColor"
+
+    invoke-static {p0, v5, v4}, Lcom/mycompany/app/pref/PrefSet;->j(Landroid/content/Context;ILjava/lang/String;)V
+
+    move v4, v6
+
+    :cond_8b
     sget v5, Lcom/mycompany/app/pref/PrefEditor;->z:I
 
     .line 127
@@ -1389,7 +1406,7 @@
     const/4 v10, 0x1
 
     .line 268
-    const/4 v8, 0x2
+    const/4 v8, 0x0
 
     .line 269
     const/16 v5, 0xa
@@ -1402,6 +1419,22 @@
     .line 273
     .line 274
     invoke-virtual {v2, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    new-instance v15, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
+
+    sget v17, Lcom/github/kaki87/soulbrowser/R$string;->folder_color:I
+
+    sget v18, Lcom/mycompany/app/pref/PrefWeb;->b0:I
+
+    const/16 v19, 0x2
+
+    const/16 v20, 0x0
+
+    const/16 v16, 0x13
+
+    invoke-direct/range {v15 .. v20}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIIILcom/mycompany/app/dialog/a;)V
+
+    invoke-virtual {v2, v15}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 275
     .line 276
@@ -1694,6 +1727,23 @@
     return-void
 .end method
 
+.method public final V0()V
+    .locals 1
+
+    iget-object v0, p0, Lcom/mycompany/app/setting/SettingDisplay;->u2:Lcom/mycompany/app/dialog/DialogQuickColor;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Lcom/mycompany/app/dialog/DialogQuickColor;->dismiss()V
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lcom/mycompany/app/setting/SettingDisplay;->u2:Lcom/mycompany/app/dialog/DialogQuickColor;
+
+    :cond_0
+    return-void
+.end method
+
 .method public final T0()Z
     .locals 2
 
@@ -1761,6 +1811,13 @@
 
     .line 27
     :cond_4
+    iget-object v0, p0, Lcom/mycompany/app/setting/SettingDisplay;->u2:Lcom/mycompany/app/dialog/DialogQuickColor;
+
+    if-eqz v0, :cond_5
+
+    return v1
+
+    :cond_5
     const/4 v0, 0x0
 
     .line 28

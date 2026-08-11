@@ -58,6 +58,8 @@
 
 .field public static a0:I
 
+.field public static b0:I
+
 .field public static i:Ljava/lang/String;
 
 .field public static j:Z
@@ -774,6 +776,16 @@
     :cond_tab_menu
     .line 209
     sput p1, Lcom/mycompany/app/pref/PrefWeb;->a0:I
+
+    const-string p1, "mTabFolderColor"
+
+    const/high16 v2, -0x10000
+
+    invoke-virtual {p0, p1, v2}, Lcom/mycompany/app/pref/PrefCore;->f(Ljava/lang/String;I)I
+
+    move-result p1
+
+    sput p1, Lcom/mycompany/app/pref/PrefWeb;->b0:I
 
     .line 210
     .line 211

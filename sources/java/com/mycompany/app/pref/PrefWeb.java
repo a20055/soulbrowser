@@ -36,6 +36,8 @@ public class PrefWeb extends PrefCore {
     public static boolean Z;
     /** Bitmask of enabled tab-bar long-press menu items (ids 0–9). Default: all on. */
     public static int a0;
+    /** Default tab folder (group) color ARGB. Default: red (-65536). */
+    public static int b0;
     public static String i;
     public static boolean j;
     public static String k;
@@ -122,6 +124,7 @@ public class PrefWeb extends PrefCore {
             i2 = 0x3ff;
         }
         a0 = i2;
+        b0 = r2.f("mTabFolderColor", -65536);
         F = r2.f("mCookieType", 0);
         G = r2.f("mThirdType", 0);
         H = r2.d("mEnableJs", true);

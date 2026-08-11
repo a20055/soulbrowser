@@ -10,6 +10,7 @@ import android.view.View;
 import com.mycompany.app.dialog.DialogConfirm;
 import com.mycompany.app.dialog.DialogEditIcon;
 import com.mycompany.app.dialog.DialogEditorText;
+import com.mycompany.app.dialog.DialogQuickColor;
 import com.mycompany.app.dialog.DialogSeekAudio;
 import com.mycompany.app.dialog.DialogSeekBright;
 import com.mycompany.app.dialog.DialogSeekSimple;
@@ -50,6 +51,7 @@ public class SettingDisplay extends SettingActivity {
     public DialogSetHead f2;
     public DialogEditIcon g2;
     public DialogSeekBright h2;
+    public DialogQuickColor u2;
     public boolean i2;
     public boolean j2;
     public int k2;
@@ -125,6 +127,11 @@ public class SettingDisplay extends SettingActivity {
         if (!PrefWeb.U) {
             PrefWeb.U = true;
             PrefSet.j(context, 14, "mDarkHome");
+            z = true;
+        }
+        if (PrefWeb.b0 != -65536) {
+            PrefWeb.b0 = -65536;
+            PrefSet.j(context, 14, "mTabFolderColor");
             z = true;
         }
         if (PrefEditor.z != 0) {
@@ -218,7 +225,8 @@ public class SettingDisplay extends SettingActivity {
         arrayList.add(new SettingListAdapter.SettingItem(7, false));
         arrayList.add(new SettingListAdapter.SettingItem(8, R.string.header_title, s2[PrefWeb.O], i, 1));
         arrayList.add(new SettingListAdapter.SettingItem(9, R.string.header_color, PrefWeb.Q, z, z, 0, 0));
-        arrayList.add(new SettingListAdapter.SettingItem(10, R.string.dark_home, R.string.dark_home_info, 2, PrefWeb.U, true));
+        arrayList.add(new SettingListAdapter.SettingItem(10, R.string.dark_home, R.string.dark_home_info, 0, PrefWeb.U, true));
+        arrayList.add(new SettingListAdapter.SettingItem(19, R.string.folder_color, PrefWeb.b0, 2, (com.mycompany.app.dialog.a) null));
         arrayList.add(new SettingListAdapter.SettingItem(11, false));
         arrayList.add(new SettingListAdapter.SettingItem(12, R.string.screen_filter, MainConst.X[PrefEditor.z], 0, 1));
         arrayList.add(new SettingListAdapter.SettingItem(13, R.string.filter_color, o1, 2, (com.mycompany.app.dialog.a) null));
@@ -245,8 +253,16 @@ public class SettingDisplay extends SettingActivity {
         }
     }
 
+    public final void V0() {
+        DialogQuickColor dialogQuickColor = this.u2;
+        if (dialogQuickColor != null) {
+            dialogQuickColor.dismiss();
+            this.u2 = null;
+        }
+    }
+
     public final boolean T0() {
-        if (this.d2 != null || this.e2 != null || this.f2 != null || this.g2 != null || this.h2 != null) {
+        if (this.d2 != null || this.e2 != null || this.f2 != null || this.g2 != null || this.h2 != null || this.u2 != null) {
             return true;
         }
         return false;
@@ -686,6 +702,36 @@ public class SettingDisplay extends SettingActivity {
                                         case 10:
                                             PrefWeb.U = z2;
                                             PrefSet.d(14, settingDisplay3.f1, "mDarkHome", z2);
+                                            return;
+                                        case 19:
+                                            if (!settingDisplay3.T0()) {
+                                                settingDisplay3.V0();
+                                                int iFolder = PrefWeb.b0;
+                                                if (iFolder == 0) {
+                                                    iFolder = -65536;
+                                                }
+                                                DialogQuickColor dialogQuickColor = new DialogQuickColor(settingDisplay3, iFolder, new DialogQuickColor.QuickColorListener() { // from class: com.mycompany.app.setting.SettingDisplay.24
+                                                    @Override // com.mycompany.app.dialog.DialogQuickColor.QuickColorListener
+                                                    public final void a(int i9) {
+                                                        SettingDisplay settingDisplay4 = SettingDisplay.this;
+                                                        settingDisplay4.V0();
+                                                        PrefWeb.b0 = i9;
+                                                        PrefSet.f(settingDisplay4.f1, 14, i9, "mTabFolderColor");
+                                                        SettingListAdapter settingListAdapter3 = settingDisplay4.N1;
+                                                        if (settingListAdapter3 == null) {
+                                                            return;
+                                                        }
+                                                        settingListAdapter3.D(new SettingListAdapter.SettingItem(19, R.string.folder_color, PrefWeb.b0, 2, (com.mycompany.app.dialog.a) null));
+                                                    }
+                                                });
+                                                settingDisplay3.u2 = dialogQuickColor;
+                                                dialogQuickColor.setOnDismissListener(new DialogInterface.OnDismissListener() { // from class: com.mycompany.app.setting.SettingDisplay.25
+                                                    @Override // android.content.DialogInterface.OnDismissListener
+                                                    public final void onDismiss(DialogInterface dialogInterface) {
+                                                        SettingDisplay.this.V0();
+                                                    }
+                                                });
+                                            }
                                             return;
                                         case 12:
                                             MyPopupMenu myPopupMenu3 = settingDisplay3.a2;

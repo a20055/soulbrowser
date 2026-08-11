@@ -235,6 +235,11 @@
     .line 104
     iget v3, v0, Lcom/mycompany/app/dialog/DialogTabEdit;->g0:I
 
+    if-nez v3, :cond_tab_edit_color
+
+    sget v3, Lcom/mycompany/app/pref/PrefWeb;->b0:I
+
+    :cond_tab_edit_color
     .line 105
     .line 106
     invoke-static {v3}, Lcom/mycompany/app/db/book/DbBookQuick;->f(I)I

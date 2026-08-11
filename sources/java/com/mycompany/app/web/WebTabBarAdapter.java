@@ -185,7 +185,7 @@ public class WebTabBarAdapter extends RecyclerView.Adapter<WebTabBarHolder> {
 
     public static int y(int i, boolean z) {
         if (i == 0) {
-            i = -65536;
+            i = PrefWeb.b0;
         }
         int length = MainConst.b0.length;
         for (int i2 = 0; i2 < length; i2++) {
@@ -369,7 +369,7 @@ public class WebTabBarAdapter extends RecyclerView.Adapter<WebTabBarHolder> {
             if (B.q != null) {
                 int i15 = E.g;
                 if (i15 == 0) {
-                    i15 = -65536;
+                    i15 = PrefWeb.b0;
                 }
                 if (z3) {
                     i6 = this.h - D(B);
