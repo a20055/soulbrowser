@@ -811,11 +811,6 @@
     .line 4
     move-result-wide v0
 
-    .line 6
-    .line 7
-    .line 8
-    move-result-wide v0
-
     .line 9
     invoke-virtual {p1, p0, v0, v1}, Landroid/os/BaseBundle;->putLong(Ljava/lang/String;J)V
 

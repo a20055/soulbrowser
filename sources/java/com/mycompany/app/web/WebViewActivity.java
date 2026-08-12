@@ -5768,9 +5768,24 @@ public class WebViewActivity extends MainActivity {
             if (webNestView == null) {
                 return;
             }
-            StringBuilder u = a.u("(function(){var xhr=new XMLHttpRequest();xhr.open('GET','", str, "',true);xhr.responseType='blob';xhr.onload=function(){var sblnk='", str, "';if(this.status==200){sblnk=URL.createObjectURL(this.response);var sbblb=document.getElementById('sb_down_blob');if(sbblb){document.body.removeChild(sbblb);}sbblb=document.createElement('a');sbblb.href=sblnk;sbblb.id='sb_down_blob';sbblb.style='display:none';document.body.appendChild(sbblb);}android.onBlobDown(sblnk,'");
-            android.support.v4.media.a.z(u, str2, "','", str3, "','");
-            MainUtil.I(webNestView, android.support.v4.media.a.o(u, j, "');};xhr.send();})();"), true);
+            // WebView omits HTML download= filenames for blob: URLs. Recover from
+            // window.__sbLastDlName (hooked in LocalWebViewClient) or matching <a download>.
+            if (str2 == null) {
+                str2 = "";
+            }
+            if (str3 == null) {
+                str3 = "";
+            }
+            StringBuilder sb = new StringBuilder("(function(){var url=");
+            sb.append(org.json.JSONObject.quote(str));
+            sb.append(";var cd=");
+            sb.append(org.json.JSONObject.quote(str2));
+            sb.append(";var mime=");
+            sb.append(org.json.JSONObject.quote(str3));
+            sb.append(";var size=");
+            sb.append(j);
+            sb.append(";try{var fname=window.__sbLastDlName||'';if(!fname){var links=document.querySelectorAll('a[download]');for(var i=0;i<links.length;i++){if(links[i].href===url){fname=links[i].getAttribute('download')||'';break;}}}if(fname&&(!cd||cd.indexOf('filename')<0)){cd='attachment; filename=\"'+String(fname).split('\"').join('\\\\\"')+'\"';}window.__sbLastDlName='';}catch(e){}var xhr=new XMLHttpRequest();xhr.open('GET',url,true);xhr.responseType='blob';xhr.onload=function(){var sblnk=url;if(this.status==200){sblnk=URL.createObjectURL(this.response);var sbblb=document.getElementById('sb_down_blob');if(sbblb){document.body.removeChild(sbblb);}sbblb=document.createElement('a');sbblb.href=sblnk;sbblb.id='sb_down_blob';sbblb.style='display:none';document.body.appendChild(sbblb);}android.onBlobDown(sblnk,cd||'',mime||'',size);};xhr.send();})();");
+            MainUtil.I(webNestView, sb.toString(), true);
         }
     }
 

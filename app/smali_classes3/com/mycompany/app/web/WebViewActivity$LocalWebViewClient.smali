@@ -740,6 +740,19 @@
     .line 198
     :cond_b
     :goto_2
+    iget-object p1, v0, Lcom/mycompany/app/web/WebViewActivity;->I2:Lcom/mycompany/app/web/WebNestView;
+
+    if-nez p1, :cond_c
+
+    return-void
+
+    :cond_c
+    const-string p2, "(function(){if(window.__sbDlHook)return;window.__sbDlHook=1;window.__sbLastDlName=\'\';try{var p=HTMLAnchorElement.prototype,d=Object.getOwnPropertyDescriptor(p,\'download\');if(d&&d.set){var os=d.set;Object.defineProperty(p,\'download\',{configurable:true,enumerable:!!d.enumerable,get:d.get,set:function(v){try{window.__sbLastDlName=v||\'\';}catch(e){}return os.call(this,v);}});}else{Object.defineProperty(p,\'download\',{configurable:true,enumerable:true,get:function(){return this.getAttribute(\'download\')||\'\';},set:function(v){try{window.__sbLastDlName=v||\'\';}catch(e){}if(v==null||v===\'\')this.removeAttribute(\'download\');else this.setAttribute(\'download\',v);}});}}catch(e){}try{var osa=Element.prototype.setAttribute;Element.prototype.setAttribute=function(n,v){try{if(this.tagName===\'A\'&&String(n).toLowerCase()===\'download\')window.__sbLastDlName=v||\'\';}catch(e){}return osa.apply(this,arguments);};}catch(e){}})();"
+
+    const/4 v1, 0x1
+
+    invoke-static {p1, p2, v1}, Lcom/mycompany/app/main/MainUtil;->I(Landroid/webkit/WebView;Ljava/lang/String;Z)V
+
     return-void
 .end method
 
@@ -781,6 +794,12 @@
 
     .line 15
     .line 16
+    const-string p1, "(function(){if(window.__sbDlHook)return;window.__sbDlHook=1;window.__sbLastDlName=\'\';try{var p=HTMLAnchorElement.prototype,d=Object.getOwnPropertyDescriptor(p,\'download\');if(d&&d.set){var os=d.set;Object.defineProperty(p,\'download\',{configurable:true,enumerable:!!d.enumerable,get:d.get,set:function(v){try{window.__sbLastDlName=v||\'\';}catch(e){}return os.call(this,v);}});}else{Object.defineProperty(p,\'download\',{configurable:true,enumerable:true,get:function(){return this.getAttribute(\'download\')||\'\';},set:function(v){try{window.__sbLastDlName=v||\'\';}catch(e){}if(v==null||v===\'\')this.removeAttribute(\'download\');else this.setAttribute(\'download\',v);}});}}catch(e){}try{var osa=Element.prototype.setAttribute;Element.prototype.setAttribute=function(n,v){try{if(this.tagName===\'A\'&&String(n).toLowerCase()===\'download\')window.__sbLastDlName=v||\'\';}catch(e){}return osa.apply(this,arguments);};}catch(e){}})();"
+
+    const/4 v2, 0x1
+
+    invoke-static {v1, p1, v2}, Lcom/mycompany/app/main/MainUtil;->I(Landroid/webkit/WebView;Ljava/lang/String;Z)V
+
     invoke-virtual {p3}, Lcom/mycompany/app/web/WebViewActivity;->i6()V
 
     .line 17
