@@ -466,3 +466,115 @@
     :goto_2
     return-void
 .end method
+
+# Restored public API names expected by text-recognition-bundled-common.
+.method public static bufferWithBackingArray(Ljava/nio/ByteBuffer;)Ljava/nio/ByteBuffer;
+    .locals 1
+    .annotation build Lcom/google/android/gms/common/annotation/KeepForSdk;
+    .end annotation
+
+    invoke-virtual {p0}, Ljava/nio/ByteBuffer;->hasArray()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    return-object p0
+
+    :cond_0
+    invoke-virtual {p0}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
+
+    invoke-virtual {p0}, Ljava/nio/ByteBuffer;->limit()I
+
+    move-result v0
+
+    new-array v0, v0, [B
+
+    invoke-virtual {p0, v0}, Ljava/nio/ByteBuffer;->get([B)Ljava/nio/ByteBuffer;
+
+    invoke-static {v0}, Ljava/nio/ByteBuffer;->wrap([B)Ljava/nio/ByteBuffer;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static yv12ToNv21Buffer(Ljava/nio/ByteBuffer;Z)Ljava/nio/ByteBuffer;
+    .locals 6
+    .annotation build Lcom/google/android/gms/common/annotation/KeepForSdk;
+    .end annotation
+
+    invoke-virtual {p0}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
+
+    invoke-virtual {p0}, Ljava/nio/ByteBuffer;->limit()I
+
+    move-result v0
+
+    div-int/lit8 v1, v0, 0x6
+
+    if-eqz p1, :cond_0
+
+    invoke-static {v0}, Ljava/nio/ByteBuffer;->allocate(I)Ljava/nio/ByteBuffer;
+
+    move-result-object p1
+
+    goto :goto_0
+
+    :cond_0
+    invoke-static {v0}, Ljava/nio/ByteBuffer;->allocateDirect(I)Ljava/nio/ByteBuffer;
+
+    move-result-object p1
+
+    :goto_0
+    const/4 v2, 0x0
+
+    :goto_1
+    mul-int/lit8 v3, v1, 0x4
+
+    if-ge v2, v3, :cond_1
+
+    invoke-virtual {p0, v2}, Ljava/nio/ByteBuffer;->get(I)B
+
+    move-result v3
+
+    invoke-virtual {p1, v2, v3}, Ljava/nio/ByteBuffer;->put(IB)Ljava/nio/ByteBuffer;
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_1
+
+    :cond_1
+    mul-int/lit8 v0, v1, 0x4
+
+    const/4 v2, 0x0
+
+    :goto_2
+    mul-int/lit8 v3, v1, 0x2
+
+    if-ge v2, v3, :cond_2
+
+    rem-int/lit8 v3, v2, 0x2
+
+    mul-int/2addr v3, v1
+
+    add-int/2addr v3, v0
+
+    div-int/lit8 v4, v2, 0x2
+
+    add-int/2addr v3, v4
+
+    invoke-virtual {p0, v3}, Ljava/nio/ByteBuffer;->get(I)B
+
+    move-result v3
+
+    add-int v4, v0, v2
+
+    invoke-virtual {p1, v4, v3}, Ljava/nio/ByteBuffer;->put(IB)Ljava/nio/ByteBuffer;
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_2
+
+    :cond_2
+    return-object p1
+.end method

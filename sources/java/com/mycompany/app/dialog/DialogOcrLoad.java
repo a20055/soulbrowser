@@ -10,6 +10,7 @@ import androidx.appcompat.widget.AppCompatTextView;
 import com.google.api.client.http.HttpStatusCodes;
 import com.mycompany.app.main.MainApp;
 import com.mycompany.app.main.MainUtil;
+import com.mycompany.app.ocr.OcrRuntimeInstaller;
 import com.mycompany.app.soulbrowser.R;
 import com.mycompany.app.view.MyDialogBottom;
 import com.mycompany.app.view.MyDialogLinear;
@@ -28,6 +29,10 @@ public class DialogOcrLoad extends MyDialogBottom {
     public final int h0;
     public boolean i0;
     public boolean j0;
+    /** Unused legacy retry counter (Play ModuleInstall wait loop removed). */
+    public int k0;
+    /** True while a Maven OCR dependency download is running. */
+    public boolean l0;
 
     /* loaded from: classes3.dex */
     public interface OcrLoadListener {
@@ -208,21 +213,76 @@ public class DialogOcrLoad extends MyDialogBottom {
         }
     }
 
+    /**
+     * Download OCR models + native lib from Google Maven (not Play Services),
+     * then notify the listener to retry recognition.
+     */
     public final void D() {
-        Handler handler;
-        if (this.i0 || (handler = this.i) == null) {
+        if (this.i0 || this.l0 || this.a0 == null) {
             return;
         }
-        handler.postDelayed(new Runnable() { // from class: com.mycompany.app.dialog.DialogOcrLoad.5
+        if (OcrRuntimeInstaller.isReady(this.a0) && OcrRuntimeInstaller.tryActivate(this.a0)) {
+            C();
+            OcrLoadListener ocrLoadListener = this.b0;
+            if (ocrLoadListener != null) {
+                ocrLoadListener.c();
+            }
+            return;
+        }
+        this.l0 = true;
+        B(true);
+        new Thread(new Runnable() { // from class: com.mycompany.app.dialog.DialogOcrLoad.InstallTask
             @Override // java.lang.Runnable
             public final void run() {
-                OcrLoadListener ocrLoadListener;
-                DialogOcrLoad dialogOcrLoad = DialogOcrLoad.this;
-                if (!dialogOcrLoad.i0 && (ocrLoadListener = dialogOcrLoad.b0) != null) {
-                    ocrLoadListener.c();
+                final DialogOcrLoad dialog = DialogOcrLoad.this;
+                Context context = dialog.a0;
+                if (context == null) {
+                    return;
                 }
+                final boolean ok = OcrRuntimeInstaller.ensureInstalled(context, new OcrRuntimeInstaller.ProgressListener() {
+                    @Override
+                    public void onProgress(final int current, final int total, final String message) {
+                        Handler handler = dialog.i;
+                        if (handler == null) {
+                            return;
+                        }
+                        handler.post(new Runnable() {
+                            @Override
+                            public void run() {
+                                MyProgressBar bar = dialog.e0;
+                                if (bar != null && total > 0) {
+                                    bar.setMax(total);
+                                    bar.setProgress(current);
+                                    bar.setVisibility(0);
+                                }
+                                if (message != null && dialog.d0 != null) {
+                                    dialog.d0.setText(message);
+                                }
+                            }
+                        });
+                    }
+                });
+                Handler handler = dialog.i;
+                if (handler == null) {
+                    return;
+                }
+                handler.post(new Runnable() {
+                    @Override
+                    public void run() {
+                        dialog.l0 = false;
+                        if (ok) {
+                            dialog.C();
+                            OcrLoadListener listener = dialog.b0;
+                            if (listener != null) {
+                                listener.c();
+                            }
+                        } else if (dialog.d0 != null) {
+                            dialog.d0.setText("Failed to download OCR modules. Check your network and try again.");
+                        }
+                    }
+                });
             }
-        }, 1000L);
+        }, "ocr-maven-install").start();
     }
 
     @Override // com.mycompany.app.view.MyDialogBottom, android.app.Dialog, android.content.DialogInterface

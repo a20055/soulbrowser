@@ -72,3 +72,15 @@
     .line 23
     return-object v1
 .end method
+
+# Bundled ML Kit OCR (text-recognition-bundled-common) calls the public
+# asInterface name; R8 renamed the implementation to I1 in this APK.
+.method public static asInterface(Landroid/os/IBinder;)Lcom/google/android/gms/dynamic/IObjectWrapper;
+    .locals 0
+
+    invoke-static {p0}, Lcom/google/android/gms/dynamic/IObjectWrapper$Stub;->I1(Landroid/os/IBinder;)Lcom/google/android/gms/dynamic/IObjectWrapper;
+
+    move-result-object p0
+
+    return-object p0
+.end method

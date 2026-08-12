@@ -4729,7 +4729,7 @@
 .end method
 
 .method public final H(I)V
-    .locals 2
+    .locals 3
 
     .line 1
     iget-object v0, p0, Lcom/mycompany/app/ocr/OcrDetector;->m:Lcom/mycompany/app/main/MainActivity;
@@ -4744,6 +4744,27 @@
 
     .line 6
     :cond_0
+    # Ensure Maven-downloaded OCR models/libs are present before thick ML Kit runs.
+    invoke-static {v0}, Lcom/mycompany/app/ocr/OcrRuntimeInstaller;->isReady(Landroid/content/Context;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_ready
+
+    invoke-static {v0}, Lcom/mycompany/app/ocr/OcrRuntimeInstaller;->tryActivate(Landroid/content/Context;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_ready
+
+    goto :cond_continue
+
+    :cond_ready
+    invoke-virtual {p0}, Lcom/mycompany/app/ocr/OcrDetector;->O()V
+
+    return-void
+
+    :cond_continue
     invoke-virtual {p0}, Lcom/mycompany/app/ocr/OcrDetector;->N()V
 
     .line 7
@@ -5133,6 +5154,26 @@
     .line 38
     .line 39
     .line 40
+    return-void
+.end method
+
+# Show the OCR dependency download dialog (Maven AARs, not Play Services).
+.method public final O()V
+    .locals 2
+
+    iget-object v0, p0, Lcom/mycompany/app/ocr/OcrDetector;->n:Landroid/view/ViewGroup;
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    new-instance v1, Lcom/mycompany/app/ocr/OcrDetector$8;
+
+    invoke-direct {v1, p0}, Lcom/mycompany/app/ocr/OcrDetector$8;-><init>(Lcom/mycompany/app/ocr/OcrDetector;)V
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+
     return-void
 .end method
 

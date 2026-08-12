@@ -96,29 +96,20 @@
     .line 29
     .line 30
     :cond_3
+    # Progress max for Maven OCR dependency download (not Play module pages).
+    const/16 v3, 0x64
+
+    const/4 v2, 0x0
+
     sget v1, Lcom/mycompany/app/pref/PrefAlbum;->A:I
 
-    .line 31
-    .line 32
-    const/4 v3, 0x5
+    const/4 v4, 0x5
 
-    .line 33
-    if-ne v1, v3, :cond_4
+    if-ne v1, v4, :cond_4
 
-    .line 34
-    .line 35
     iget v2, v0, Lcom/mycompany/app/ocr/OcrDetector;->v:I
 
-    .line 36
-    .line 37
-    goto :goto_0
-
-    .line 38
     :cond_4
-    move v3, v2
-
-    .line 39
-    :goto_0
     new-instance v1, Lcom/mycompany/app/dialog/DialogOcrLoad;
 
     .line 40

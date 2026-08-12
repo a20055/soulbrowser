@@ -19,5 +19,10 @@ public interface IObjectWrapper extends IInterface {
             }
             return new com.google.android.gms.internal.common.zza(iBinder, "com.google.android.gms.dynamic.IObjectWrapper");
         }
+
+        /** Public API alias for bundled ML Kit OCR (expects asInterface). */
+        public static IObjectWrapper asInterface(IBinder iBinder) {
+            return I1(iBinder);
+        }
     }
 }

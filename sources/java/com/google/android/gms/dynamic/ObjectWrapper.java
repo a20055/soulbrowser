@@ -52,4 +52,14 @@ public final class ObjectWrapper<T> extends IObjectWrapper.Stub {
         int length = declaredFields.length;
         throw new IllegalArgumentException(a.r(length, "Unexpected number of IObjectWrapper declared fields: ", new StringBuilder(String.valueOf(length).length() + 53)));
     }
+
+    /** Public API alias for bundled ML Kit OCR (expects unwrap). */
+    public static Object unwrap(IObjectWrapper iObjectWrapper) {
+        return f2(iObjectWrapper);
+    }
+
+    @KeepForSdk
+    public static IObjectWrapper wrap(Object obj) {
+        return new ObjectWrapper(obj);
+    }
 }

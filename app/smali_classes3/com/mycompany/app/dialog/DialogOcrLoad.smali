@@ -6,7 +6,9 @@
 # annotations
 .annotation system Ldalvik/annotation/MemberClasses;
     value = {
-        Lcom/mycompany/app/dialog/DialogOcrLoad$OcrLoadListener;
+        Lcom/mycompany/app/dialog/DialogOcrLoad$OcrLoadListener;,
+        Lcom/mycompany/app/dialog/DialogOcrLoad$InstallTask;,
+        Lcom/mycompany/app/dialog/DialogOcrLoad$InstallProgress;
     }
 .end annotation
 
@@ -31,6 +33,11 @@
 .field public i0:Z
 
 .field public j0:Z
+
+.field public k0:I
+
+# Whether a Maven OCR download is currently running.
+.field public l0:Z
 
 
 # direct methods
@@ -245,52 +252,77 @@
 .end method
 
 .method public final D()V
-    .locals 4
+    .locals 3
 
     .line 1
     iget-boolean v0, p0, Lcom/mycompany/app/dialog/DialogOcrLoad;->i0:Z
 
-    .line 2
-    .line 3
     if-eqz v0, :cond_0
 
-    .line 4
-    .line 5
-    goto :goto_0
-
-    .line 6
-    :cond_0
-    iget-object v0, p0, Lcom/mycompany/app/view/MyDialogBottom;->i:Landroid/os/Handler;
-
-    .line 7
-    .line 8
-    if-nez v0, :cond_1
-
-    .line 9
-    .line 10
-    :goto_0
     return-void
 
-    .line 11
+    :cond_0
+    iget-boolean v0, p0, Lcom/mycompany/app/dialog/DialogOcrLoad;->l0:Z
+
+    if-eqz v0, :cond_1
+
+    return-void
+
     :cond_1
-    new-instance v1, Lcom/mycompany/app/dialog/DialogOcrLoad$5;
+    iget-object v0, p0, Lcom/mycompany/app/dialog/DialogOcrLoad;->a0:Landroid/content/Context;
 
-    .line 12
-    .line 13
-    invoke-direct {v1, p0}, Lcom/mycompany/app/dialog/DialogOcrLoad$5;-><init>(Lcom/mycompany/app/dialog/DialogOcrLoad;)V
+    if-nez v0, :cond_2
 
-    .line 14
-    .line 15
-    .line 16
-    const-wide/16 v2, 0x3e8
+    return-void
 
-    .line 17
-    .line 18
-    invoke-virtual {v0, v1, v2, v3}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+    :cond_2
+    # If models are already on disk, just activate and retry OCR.
+    invoke-static {v0}, Lcom/mycompany/app/ocr/OcrRuntimeInstaller;->isReady(Landroid/content/Context;)Z
 
-    .line 19
-    .line 20
-    .line 21
+    move-result v0
+
+    if-eqz v0, :cond_4
+
+    iget-object v0, p0, Lcom/mycompany/app/dialog/DialogOcrLoad;->a0:Landroid/content/Context;
+
+    invoke-static {v0}, Lcom/mycompany/app/ocr/OcrRuntimeInstaller;->tryActivate(Landroid/content/Context;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_4
+
+    invoke-virtual {p0}, Lcom/mycompany/app/dialog/DialogOcrLoad;->C()V
+
+    iget-object v0, p0, Lcom/mycompany/app/dialog/DialogOcrLoad;->b0:Lcom/mycompany/app/dialog/DialogOcrLoad$OcrLoadListener;
+
+    if-eqz v0, :cond_3
+
+    invoke-interface {v0}, Lcom/mycompany/app/dialog/DialogOcrLoad$OcrLoadListener;->c()V
+
+    :cond_3
+    return-void
+
+    :cond_4
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Lcom/mycompany/app/dialog/DialogOcrLoad;->l0:Z
+
+    const/4 v0, 0x1
+
+    invoke-virtual {p0, v0}, Lcom/mycompany/app/dialog/DialogOcrLoad;->B(Z)V
+
+    new-instance v0, Ljava/lang/Thread;
+
+    new-instance v1, Lcom/mycompany/app/dialog/DialogOcrLoad$InstallTask;
+
+    invoke-direct {v1, p0}, Lcom/mycompany/app/dialog/DialogOcrLoad$InstallTask;-><init>(Lcom/mycompany/app/dialog/DialogOcrLoad;)V
+
+    const-string v2, "ocr-maven-install"
+
+    invoke-direct {v0, v1, v2}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+
+    invoke-virtual {v0}, Ljava/lang/Thread;->start()V
+
     return-void
 .end method
 

@@ -79,6 +79,42 @@ else
   echo "warning: ${ORIGINAL_DEX} not found; desugared Java 8+ APIs may crash at runtime"
 fi
 
+# OCR: keep only the small ModuleDescriptor/bundled-creator dex in the APK.
+# Models + native libs are downloaded at runtime from Google Maven (no Play Services).
+BUNDLED_OCR_DIR="${ROOT_DIR}/bundled-ocr"
+if [[ ! -f "${BUNDLED_OCR_DIR}/classes_ocr.dex" ]]; then
+  echo "Preparing OCR module dex (descriptors + bundled creator)..."
+  "${ROOT_DIR}/scripts/prepare-bundled-ocr.sh"
+fi
+if [[ -f "${BUNDLED_OCR_DIR}/classes_ocr.dex" ]]; then
+  echo "Injecting OCR module dex (classes5.dex; models/libs downloaded at runtime)..."
+  (
+    cd "${BUNDLED_OCR_DIR}"
+    cp -f classes_ocr.dex classes5.dex
+    zip -q -0 -j "${MERGED_APK}" classes5.dex
+    rm -f classes5.dex
+  )
+else
+  echo "warning: OCR module dex missing; text recognition may fall back to Play optional modules"
+fi
+
+INSTALLER_DEX="${ROOT_DIR}/tools/ocr-runtime/classes_ocr_installer.dex"
+if [[ ! -f "${INSTALLER_DEX}" ]]; then
+  echo "Compiling OCR runtime installer..."
+  "${ROOT_DIR}/scripts/compile-ocr-runtime.sh"
+fi
+if [[ -f "${INSTALLER_DEX}" ]]; then
+  echo "Injecting OCR runtime installer dex (classes6.dex)..."
+  (
+    STAGE="$(mktemp -d)"
+    cp -f "${INSTALLER_DEX}" "${STAGE}/classes6.dex"
+    (cd "${STAGE}" && zip -q -0 -j "${MERGED_APK}" classes6.dex)
+    rm -rf "${STAGE}"
+  )
+else
+  echo "warning: OCR runtime installer dex missing"
+fi
+
 if [[ -d "${SPLITS_DIR}" ]]; then
   echo "Merging native libraries from split APKs..."
   TMP_DIR="$(mktemp -d)"

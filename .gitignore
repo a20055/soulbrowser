@@ -15,6 +15,9 @@ tools/
 apk/
 decompiled/
 
+# Generated bundled OCR (scripts/prepare-bundled-ocr.sh)
+bundled-ocr/
+
 # IDE
 .idea/
 *.iml
