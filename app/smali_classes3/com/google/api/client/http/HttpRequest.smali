@@ -71,7 +71,6 @@
 
 .field private throwExceptionOnExecuteError:Z
 
-.field private final tracer:Lio/opencensus/trace/Tracer;
 
 .field private final transport:Lcom/google/api/client/http/HttpTransport;
 
@@ -229,7 +228,6 @@
 
     .line 51
     .line 52
-    invoke-static {}, Lcom/google/api/client/http/OpenCensusUtils;->getTracer()Lio/opencensus/trace/Tracer;
 
     .line 53
     .line 54
@@ -237,7 +235,6 @@
     move-result-object v0
 
     .line 56
-    iput-object v0, p0, Lcom/google/api/client/http/HttpRequest;->tracer:Lio/opencensus/trace/Tracer;
 
     .line 57
     .line 58
@@ -257,30 +254,6 @@
     return-void
 .end method
 
-.method private static addSpanAttribute(Lio/opencensus/trace/Span;Ljava/lang/String;Ljava/lang/String;)V
-    .locals 0
-
-    .line 1
-    if-eqz p2, :cond_0
-
-    .line 2
-    .line 3
-    invoke-static {p2}, Lio/opencensus/trace/AttributeValue;->a(Ljava/lang/String;)Lio/opencensus/trace/AttributeValue;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p2
-
-    .line 7
-    invoke-virtual {p0, p1, p2}, Lio/opencensus/trace/Span;->c(Ljava/lang/String;Lio/opencensus/trace/AttributeValue;)V
-
-    .line 8
-    .line 9
-    .line 10
-    :cond_0
-    return-void
-.end method
 
 .method private static getVersion()Ljava/lang/String;
     .locals 4
@@ -472,11 +445,9 @@
     .line 30
     .line 31
     .line 32
-    iget-object v4, v1, Lcom/google/api/client/http/HttpRequest;->tracer:Lio/opencensus/trace/Tracer;
 
     .line 33
     .line 34
-    sget-object v5, Lcom/google/api/client/http/OpenCensusUtils;->SPAN_NAME_HTTP_REQUEST_EXECUTE:Ljava/lang/String;
 
     .line 35
     .line 36
@@ -485,11 +456,9 @@
     .line 37
     .line 38
     .line 39
-    sget-object v6, Lio/opencensus/trace/unsafe/ContextHandleUtils;->b:Lio/opencensus/trace/ContextManager;
 
     .line 40
     .line 41
-    invoke-interface {v6}, Lio/opencensus/trace/ContextManager;->c()Lio/opencensus/trace/ContextHandle;
 
     .line 42
     .line 43
@@ -497,12 +466,10 @@
     move-result-object v7
 
     .line 45
-    invoke-interface {v6, v7}, Lio/opencensus/trace/ContextManager;->a(Lio/opencensus/trace/ContextHandle;)Lio/opencensus/trace/Span;
 
     .line 46
     .line 47
     .line 48
-    invoke-virtual {v4, v5}, Lio/opencensus/trace/Tracer;->a(Ljava/lang/String;)Lio/opencensus/trace/SpanBuilder;
 
     .line 49
     .line 50
@@ -510,12 +477,10 @@
     move-result-object v4
 
     .line 52
-    invoke-static {}, Lcom/google/api/client/http/OpenCensusUtils;->isRecordEvent()Z
 
     .line 53
     .line 54
     .line 55
-    invoke-virtual {v4}, Lio/opencensus/trace/SpanBuilder;->a()Lio/opencensus/trace/BlankSpan;
 
     .line 56
     .line 57
@@ -572,12 +537,10 @@
 
     .line 82
     .line 83
-    invoke-static {v7, v8}, Lio/opencensus/internal/Utils;->b(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 84
     .line 85
     .line 86
-    sget-object v7, Lio/opencensus/trace/Span;->b:Ljava/util/Map;
 
     .line 87
     .line 88
@@ -585,7 +548,6 @@
 
     .line 89
     .line 90
-    invoke-static {v7, v8}, Lio/opencensus/internal/Utils;->b(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 91
     .line 92
@@ -634,7 +596,6 @@
 
     .line 114
     .line 115
-    invoke-static {v4, v7, v8}, Lcom/google/api/client/http/HttpRequest;->addSpanAttribute(Lio/opencensus/trace/Span;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 116
     .line 117
@@ -655,7 +616,6 @@
 
     .line 125
     .line 126
-    invoke-static {v4, v8, v7}, Lcom/google/api/client/http/HttpRequest;->addSpanAttribute(Lio/opencensus/trace/Span;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 127
     .line 128
@@ -676,7 +636,6 @@
 
     .line 136
     .line 137
-    invoke-static {v4, v8, v7}, Lcom/google/api/client/http/HttpRequest;->addSpanAttribute(Lio/opencensus/trace/Span;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 138
     .line 139
@@ -685,7 +644,6 @@
 
     .line 141
     .line 142
-    invoke-static {v4, v7, v0}, Lcom/google/api/client/http/HttpRequest;->addSpanAttribute(Lio/opencensus/trace/Span;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 143
     .line 144
@@ -918,7 +876,6 @@
     .line 254
     .line 255
     .line 256
-    invoke-static {v4, v13, v15}, Lcom/google/api/client/http/HttpRequest;->addSpanAttribute(Lio/opencensus/trace/Span;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 257
     .line 258
@@ -965,7 +922,6 @@
     .line 278
     .line 279
     .line 280
-    invoke-static {v4, v13, v14}, Lcom/google/api/client/http/HttpRequest;->addSpanAttribute(Lio/opencensus/trace/Span;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 281
     .line 282
@@ -976,7 +932,6 @@
 
     .line 284
     .line 285
-    invoke-static {v4, v13}, Lcom/google/api/client/http/OpenCensusUtils;->propagateTracingContext(Lio/opencensus/trace/Span;Lcom/google/api/client/http/HttpHeaders;)V
 
     .line 286
     .line 287
@@ -1571,7 +1526,6 @@
     .line 579
     .line 580
     .line 581
-    iget-object v0, v1, Lcom/google/api/client/http/HttpRequest;->tracer:Lio/opencensus/trace/Tracer;
 
     .line 582
     .line 583
@@ -1580,7 +1534,6 @@
     .line 584
     .line 585
     .line 586
-    invoke-static {v4}, Lio/opencensus/trace/Tracer;->b(Lio/opencensus/trace/Span;)Lio/opencensus/common/Scope;
 
     .line 587
     .line 588
@@ -1596,7 +1549,6 @@
     move-result-wide v5
 
     .line 594
-    invoke-static {v4, v5, v6}, Lcom/google/api/client/http/OpenCensusUtils;->recordSentMessageEvent(Lio/opencensus/trace/Span;J)V
 
     .line 595
     .line 596
@@ -1622,7 +1574,6 @@
     move-result-wide v6
 
     .line 607
-    invoke-static {v4, v6, v7}, Lcom/google/api/client/http/OpenCensusUtils;->recordReceivedMessageEvent(Lio/opencensus/trace/Span;J)V
 
     .line 608
     .line 609
@@ -1745,7 +1696,6 @@
 
     .line 657
     :cond_1b
-    invoke-static/range {v16 .. v16}, Lcom/google/api/client/http/OpenCensusUtils;->getEndSpanOptions(Ljava/lang/Integer;)Lio/opencensus/trace/EndSpanOptions;
 
     .line 658
     .line 659
@@ -1753,7 +1703,6 @@
     move-result-object v2
 
     .line 661
-    invoke-virtual {v4, v2}, Lio/opencensus/trace/BlankSpan;->e(Lio/opencensus/trace/EndSpanOptions;)V
 
     .line 662
     .line 663
@@ -2039,7 +1988,6 @@
 
     .line 783
     :goto_18
-    invoke-static {v5}, Lcom/google/api/client/http/OpenCensusUtils;->getEndSpanOptions(Ljava/lang/Integer;)Lio/opencensus/trace/EndSpanOptions;
 
     .line 784
     .line 785
@@ -2047,7 +1995,6 @@
     move-result-object v2
 
     .line 787
-    invoke-virtual {v4, v2}, Lio/opencensus/trace/BlankSpan;->e(Lio/opencensus/trace/EndSpanOptions;)V
 
     .line 788
     .line 789

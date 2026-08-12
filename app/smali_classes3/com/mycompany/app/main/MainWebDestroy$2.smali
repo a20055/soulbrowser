@@ -324,7 +324,7 @@
 
     .line 140
     .line 141
-    iput-object v2, v1, Lcom/mycompany/app/view/MyAdNative;->m:Lcom/google/android/gms/ads/nativead/MediaView;
+    iput-object v2, v1, Lcom/mycompany/app/view/MyAdNative;->m:Landroid/view/View;
 
     .line 142
     .line 143
@@ -348,7 +348,7 @@
 
     .line 152
     .line 153
-    iput-object v2, v1, Lcom/mycompany/app/view/MyAdNative;->s:Lcom/google/android/gms/ads/AdLoader;
+    
 
     .line 154
     .line 155

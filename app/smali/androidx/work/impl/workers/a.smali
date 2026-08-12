@@ -804,15 +804,12 @@
     .locals 2
 
     .line 1
-    invoke-static {}, Lcom/google/android/gms/ads/internal/zzt;->zzk()Lcom/google/android/gms/common/util/Clock;
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     .line 2
     .line 3
     .line 4
-    move-result-object v0
-
-    .line 5
-    invoke-interface {v0}, Lcom/google/android/gms/common/util/Clock;->currentTimeMillis()J
+    move-result-wide v0
 
     .line 6
     .line 7
