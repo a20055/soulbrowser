@@ -1122,6 +1122,7 @@ Please try again later."</string>
     <string name="server_delay">Server response is slow.</string>
     <string name="server_error">The server is not responding.</string>
     <string name="set_homepage">Set as homepage</string>
+    <string name="set_homepage_confirm">Set as homepage?</string>
     <string name="set_reset_guide">Settings related to the functions below are not initialized.</string>
     <string name="set_startpage">Set as start page</string>
     <string name="set_wallpaper">Set as wallpaper</string>
@@ -1242,6 +1243,8 @@ Please try again later."</string>
     <string name="tab_loop">Tab loop</string>
     <string name="tab_loop_info">Switch between first and last tab</string>
     <string name="tab_menu">Tab menu</string>
+    <string name="tab_homepage">Homepage</string>
+    <string name="tab_homepage_set">Homepage set</string>
     <string name="tab_move">Move tab</string>
     <string name="tab_swipe_dn">Swipe down tab bar</string>
     <string name="tab_swipe_up">Swipe up tab bar</string>

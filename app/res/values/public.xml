@@ -5030,6 +5030,7 @@
     <public type="string" name="server_delay" id="0x7f120472" />
     <public type="string" name="server_error" id="0x7f120473" />
     <public type="string" name="set_homepage" id="0x7f120474" />
+    <public type="string" name="set_homepage_confirm" id="0x7f120592" />
     <public type="string" name="set_reset_guide" id="0x7f120475" />
     <public type="string" name="set_startpage" id="0x7f120476" />
     <public type="string" name="set_wallpaper" id="0x7f120477" />
@@ -5279,6 +5280,8 @@
     <public type="string" name="web_page" id="0x7f12056b" />
     <public type="string" name="web_page_dark_info" id="0x7f12058f" />
     <public type="string" name="folder_color" id="0x7f120590" />
+    <public type="string" name="tab_homepage" id="0x7f120591" />
+    <public type="string" name="tab_homepage_set" id="0x7f120593" />
     <public type="string" name="web_stream" id="0x7f12056c" />
     <public type="string" name="web_title" id="0x7f12056d" />
     <public type="string" name="website0" id="0x7f12056e" />

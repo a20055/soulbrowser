@@ -3952,6 +3952,19 @@
 
     invoke-virtual {v5, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
+    if-nez p4, :cond_home_skip
+
+    new-instance v0, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;
+
+    const/16 v1, 0xa
+
+    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->tab_homepage:I
+
+    invoke-direct {v0, v1, v2}, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;-><init>(II)V
+
+    invoke-virtual {v5, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    :cond_home_skip
     new-instance v0, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;
 
     .line 78
@@ -4123,6 +4136,10 @@
     .line 163
     invoke-direct/range {v1 .. v7}, Lcom/mycompany/app/view/MyPopupMenu;-><init>(Lcom/mycompany/app/main/MainActivity;Landroid/view/View;Landroid/view/View;Ljava/util/ArrayList;ZLcom/mycompany/app/view/MyPopupMenu$MyPopupListener;)V
 
+    const/4 v0, 0x1
+
+    iput-boolean v0, v1, Lcom/mycompany/app/view/MyPopupMenu;->C:Z
+
     .line 164
     .line 165
     .line 166
@@ -4265,7 +4282,7 @@
 
     invoke-direct {v5}, Ljava/util/ArrayList;-><init>()V
 
-    const/16 v0, 0xa
+    const/16 v0, 0xb
 
     new-array v1, v0, [I
 
@@ -4326,6 +4343,12 @@
     sget v2, Lcom/github/kaki87/soulbrowser/R$string;->delete_tab:I
 
     const/16 v6, 0x9
+
+    aput v2, v1, v6
+
+    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->tab_homepage:I
+
+    const/16 v6, 0xa
 
     aput v2, v1, v6
 

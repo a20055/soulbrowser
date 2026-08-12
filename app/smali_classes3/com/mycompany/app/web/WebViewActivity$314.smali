@@ -534,6 +534,37 @@
     return v2
 
     :cond_close_next
+    const/16 v0, 0xa
+
+    if-ne p2, v0, :cond_home_long
+
+    const/4 p2, 0x0
+
+    invoke-static {p1, v1, p2}, Lcom/mycompany/app/web/TabHomepage;->a(Lcom/mycompany/app/web/WebViewActivity;IZ)V
+
+    return v2
+
+    :cond_home_long
+    const/16 v0, 0x3f2
+
+    if-ne p2, v0, :cond_home_ignore
+
+    const/4 p2, 0x1
+
+    invoke-static {p1, v1, p2}, Lcom/mycompany/app/web/TabHomepage;->a(Lcom/mycompany/app/web/WebViewActivity;IZ)V
+
+    return v2
+
+    :cond_home_ignore
+    const/16 v0, 0x3e8
+
+    if-lt p2, v0, :cond_open_with
+
+    const/4 p1, 0x0
+
+    return p1
+
+    :cond_open_with
     const/16 v0, 0x8
 
     .line 194

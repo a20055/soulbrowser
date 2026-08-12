@@ -68,6 +68,9 @@
 
 .field public z:F
 
+# When true, popup items forward long-press to MyPopupListener with id+1000
+.field public C:Z
+
 
 # direct methods
 .method public constructor <init>(Lcom/mycompany/app/main/MainActivity;Landroid/view/View;Landroid/view/View;Ljava/util/ArrayList;ZLcom/mycompany/app/view/MyPopupMenu$MyPopupListener;)V

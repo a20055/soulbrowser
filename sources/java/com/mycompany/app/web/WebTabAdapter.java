@@ -143,6 +143,8 @@ public class WebTabAdapter extends RecyclerView.Adapter<WebTabHolder> {
         public boolean o;
         public WebNestFrame p;
         public List q;
+        /** Per-tab homepage URL (DbBookTab3_table._rsv1). */
+        public String r;
     }
 
     /* loaded from: classes3.dex */

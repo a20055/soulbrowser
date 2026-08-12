@@ -756,7 +756,7 @@
 
     .line 202
     .line 203
-    const/16 v2, 0x3ff
+    const/16 v2, 0x7ff
 
     .line 204
     .line 205
@@ -769,9 +769,18 @@
 
     const/16 v2, 0x1ff
 
+    if-ne p1, v2, :cond_tab_menu_3ff
+
+    const/16 p1, 0x7ff
+
+    goto :cond_tab_menu
+
+    :cond_tab_menu_3ff
+    const/16 v2, 0x3ff
+
     if-ne p1, v2, :cond_tab_menu
 
-    const/16 p1, 0x3ff
+    const/16 p1, 0x7ff
 
     :cond_tab_menu
     .line 209

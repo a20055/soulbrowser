@@ -119,9 +119,9 @@ public class PrefWeb extends PrefCore {
         C = r2.f("mTabSwipeUp3", 30);
         D = r2.f("mTabSwipeDn3", 38);
         E = r2.d("mTabMulti", false);
-        int i2 = r2.f("mTabBarMenu", 0x3ff);
-        if (i2 == 0x1ff) {
-            i2 = 0x3ff;
+        int i2 = r2.f("mTabBarMenu", 0x7ff);
+        if (i2 == 0x1ff || i2 == 0x3ff) {
+            i2 = 0x7ff;
         }
         a0 = i2;
         b0 = r2.f("mTabFolderColor", -65536);

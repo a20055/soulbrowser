@@ -11847,6 +11847,9 @@ public class WebViewActivity extends MainActivity {
                     arrayList.add(new MyPopupAdapter.PopMenuItem(2, R.string.delete_all_tab));
                 }
                 arrayList.add(new MyPopupAdapter.PopMenuItem(9, R.string.delete_tab));
+                if (!z) {
+                    arrayList.add(new MyPopupAdapter.PopMenuItem(10, R.string.tab_homepage));
+                }
                 arrayList.add(new MyPopupAdapter.PopMenuItem(3, R.string.new_url));
                 arrayList.add(new MyPopupAdapter.PopMenuItem(4, R.string.group_url));
                 arrayList.add(new MyPopupAdapter.PopMenuItem(5, R.string.back_url));
@@ -11886,6 +11889,17 @@ public class WebViewActivity extends MainActivity {
                                 webViewActivity2.A2(i5);
                             }
                             return true;
+                        }
+                        if (i3 == 10) {
+                            D1home(webViewActivity2, i5, false);
+                            return true;
+                        }
+                        if (i3 == 1010) {
+                            D1home(webViewActivity2, i5, true);
+                            return true;
+                        }
+                        if (i3 >= 1000) {
+                            return false;
                         }
                         if (i3 == 0) {
                             webViewActivity2.U4();
@@ -11977,6 +11991,7 @@ public class WebViewActivity extends MainActivity {
                 });
                 webViewActivity.Y5 = myPopupMenu;
                 webViewActivity.Z0 = myPopupMenu;
+                myPopupMenu.C = true;
                 MyWebCoord myWebCoord = webViewActivity.f2;
                 if (myWebCoord == null) {
                     return;
@@ -25052,9 +25067,9 @@ public class WebViewActivity extends MainActivity {
             return;
         }
         ArrayList arrayList = new ArrayList();
-        int[] iArr = {R.string.group_other_tab, R.string.delete_other_tab, R.string.delete_all_tab, R.string.new_url, R.string.group_url, R.string.back_url, R.string.copy_url, R.string.share_url, R.string.open_with, R.string.delete_tab};
+        int[] iArr = {R.string.group_other_tab, R.string.delete_other_tab, R.string.delete_all_tab, R.string.new_url, R.string.group_url, R.string.back_url, R.string.copy_url, R.string.share_url, R.string.open_with, R.string.delete_tab, R.string.tab_homepage};
         int i2 = PrefWeb.a0;
-        for (int i3 = 0; i3 < 10; i3++) {
+        for (int i3 = 0; i3 < 11; i3++) {
             i = iArr[i3];
             if ((i2 & (1 << i3)) != 0) {
                 z = true;
@@ -25078,7 +25093,7 @@ public class WebViewActivity extends MainActivity {
             public final boolean b(View view2, int i4) {
                 WebViewActivity webViewActivity2 = WebViewActivity.this;
                 MyPopupMenu myPopupMenu2 = webViewActivity2.aA;
-                if (i4 < 0 || i4 >= 10 || myPopupMenu2 == null) {
+                if (i4 < 0 || i4 >= 11 || myPopupMenu2 == null) {
                     return true;
                 }
                 boolean z2 = !myPopupMenu2.d(i4);
@@ -25097,6 +25112,11 @@ public class WebViewActivity extends MainActivity {
         myPopupMenu.m = 3;
         webViewActivity.aA = myPopupMenu;
         webViewActivity.Z0 = myPopupMenu;
+    }
+
+    /** Tab homepage: navigate when set; first click or long-press confirms set. */
+    public static void D1home(WebViewActivity webViewActivity, int i, boolean z) {
+        TabHomepage.a(webViewActivity, i, z);
     }
 
     public final boolean W5() {

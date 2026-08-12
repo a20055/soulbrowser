@@ -281,6 +281,61 @@
     return-void
 .end method
 
+.method public constructor <init>(Landroid/app/Activity;Ljava/lang/String;Lcom/mycompany/app/dialog/DialogConfirm$DialogConfListener;)V
+    .locals 1
+
+    .line 81
+    invoke-direct {p0, p1}, Lcom/mycompany/app/view/MyDialogBottom;-><init>(Landroid/content/Context;)V
+
+    .line 82
+    invoke-virtual {p0}, Landroid/app/Dialog;->getContext()Landroid/content/Context;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/mycompany/app/dialog/DialogConfirm;->a0:Landroid/content/Context;
+
+    .line 83
+    iput-object p3, p0, Lcom/mycompany/app/dialog/DialogConfirm;->b0:Lcom/mycompany/app/dialog/DialogConfirm$DialogConfListener;
+
+    const/4 p1, 0x0
+
+    .line 84
+    iput-boolean p1, p0, Lcom/mycompany/app/dialog/DialogConfirm;->d0:Z
+
+    .line 85
+    iput-object p2, p0, Lcom/mycompany/app/dialog/DialogConfirm;->f0:Ljava/lang/String;
+
+    .line 86
+    iput-boolean p1, p0, Lcom/mycompany/app/dialog/DialogConfirm;->p0:Z
+
+    .line 87
+    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->ok:I
+
+    iput p1, p0, Lcom/mycompany/app/dialog/DialogConfirm;->q0:I
+
+    .line 88
+    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->cancel:I
+
+    iput p1, p0, Lcom/mycompany/app/dialog/DialogConfirm;->r0:I
+
+    .line 89
+    iget-object p1, p0, Lcom/mycompany/app/view/MyDialogBottom;->i:Landroid/os/Handler;
+
+    if-nez p1, :cond_0
+
+    return-void
+
+    .line 89
+    :cond_0
+    new-instance p2, Lcom/mycompany/app/dialog/DialogConfirm$2;
+
+    invoke-direct {p2, p0}, Lcom/mycompany/app/dialog/DialogConfirm$2;-><init>(Lcom/mycompany/app/dialog/DialogConfirm;)V
+
+    invoke-virtual {p1, p2}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    return-void
+.end method
+
 .method public constructor <init>(Landroid/app/Activity;Ljava/lang/String;ZLcom/mycompany/app/dialog/DialogConfirm$DialogConfListener;)V
     .locals 0
 

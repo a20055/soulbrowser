@@ -48,3 +48,6 @@
 .field public p:Lcom/mycompany/app/web/WebNestFrame;
 
 .field public q:Ljava/util/List;
+
+# Per-tab homepage URL (persisted in DbBookTab3_table._rsv1)
+.field public r:Ljava/lang/String;

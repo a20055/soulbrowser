@@ -275,8 +275,19 @@ public class DbBookTab extends SQLiteOpenHelper {
             contentValues.put("_color", Integer.valueOf(webTabItem.g));
             contentValues.put("_path", Z2);
             contentValues.put("_title", webTabItem.k);
+            contentValues.put("_rsv1", webTabItem.r);
             contentValues.put("_desk", Integer.valueOf(webTabItem.l ? 1 : 0));
             DbUtil.e(b(context).getWritableDatabase(), "DbBookTab3_table", contentValues);
+        }
+    }
+
+    /** Persists per-tab homepage URL into unused column _rsv1. */
+    public static void B(Context context, long j, String str) {
+        if (context != null && j > 0) {
+            String[] strArr = {Long.toString(j)};
+            ContentValues contentValues = new ContentValues();
+            contentValues.put("_rsv1", str);
+            DbUtil.h(b(context).getWritableDatabase(), "DbBookTab3_table", contentValues, "_uid=?", strArr);
         }
     }
 

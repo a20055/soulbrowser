@@ -148,6 +148,14 @@
     .line 57
     iput-object v8, v2, Lcom/mycompany/app/view/MyPopupAdapter;->j:Lcom/mycompany/app/view/MyLinkView$MainLinkListener;
 
+    iget-boolean v4, v0, Lcom/mycompany/app/view/MyPopupMenu;->C:Z
+
+    if-eqz v4, :cond_long_skip
+
+    # Reuse click listener; MyPopupAdapter$2 adds 1000 to the item id on long-press
+    iput-object v8, v2, Lcom/mycompany/app/view/MyPopupAdapter;->k:Lcom/mycompany/app/view/MyLinkView$MainLinkListener;
+
+    :cond_long_skip
     .line 58
     .line 59
     if-nez v6, :cond_2

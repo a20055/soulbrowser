@@ -50,6 +50,8 @@ public class MyPopupMenu extends MyPopupWrap {
     public float w;
     public boolean x;
     public float z;
+    /** When true, item long-press is forwarded to MyPopupListener with id+1000. */
+    public boolean C;
     public final Runnable y = new Runnable() { // from class: com.mycompany.app.view.MyPopupMenu.10
         @Override // java.lang.Runnable
         public final void run() {

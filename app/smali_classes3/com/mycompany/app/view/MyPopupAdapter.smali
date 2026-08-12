@@ -35,6 +35,9 @@
 
 .field public j:Lcom/mycompany/app/view/MyLinkView$MainLinkListener;
 
+# Optional long-press listener (same MainLinkListener contract as j)
+.field public k:Lcom/mycompany/app/view/MyLinkView$MainLinkListener;
+
 
 # virtual methods
 .method public final d()I
@@ -209,6 +212,12 @@
     .line 50
     .line 51
     invoke-virtual {v1, v3}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    new-instance v3, Lcom/mycompany/app/view/MyPopupAdapter$2;
+
+    invoke-direct {v3, p0}, Lcom/mycompany/app/view/MyPopupAdapter$2;-><init>(Lcom/mycompany/app/view/MyPopupAdapter;)V
+
+    invoke-virtual {v1, v3}, Landroid/view/View;->setOnLongClickListener(Landroid/view/View$OnLongClickListener;)V
 
     .line 52
     .line 53

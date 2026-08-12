@@ -55,7 +55,7 @@
 
     if-ltz p2, :cond_done
 
-    const/16 v0, 0xa
+    const/16 v0, 0xb
 
     if-lt p2, v0, :cond_toggle
 

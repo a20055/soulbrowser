@@ -21,6 +21,7 @@ public class MyPopupAdapter extends RecyclerView.Adapter<ListHolder> {
     public boolean h;
     public int i;
     public MyLinkView.MainLinkListener j;
+    public MyLinkView.MainLinkListener k;
 
     /* loaded from: classes3.dex */
     public static class ListHolder extends RecyclerView.ViewHolder {
@@ -75,6 +76,19 @@ public class MyPopupAdapter extends RecyclerView.Adapter<ListHolder> {
                     return;
                 }
                 myPopupAdapter.j.a(view2, v2.f18880a);
+            }
+        });
+        view.setOnLongClickListener(new View.OnLongClickListener() { // from class: com.mycompany.app.view.MyPopupAdapter.2
+            @Override // android.view.View.OnLongClickListener
+            public final boolean onLongClick(View view2) {
+                Object tag;
+                PopMenuItem v2;
+                MyPopupAdapter myPopupAdapter = MyPopupAdapter.this;
+                if (myPopupAdapter.k == null || (tag = view2.getTag()) == null || !(tag instanceof ListHolder) || (v2 = myPopupAdapter.v(((ListHolder) tag).c())) == null || v2.g) {
+                    return false;
+                }
+                myPopupAdapter.k.a(view2, v2.f18880a + 1000);
+                return true;
             }
         });
         View view2 = listHolder.u;

@@ -1674,6 +1674,8 @@
 
 .field public static set_homepage:I = 0x7f120474
 
+.field public static set_homepage_confirm:I = 0x7f120592
+
 .field public static set_reset_guide:I = 0x7f120475
 
 .field public static set_startpage:I = 0x7f120476
@@ -1887,6 +1889,10 @@
 .field public static tab_guide_1:I = 0x7f1204e1
 
 .field public static tab_guide_2:I = 0x7f1204e2
+
+.field public static tab_homepage:I = 0x7f120591
+
+.field public static tab_homepage_set:I = 0x7f120593
 
 .field public static tab_image:I = 0x7f1204e3
 

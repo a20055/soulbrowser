@@ -729,6 +729,27 @@ public class DialogConfirm extends MyDialogBottom {
         super.dismiss();
     }
 
+    public DialogConfirm(Activity activity, String str, DialogConfListener dialogConfListener) {
+        super(activity);
+        this.a0 = getContext();
+        this.b0 = dialogConfListener;
+        this.d0 = false;
+        this.f0 = str;
+        this.p0 = false;
+        this.q0 = R.string.ok;
+        this.r0 = R.string.cancel;
+        Handler handler = this.i;
+        if (handler == null) {
+            return;
+        }
+        handler.post(new Runnable() { // from class: com.mycompany.app.dialog.DialogConfirm.2
+            @Override // java.lang.Runnable
+            public final void run() {
+                DialogConfirm.B(DialogConfirm.this);
+            }
+        });
+    }
+
     public DialogConfirm(Activity activity, String str, boolean z, DialogConfListener dialogConfListener) {
         super(activity);
         this.a0 = getContext();

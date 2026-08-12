@@ -1663,6 +1663,22 @@
     .line 289
     :goto_6
     iput-boolean v1, v15, Lcom/mycompany/app/web/WebTabAdapter$WebTabItem;->l:Z
+
+    const-string v1, "_rsv1"
+
+    invoke-interface {v5, v1}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
+
+    move-result v1
+
+    if-ltz v1, :cond_rsv1_skip
+
+    invoke-interface {v5, v1}, Landroid/database/Cursor;->getString(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    iput-object v1, v15, Lcom/mycompany/app/web/WebTabAdapter$WebTabItem;->r:Ljava/lang/String;
+
+    :cond_rsv1_skip
     :try_end_7
     .catch Ljava/lang/Exception; {:try_start_7 .. :try_end_7} :catch_4
 
@@ -3182,6 +3198,12 @@
     .line 86
     invoke-virtual {v1, p2, v0}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
 
+    const-string p2, "_rsv1"
+
+    iget-object v0, p1, Lcom/mycompany/app/web/WebTabAdapter$WebTabItem;->r:Ljava/lang/String;
+
+    invoke-virtual {v1, p2, v0}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
+
     .line 87
     .line 88
     .line 89
@@ -3233,6 +3255,56 @@
     .line 113
     :cond_1
     :goto_0
+    return-void
+.end method
+
+# Updates per-tab homepage URL in _rsv1 for an existing tab uid.
+.method public static B(Landroid/content/Context;JLjava/lang/String;)V
+    .locals 3
+
+    if-eqz p0, :cond_ret
+
+    const-wide/16 v0, 0x0
+
+    cmp-long v0, p1, v0
+
+    if-lez v0, :cond_ret
+
+    new-instance v0, Landroid/content/ContentValues;
+
+    invoke-direct {v0}, Landroid/content/ContentValues;-><init>()V
+
+    const-string v1, "_rsv1"
+
+    invoke-virtual {v0, v1, p3}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
+
+    const/4 v1, 0x1
+
+    new-array v1, v1, [Ljava/lang/String;
+
+    invoke-static {p1, p2}, Ljava/lang/Long;->toString(J)Ljava/lang/String;
+
+    move-result-object p1
+
+    const/4 p2, 0x0
+
+    aput-object p1, v1, p2
+
+    invoke-static {p0}, Lcom/mycompany/app/db/book/DbBookTab;->b(Landroid/content/Context;)Lcom/mycompany/app/db/book/DbBookTab;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Landroid/database/sqlite/SQLiteOpenHelper;->getWritableDatabase()Landroid/database/sqlite/SQLiteDatabase;
+
+    move-result-object p0
+
+    const-string p1, "DbBookTab3_table"
+
+    const-string p2, "_uid=?"
+
+    invoke-static {p0, p1, v0, p2, v1}, Lcom/mycompany/app/db/DbUtil;->h(Landroid/database/sqlite/SQLiteDatabase;Ljava/lang/String;Landroid/content/ContentValues;Ljava/lang/String;[Ljava/lang/String;)I
+
+    :cond_ret
     return-void
 .end method
 
