@@ -57,16 +57,27 @@ jobs:
           chmod +x scripts/build.sh
           ./scripts/build.sh
 
-      - name: Upload APK artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: soul-browser-apk
-          path: dist/*.apk
-          if-no-files-found: error
+      - name: Resolve signed APK
+        id: apk
+        run: |
+          shopt -s nullglob
+          candidates=()
+          for f in dist/soul-browser-*.apk; do
+            case "$f" in
+              *-unsigned.apk|*-aligned.apk) ;;
+              *) candidates+=("$f") ;;
+            esac
+          done
+          if [[ ${#candidates[@]} -ne 1 ]]; then
+            echo "Expected exactly one signed APK, found: ${candidates[*]:-none}" >&2
+            ls -la dist/ || true
+            exit 1
+          fi
+          echo "path=${candidates[0]}" >> "$GITHUB_OUTPUT"
 
-      - name: Upload unsigned APK artifact
-        uses: actions/upload-artifact@v4
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v7
         with:
-          name: soul-browser-unsigned-apk
-          path: dist/*-unsigned.apk
-          if-no-files-found: warn
+          path: ${{ steps.apk.outputs.path }}
+          archive: false
+          if-no-files-found: error
