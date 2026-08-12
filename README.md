@@ -4,7 +4,7 @@ Decompiled and recreated source for [Soul Browser](https://play.google.com/store
 
 **Package ID:** `com.github.kaki87.soulbrowser` (installs alongside the original app)  
 **App label:** Soul Rebuild  
-**Version:** 2.0.0-testing.43 (versionCode 2000043)  
+**Version:** base in `VERSION`. CI writes `{VERSION}` on `main`, or `{VERSION}-testing.{run_number}{run_attempt}` on other branches (and a matching `versionCode`).  
 
 **Original developer:** SoulSoft
 

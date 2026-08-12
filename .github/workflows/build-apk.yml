@@ -13,6 +13,33 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Set app version
+        run: |
+          set -euo pipefail
+          VERSION="$(tr -d '[:space:]' < VERSION)"
+          if [[ ! "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "VERSION must be MAJOR.MINOR.PATCH, got: ${VERSION}" >&2
+            exit 1
+          fi
+
+          IFS=. read -r MAJOR MINOR PATCH <<< "$VERSION"
+          VERSION_CODE_BASE=$((MAJOR * 1000000 + MINOR * 1000 + PATCH))
+
+          if [[ "${{ github.ref }}" == "refs/heads/main" ]]; then
+            VERSION_NAME="$VERSION"
+            VERSION_CODE="$VERSION_CODE_BASE"
+          else
+            TESTING_VERSION="${{ github.run_number }}${{ github.run_attempt }}"
+            VERSION_NAME="${VERSION}-testing.${TESTING_VERSION}"
+            VERSION_CODE=$((VERSION_CODE_BASE + TESTING_VERSION))
+          fi
+
+          echo "versionName=${VERSION_NAME}"
+          echo "versionCode=${VERSION_CODE}"
+
+          sed -i "s/^  versionCode:.*/  versionCode: ${VERSION_CODE}/" app/apktool.yml
+          sed -i "s/^  versionName:.*/  versionName: ${VERSION_NAME}/" app/apktool.yml
+
       - name: Set up Java
         uses: actions/setup-java@v4
         with:
