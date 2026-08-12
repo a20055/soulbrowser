@@ -7074,6 +7074,19 @@
     .line 477
     .line 478
     :cond_28
+    # Preview lives in a Dialog window, so Activity.dispatchTouchEvent never
+    # clears element long-press state. Clear it here on ACTION_DOWN.
+    iget-object v1, p0, Lcom/mycompany/app/dialog/DialogWebView;->b0:Lcom/mycompany/app/main/MainActivity;
+
+    instance-of v5, v1, Lcom/mycompany/app/web/WebViewActivity;
+
+    if-eqz v5, :cond_sb_clear
+
+    check-cast v1, Lcom/mycompany/app/web/WebViewActivity;
+
+    invoke-virtual {v1}, Lcom/mycompany/app/web/WebViewActivity;->resetElementLongPress()V
+
+    :cond_sb_clear
     iput v3, p0, Lcom/mycompany/app/dialog/DialogWebView;->Y0:I
 
     .line 479

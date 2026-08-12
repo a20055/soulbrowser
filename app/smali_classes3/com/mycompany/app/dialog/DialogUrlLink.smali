@@ -420,6 +420,30 @@
 
     .line 21
     .line 22
+    # Ignore Block link/area while Preview is open.
+    const/16 p1, 0xb
+
+    if-ne p2, p1, :cond_block_check_area
+
+    goto :cond_block_preview
+
+    :cond_block_check_area
+    const/16 p1, 0xc
+
+    if-ne p2, p1, :cond_link_ok
+
+    :cond_block_preview
+    iget-object p1, p0, Lcom/mycompany/app/dialog/DialogUrlLink;->a0:Lcom/mycompany/app/web/WebViewActivity;
+
+    if-eqz p1, :cond_link_ok
+
+    iget-object p1, p1, Lcom/mycompany/app/web/WebViewActivity;->c7:Lcom/mycompany/app/dialog/DialogWebView;
+
+    if-eqz p1, :cond_link_ok
+
+    return-void
+
+    :cond_link_ok
     iget-object p1, p0, Lcom/mycompany/app/dialog/DialogUrlLink;->c0:Ljava/lang/String;
 
     .line 23
@@ -467,6 +491,30 @@
 
     .line 43
     .line 44
+    # Ignore Block image/area while Preview is open.
+    const/16 v1, 0xb
+
+    if-ne p2, v1, :cond_img_check_area
+
+    goto :cond_img_preview
+
+    :cond_img_check_area
+    const/16 v1, 0xc
+
+    if-ne p2, v1, :cond_img_ok
+
+    :cond_img_preview
+    iget-object v1, p0, Lcom/mycompany/app/dialog/DialogUrlLink;->a0:Lcom/mycompany/app/web/WebViewActivity;
+
+    if-eqz v1, :cond_img_ok
+
+    iget-object v1, v1, Lcom/mycompany/app/web/WebViewActivity;->c7:Lcom/mycompany/app/dialog/DialogWebView;
+
+    if-eqz v1, :cond_img_ok
+
+    return-void
+
+    :cond_img_ok
     iget-object v1, p0, Lcom/mycompany/app/dialog/DialogUrlLink;->f0:Ljava/lang/String;
 
     .line 45
@@ -2444,6 +2492,8 @@
     .line 44
     invoke-virtual {v0, v2}, Lcom/mycompany/app/view/MyLinkView;->setItems(Ljava/util/List;)V
 
+    invoke-virtual {p0, v0}, Lcom/mycompany/app/dialog/DialogUrlLink;->greyPreviewBlockItems(Lcom/mycompany/app/view/MyLinkView;)V
+
     .line 45
     .line 46
     .line 47
@@ -2620,6 +2670,8 @@
 
     .line 45
     invoke-virtual {v0, v2}, Lcom/mycompany/app/view/MyLinkView;->setItems(Ljava/util/List;)V
+
+    invoke-virtual {p0, v0}, Lcom/mycompany/app/dialog/DialogUrlLink;->greyPreviewBlockItems(Lcom/mycompany/app/view/MyLinkView;)V
 
     .line 46
     .line 47
@@ -3312,6 +3364,94 @@
     :goto_0
     return-void
 .end method
+
+
+.method public final greyPreviewBlockItems(Lcom/mycompany/app/view/MyLinkView;)V
+    .locals 6
+
+    if-eqz p1, :cond_ret
+
+    iget-object v0, p0, Lcom/mycompany/app/dialog/DialogUrlLink;->a0:Lcom/mycompany/app/web/WebViewActivity;
+
+    if-eqz v0, :cond_ret
+
+    iget-object v0, v0, Lcom/mycompany/app/web/WebViewActivity;->c7:Lcom/mycompany/app/dialog/DialogWebView;
+
+    if-eqz v0, :cond_ret
+
+    # Preview open: grey Block link/image (11) and Block area (12) when present.
+    iget-object v0, p1, Lcom/mycompany/app/view/MyLinkView;->L:Ljava/util/List;
+
+    iget-object v1, p1, Lcom/mycompany/app/view/MyLinkView;->N:Ljava/util/ArrayList;
+
+    if-eqz v0, :cond_ret
+
+    if-eqz v1, :cond_ret
+
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    move-result v2
+
+    const/4 v3, 0x0
+
+    :cond_loop
+    if-ge v3, v2, :cond_ret
+
+    invoke-interface {v0, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Lcom/mycompany/app/view/MyLinkView$MainLinkItem;
+
+    if-eqz v4, :cond_next
+
+    iget v4, v4, Lcom/mycompany/app/view/MyLinkView$MainLinkItem;->a:I
+
+    const/16 v5, 0xb
+
+    if-ne v4, v5, :cond_check_area
+
+    goto :cond_do_grey
+
+    :cond_check_area
+    const/16 v5, 0xc
+
+    if-ne v4, v5, :cond_next
+
+    :cond_do_grey
+    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
+
+    move-result v4
+
+    if-ge v3, v4, :cond_next
+
+    invoke-virtual {v1, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Landroid/view/View;
+
+    if-eqz v4, :cond_next
+
+    const v5, 0x3e4ccccd    # 0.2f
+
+    invoke-virtual {v4, v5}, Landroid/view/View;->setAlpha(F)V
+
+    const/4 v5, 0x0
+
+    invoke-virtual {v4, v5}, Landroid/view/View;->setEnabled(Z)V
+
+    invoke-virtual {v4, v5}, Landroid/view/View;->setClickable(Z)V
+
+    :cond_next
+    add-int/lit8 v3, v3, 0x1
+
+    goto :cond_loop
+
+    :cond_ret
+    return-void
+.end method
+
 
 .method public final dismiss()V
     .locals 5

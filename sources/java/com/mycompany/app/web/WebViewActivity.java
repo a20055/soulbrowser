@@ -21326,6 +21326,67 @@ public class WebViewActivity extends MainActivity {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
+
+    /** Clear element long-press state (mo/no/oo/po/so/uo/vo/…). */
+    public final void resetElementLongPress() {
+        this.mo = null;
+        this.no = null;
+        this.oo = null;
+        this.qo = null;
+        this.ro = null;
+        this.po = false;
+        this.so = false;
+        this.to = false;
+        this.uo = false;
+        this.vo = false;
+        this.wo = false;
+    }
+
+    /**
+     * Drive link/image HitTest for page Preview ({@code DialogWebView} / {@code c7}).
+     * Activity context menus do not reliably fire for WebViews inside Dialog windows,
+     * and {@code z1} normally aborts while Preview keeps {@code J5()} true.
+     */
+    public final boolean handleWebNestLongClick(WebNestView webNestView) {
+        if (webNestView == null || this.k7 != null || this.R5 != null) {
+            return false;
+        }
+        if (this.m6 != null) {
+            return true;
+        }
+        resetElementLongPress();
+        try {
+            WebView.HitTestResult hit = webNestView.getHitTestResult();
+            if (hit == null) {
+                return false;
+            }
+            int type = hit.getType();
+            String link = null;
+            String image = null;
+            if (type == 5 || type == 8) {
+                image = hit.getExtra();
+            } else if (type == 7) {
+                link = hit.getExtra();
+            } else {
+                return false;
+            }
+            if (this.c7 != null) {
+                if (TextUtils.isEmpty(link) && TextUtils.isEmpty(image)) {
+                    // fall through to AnchorHandler
+                } else {
+                    MainUtil.l7(webNestView);
+                    z1(this, link, image, false, null, true);
+                    return true;
+                }
+            }
+            this.so = true;
+            webNestView.requestFocusNodeHref(new AnchorHandler(this, link, image).obtainMessage());
+            return true;
+        } catch (Exception unused) {
+            return false;
+        }
+    }
+
     public final void P7() {
         /*
             r6 = this;
@@ -31184,6 +31245,26 @@ public class WebViewActivity extends MainActivity {
         switch (i) {
             case 1:
                 G4();
+                if (this.c7 != null) {
+                    if (!TextUtils.isEmpty(str)) {
+                        this.d7 = str;
+                        this.c7.i0 = str;
+                        if (this.c7.A0 != null) {
+                            this.c7.A0.setText(str);
+                        }
+                        if (this.c7.F0 != null) {
+                            this.c7.F0.setText(str);
+                        }
+                        if (this.c7.J0 != null) {
+                            this.c7.P();
+                            String normalized = MainUtil.q4(null, str);
+                            if (!TextUtils.isEmpty(normalized)) {
+                                this.c7.J0.z(normalized, null);
+                            }
+                        }
+                    }
+                    return;
+                }
                 G9(str, 0, null, false);
                 return;
             case 2:

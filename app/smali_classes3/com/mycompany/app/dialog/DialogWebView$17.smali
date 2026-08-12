@@ -90,6 +90,35 @@
     :goto_0
     invoke-virtual {v1, v2}, Landroid/view/View;->setVerticalScrollBarEnabled(Z)V
 
+    # Preview WebNestView: Activity context menus do not reliably fire inside a
+    # Dialog window, so drive HitTest from OnLongClickListener.
+    iget-object v2, v0, Lcom/mycompany/app/dialog/DialogWebView;->b0:Lcom/mycompany/app/main/MainActivity;
+
+    instance-of v4, v2, Lcom/mycompany/app/web/WebViewActivity;
+
+    if-eqz v4, :cond_sb_lp
+
+    check-cast v2, Lcom/mycompany/app/web/WebViewActivity;
+
+    invoke-virtual {v2, v1}, Landroid/app/Activity;->registerForContextMenu(Landroid/view/View;)V
+
+    const/4 v4, 0x1
+
+    invoke-virtual {v1, v4}, Landroid/view/View;->setLongClickable(Z)V
+
+    new-instance v4, Lcom/mycompany/app/dialog/DialogWebView$LongClick;
+
+    invoke-direct {v4, v0}, Lcom/mycompany/app/dialog/DialogWebView$LongClick;-><init>(Lcom/mycompany/app/dialog/DialogWebView;)V
+
+    invoke-virtual {v1, v4}, Landroid/view/View;->setOnLongClickListener(Landroid/view/View$OnLongClickListener;)V
+
+    new-instance v4, Lcom/mycompany/app/dialog/DialogWebView$PreviewTouch;
+
+    invoke-direct {v4, v0}, Lcom/mycompany/app/dialog/DialogWebView$PreviewTouch;-><init>(Lcom/mycompany/app/dialog/DialogWebView;)V
+
+    invoke-virtual {v1, v4}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
+
+    :cond_sb_lp
     .line 26
     .line 27
     .line 28

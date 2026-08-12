@@ -22106,9 +22106,17 @@
     .line 22
     if-eqz v4, :cond_2
 
-    .line 23
-    .line 24
-    goto/16 :goto_5
+    # J5 is true while Preview (c7) is open. Still allow DialogUrlLink
+    # above Preview when no link menu is already showing.
+    iget-object v4, p0, Lcom/mycompany/app/web/WebViewActivity;->c7:Lcom/mycompany/app/dialog/DialogWebView;
+
+    # Abort only when busy for a reason other than Preview.
+    if-eqz v4, :goto_5
+
+    iget-object v4, p0, Lcom/mycompany/app/web/WebViewActivity;->m6:Lcom/mycompany/app/dialog/DialogUrlLink;
+
+    # Abort if a link menu is already showing.
+    if-nez v4, :goto_5
 
     .line 25
     .line 26
@@ -45732,6 +45740,195 @@
     :cond_b
     :goto_0
     return-void
+.end method
+
+
+.method public final resetElementLongPress()V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->mo:Ljava/lang/String;
+
+    iput-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->no:Ljava/lang/String;
+
+    iput-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->oo:Ljava/lang/String;
+
+    iput-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->qo:Ljava/lang/String;
+
+    iput-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->ro:Ljava/lang/String;
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Lcom/mycompany/app/web/WebViewActivity;->po:Z
+
+    iput-boolean v0, p0, Lcom/mycompany/app/web/WebViewActivity;->so:Z
+
+    iput-boolean v0, p0, Lcom/mycompany/app/web/WebViewActivity;->to:Z
+
+    iput-boolean v0, p0, Lcom/mycompany/app/web/WebViewActivity;->uo:Z
+
+    iput-boolean v0, p0, Lcom/mycompany/app/web/WebViewActivity;->vo:Z
+
+    iput-boolean v0, p0, Lcom/mycompany/app/web/WebViewActivity;->wo:Z
+
+    return-void
+.end method
+
+.method public final handleWebNestLongClick(Lcom/mycompany/app/web/WebNestView;)Z
+    .locals 9
+
+    const/4 v8, 0x0
+
+    if-nez p1, :cond_0
+
+    return v8
+
+    :cond_0
+    iget-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->k7:Lcom/mycompany/app/wview/WebAreaView;
+
+    if-nez v0, :cond_1
+
+    iget-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->R5:Lcom/mycompany/app/web/WebVideoFrame;
+
+    if-eqz v0, :cond_2
+
+    :cond_1
+    return v8
+
+    :cond_2
+    iget-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->m6:Lcom/mycompany/app/dialog/DialogUrlLink;
+
+    if-eqz v0, :cond_debounced
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_debounced
+    invoke-virtual {p0}, Lcom/mycompany/app/web/WebViewActivity;->resetElementLongPress()V
+
+    :try_start_0
+    invoke-virtual {p1}, Landroid/webkit/WebView;->getHitTestResult()Landroid/webkit/WebView$HitTestResult;
+
+    move-result-object v0
+
+    if-nez v0, :cond_3
+
+    return v8
+
+    :cond_3
+    invoke-virtual {v0}, Landroid/webkit/WebView$HitTestResult;->getType()I
+
+    move-result v1
+
+    const/4 v6, 0x0
+
+    const/4 v3, 0x5
+
+    if-ne v1, v3, :cond_4
+
+    invoke-virtual {v0}, Landroid/webkit/WebView$HitTestResult;->getExtra()Ljava/lang/String;
+
+    move-result-object v3
+
+    move-object v2, v6
+
+    goto :goto_hit
+
+    :cond_4
+    const/4 v3, 0x7
+
+    if-ne v1, v3, :cond_5
+
+    invoke-virtual {v0}, Landroid/webkit/WebView$HitTestResult;->getExtra()Ljava/lang/String;
+
+    move-result-object v2
+
+    move-object v3, v6
+
+    goto :goto_hit
+
+    :cond_5
+    const/16 v3, 0x8
+
+    if-ne v1, v3, :cond_6
+
+    invoke-virtual {v0}, Landroid/webkit/WebView$HitTestResult;->getExtra()Ljava/lang/String;
+
+    move-result-object v3
+
+    move-object v2, v6
+
+    goto :goto_hit
+
+    :cond_6
+    return v8
+
+    :goto_hit
+    iget-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->c7:Lcom/mycompany/app/dialog/DialogWebView;
+
+    if-eqz v0, :cond_tab
+
+    invoke-static {v2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_prev_have
+
+    invoke-static {v3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_prev_have
+
+    goto :cond_tab
+
+    :cond_prev_have
+    # Haptic feedback for Preview link/image long-press.
+    invoke-static {p1}, Lcom/mycompany/app/main/MainUtil;->l7(Landroid/view/View;)V
+
+    move-object v0, p0
+
+    move-object v1, v2
+
+    move-object v2, v3
+
+    const/4 v3, 0x0
+
+    move-object v4, v6
+
+    const/4 v5, 0x1
+
+    invoke-static/range {v0 .. v5}, Lcom/mycompany/app/web/WebViewActivity;->z1(Lcom/mycompany/app/web/WebViewActivity;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;Z)V
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_tab
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Lcom/mycompany/app/web/WebViewActivity;->so:Z
+
+    new-instance v0, Lcom/mycompany/app/web/WebViewActivity$AnchorHandler;
+
+    invoke-direct {v0, p0, v2, v3}, Lcom/mycompany/app/web/WebViewActivity$AnchorHandler;-><init>(Lcom/mycompany/app/web/WebViewActivity;Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {v0}, Landroid/os/Handler;->obtainMessage()Landroid/os/Message;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Landroid/webkit/WebView;->requestFocusNodeHref(Landroid/os/Message;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :catch_0
+    return v8
 .end method
 
 .method public final P7()V
@@ -75525,7 +75722,7 @@
 .end method
 
 .method public final g6(ILjava/lang/String;Ljava/lang/String;)V
-    .locals 2
+    .locals 5
 
     .line 1
     const/4 v0, 0x1
@@ -75851,6 +76048,10 @@
     .line 158
     .line 159
     .line 160
+    iget-object v2, p0, Lcom/mycompany/app/web/WebViewActivity;->c7:Lcom/mycompany/app/dialog/DialogWebView;
+
+    if-nez v2, :cond_g6_preview_nav
+
     const/4 p1, 0x0
 
     .line 161
@@ -75859,6 +76060,87 @@
     .line 162
     .line 163
     .line 164
+    return-void
+
+    :cond_g6_preview_nav
+    invoke-static {p2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_g6_preview_done
+
+    iput-object p2, p0, Lcom/mycompany/app/web/WebViewActivity;->d7:Ljava/lang/String;
+
+    # Keep DialogWebView URL state in sync with the link being opened.
+    iput-object p2, v2, Lcom/mycompany/app/dialog/DialogWebView;->i0:Ljava/lang/String;
+
+    iget-object v3, v2, Lcom/mycompany/app/dialog/DialogWebView;->A0:Lcom/mycompany/app/view/MyEditPure;
+
+    if-eqz v3, :cond_g6_preview_f0
+
+    invoke-virtual {v3, p2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    :cond_g6_preview_f0
+    iget-object v3, v2, Lcom/mycompany/app/dialog/DialogWebView;->F0:Lcom/mycompany/app/view/MyEditPure;
+
+    if-eqz v3, :cond_g6_preview_load
+
+    invoke-virtual {v3, p2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    :cond_g6_preview_load
+    iget-object v3, v2, Lcom/mycompany/app/dialog/DialogWebView;->J0:Lcom/mycompany/app/web/WebNestView;
+
+    if-eqz v3, :cond_g6_preview_done
+
+    const/4 v4, 0x1
+
+    iput-boolean v4, v2, Lcom/mycompany/app/dialog/DialogWebView;->k1:Z
+
+    iput-object p2, v2, Lcom/mycompany/app/dialog/DialogWebView;->m1:Ljava/lang/String;
+
+    invoke-virtual {v2}, Lcom/mycompany/app/dialog/DialogWebView;->P()V
+
+    const/4 v4, 0x0
+
+    invoke-static {v4, p2}, Lcom/mycompany/app/main/MainUtil;->q4(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-static {p2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_g6_preview_done
+
+    # Prefer JS navigation — WebNestView.z can no-op for dialog-hosted views.
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v4, "window.location.assign(\""
+
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v4, "\");"
+
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    const/4 v4, 0x0
+
+    invoke-virtual {v3, v0, v4}, Landroid/webkit/WebView;->evaluateJavascript(Ljava/lang/String;Landroid/webkit/ValueCallback;)V
+
+    invoke-virtual {v3, p2, v4}, Lcom/mycompany/app/web/WebNestView;->z(Ljava/lang/String;Ljava/lang/String;)V
+
+    # loadUrl as fallback when WebNestView.z no-ops (dialog-hosted c flag).
+    invoke-virtual {v3, p2}, Landroid/webkit/WebView;->loadUrl(Ljava/lang/String;)V
+
+    :cond_g6_preview_done
     return-void
 
     .line 165
@@ -94876,7 +95158,10 @@
 .end method
 
 .method public final onCreateContextMenu(Landroid/view/ContextMenu;Landroid/view/View;Landroid/view/ContextMenu$ContextMenuInfo;)V
-    .locals 3
+    .locals 4
+
+    # Preserve long-pressed view (p2) before pinterest block clobbers locals.
+    move-object v3, p2
 
     .line 1
     iget-object p1, p0, Lcom/mycompany/app/web/WebViewActivity;->B8:Ljava/lang/String;
@@ -94978,6 +95263,18 @@
 
     .line 48
     :cond_3
+    # Prefer the view that was long-pressed when it is a WebNestView (Preview J0).
+    instance-of p1, v3, Lcom/mycompany/app/web/WebNestView;
+
+    if-eqz p1, :cond_3b
+
+    move-object p1, v3
+
+    check-cast p1, Lcom/mycompany/app/web/WebNestView;
+
+    goto :cond_4
+
+    :cond_3b
     iget-object p1, p0, Lcom/mycompany/app/web/WebViewActivity;->I2:Lcom/mycompany/app/web/WebNestView;
 
     .line 49
@@ -94991,6 +95288,9 @@
     .line 53
     :cond_4
     :try_start_0
+    # Keep nest view in v3 for requestFocusNodeHref below.
+    move-object v3, p1
+
     invoke-virtual {p1}, Landroid/webkit/WebView;->getHitTestResult()Landroid/webkit/WebView$HitTestResult;
 
     .line 54
@@ -95098,7 +95398,8 @@
     .line 97
     .line 98
     .line 99
-    iget-object p1, p0, Lcom/mycompany/app/web/WebViewActivity;->I2:Lcom/mycompany/app/web/WebNestView;
+    # Use the same WebNestView that was HitTested (Preview or tab).
+    move-object p1, v3
 
     .line 100
     .line 101
