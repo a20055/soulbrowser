@@ -8172,62 +8172,11 @@
     .line 38
     :catch_0
     :cond_3
-    const/4 v1, 0x1
-
-    .line 39
-    if-ne p0, v1, :cond_4
-
-    .line 40
-    .line 41
-    sget-object p0, Ljava/util/Locale;->US:Ljava/util/Locale;
-
-    .line 42
-    .line 43
-    const/4 v2, 0x3
-
-    .line 44
-    new-array v2, v2, [Ljava/lang/Object;
-
-    .line 45
-    .line 46
-    const/4 v3, 0x0
-
-    .line 47
-    aput-object p1, v2, v3
-
-    .line 48
-    .line 49
-    aput-object p1, v2, v1
-
-    .line 50
-    .line 51
-    const/4 v1, 0x2
-
-    .line 52
-    aput-object p1, v2, v1
-
-    .line 53
-    .line 54
-    invoke-static {p0, v0, v2}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    .line 55
-    .line 56
-    .line 57
-    move-result-object p0
-
-    .line 58
-    return-object p0
-
-    .line 59
-    :cond_4
+    # All engines now use a single URL prefix + encoded image URL.
     invoke-static {v0, p1}, Landroid/support/v4/media/a;->k(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    .line 60
-    .line 61
-    .line 62
     move-result-object p0
 
-    .line 63
     return-object p0
 .end method
 
@@ -43052,7 +43001,31 @@
 .method public static native getRedditJs(I)Ljava/lang/String;
 .end method
 
-.method private static native getSearchImage(I)Ljava/lang/String;
+.method private static getSearchImage(I)Ljava/lang/String;
+    .locals 1
+
+    # 0 Google Lens-by-URL, 1 Bing visual detail, 2 Yandex Images
+    const/4 v0, 0x1
+
+    if-eq p0, v0, :cond_bing
+
+    const/4 v0, 0x2
+
+    if-eq p0, v0, :cond_yandex
+
+    const-string v0, "https://www.google.com/searchbyimage?image_url="
+
+    return-object v0
+
+    :cond_bing
+    const-string v0, "https://www.bing.com/images/search?view=detailv2&iss=sbi&form=SBIHMP&sbisrc=UrlPaste&q=imgurl:"
+
+    return-object v0
+
+    :cond_yandex
+    const-string v0, "https://yandex.com/images/search?rpt=imageview&url="
+
+    return-object v0
 .end method
 
 .method private static native getSnsJs1(I)Ljava/lang/String;

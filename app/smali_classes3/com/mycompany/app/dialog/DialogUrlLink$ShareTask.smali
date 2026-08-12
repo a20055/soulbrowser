@@ -698,100 +698,93 @@
     move-result v5
 
     .line 63
-    if-nez v5, :cond_6
+    if-eqz v5, :cond_5
 
     .line 64
     .line 65
-    invoke-static {v4}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    .line 66
-    .line 67
-    .line 68
-    move-result v5
-
-    .line 69
-    if-eqz v5, :cond_5
-
-    .line 70
-    .line 71
     goto :goto_1
 
-    .line 72
+    .line 66
     :cond_5
     :try_start_0
     new-instance v5, Landroid/content/Intent;
 
-    .line 73
-    .line 74
     const-string v6, "android.intent.action.SEND"
 
-    .line 75
-    .line 76
     invoke-direct {v5, v6}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
 
-    .line 77
-    .line 78
-    .line 79
-    new-instance v6, Landroid/content/ComponentName;
+    invoke-virtual {v5, v3}, Landroid/content/Intent;->setPackage(Ljava/lang/String;)Landroid/content/Intent;
 
-    .line 80
-    .line 81
-    invoke-direct {v6, v3, v4}, Landroid/content/ComponentName;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    const-string v6, "image/*"
 
-    .line 82
-    .line 83
-    .line 84
-    invoke-virtual {v5, v6}, Landroid/content/Intent;->setComponent(Landroid/content/ComponentName;)Landroid/content/Intent;
+    invoke-virtual {v5, v6}, Landroid/content/Intent;->setType(Ljava/lang/String;)Landroid/content/Intent;
 
-    .line 85
-    .line 86
-    .line 87
-    const-string v3, "image/*"
+    const-string v6, "android.intent.extra.STREAM"
 
-    .line 88
-    .line 89
-    invoke-virtual {v5, v3}, Landroid/content/Intent;->setType(Ljava/lang/String;)Landroid/content/Intent;
-
-    .line 90
-    .line 91
-    .line 92
-    const-string v3, "android.intent.extra.STREAM"
-
-    .line 93
-    .line 94
     invoke-static {v1, v2}, Lcom/mycompany/app/main/MainUtil;->R3(Landroid/content/Context;Ljava/lang/String;)Landroid/net/Uri;
 
-    .line 95
-    .line 96
-    .line 97
-    move-result-object v2
+    move-result-object v7
 
-    .line 98
-    invoke-virtual {v5, v3, v2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Landroid/os/Parcelable;)Landroid/content/Intent;
+    invoke-virtual {v5, v6, v7}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Landroid/os/Parcelable;)Landroid/content/Intent;
 
-    .line 99
-    .line 100
-    .line 101
-    const/4 v2, 0x3
+    const/4 v6, 0x3
 
-    .line 102
-    invoke-virtual {v5, v2}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+    invoke-virtual {v5, v6}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
-    .line 103
-    .line 104
-    .line 105
     invoke-virtual {v1, v5}, Lcom/mycompany/app/web/WebViewActivity;->startActivity(Landroid/content/Intent;)V
     :try_end_0
     .catch Landroid/content/ActivityNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 106
-    .line 107
-    .line 108
     goto :goto_2
 
-    .line 109
     :catch_0
+    invoke-static {v4}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_5b
+
+    goto :goto_1
+
+    :cond_5b
+    :try_start_1
+    new-instance v5, Landroid/content/Intent;
+
+    const-string v6, "android.intent.action.SEND"
+
+    invoke-direct {v5, v6}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+
+    new-instance v6, Landroid/content/ComponentName;
+
+    invoke-direct {v6, v3, v4}, Landroid/content/ComponentName;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {v5, v6}, Landroid/content/Intent;->setComponent(Landroid/content/ComponentName;)Landroid/content/Intent;
+
+    const-string v3, "image/*"
+
+    invoke-virtual {v5, v3}, Landroid/content/Intent;->setType(Ljava/lang/String;)Landroid/content/Intent;
+
+    const-string v3, "android.intent.extra.STREAM"
+
+    invoke-static {v1, v2}, Lcom/mycompany/app/main/MainUtil;->R3(Landroid/content/Context;Ljava/lang/String;)Landroid/net/Uri;
+
+    move-result-object v2
+
+    invoke-virtual {v5, v3, v2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Landroid/os/Parcelable;)Landroid/content/Intent;
+
+    const/4 v2, 0x3
+
+    invoke-virtual {v5, v2}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+
+    invoke-virtual {v1, v5}, Lcom/mycompany/app/web/WebViewActivity;->startActivity(Landroid/content/Intent;)V
+    :try_end_1
+    .catch Landroid/content/ActivityNotFoundException; {:try_start_1 .. :try_end_1} :catch_1
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
+
+    goto :goto_2
+
+    :catch_1
     :cond_6
     :goto_1
     iget-object v6, v0, Lcom/mycompany/app/dialog/DialogUrlLink;->u0:Lcom/mycompany/app/dialog/DialogUrlLink$UrlLinkListener;

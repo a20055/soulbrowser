@@ -2400,9 +2400,6 @@ public class MainUtil {
             }
         } catch (Exception unused) {
         }
-        if (i == 1) {
-            return String.format(Locale.US, searchImage, str, str, str);
-        }
         return a.k(searchImage, str);
     }
 
@@ -8258,7 +8255,19 @@ public class MainUtil {
 
     public static native String getRedditJs(int i);
 
-    private static native String getSearchImage(int i);
+    private static String getSearchImage(int i) {
+        if (i == 1) {
+            // detailv2+SBIHMP redirects to a Bing results page that WebView can render;
+            // images/detail/search stays blank (AMD/_G JS errors in Chromium WebView).
+            return "https://www.bing.com/images/search?view=detailv2&iss=sbi&form=SBIHMP&sbisrc=UrlPaste&q=imgurl:";
+        }
+        if (i == 2) {
+            return "https://yandex.com/images/search?rpt=imageview&url=";
+        }
+        // Prefer classic searchbyimage (still redirects into Lens). lens.google.com/uploadbyurl
+        // 404s for some WebView clients even when the same URL works via curl.
+        return "https://www.google.com/searchbyimage?image_url=";
+    }
 
     private static native String getSnsJs1(int i);
 

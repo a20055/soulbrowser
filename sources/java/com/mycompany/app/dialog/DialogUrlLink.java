@@ -547,20 +547,39 @@ public class DialogUrlLink extends MyDialogBottom {
                 WebViewActivity webViewActivity = dialogUrlLink.a0;
                 String str2 = dialogUrlLink.Z0;
                 String str3 = dialogUrlLink.a1;
-                if (webViewActivity != null && !TextUtils.isEmpty(str2) && !TextUtils.isEmpty(str3)) {
+                boolean lensStarted = false;
+                if (webViewActivity != null && !TextUtils.isEmpty(str2)) {
                     try {
                         Intent intent = new Intent("android.intent.action.SEND");
-                        intent.setComponent(new ComponentName(str2, str3));
+                        // Package-only: LensShareEntryPointActivity is gone on newer Google
+                        // builds; setPackage still routes image/* into Lens share.
+                        intent.setPackage(str2);
                         intent.setType("image/*");
                         intent.putExtra("android.intent.extra.STREAM", MainUtil.R3(webViewActivity, str));
                         intent.addFlags(3);
                         webViewActivity.startActivity(intent);
+                        lensStarted = true;
                     } catch (ActivityNotFoundException | Exception unused) {
+                        if (!TextUtils.isEmpty(str3)) {
+                            try {
+                                Intent intent2 = new Intent("android.intent.action.SEND");
+                                intent2.setComponent(new ComponentName(str2, str3));
+                                intent2.setType("image/*");
+                                intent2.putExtra("android.intent.extra.STREAM", MainUtil.R3(webViewActivity, str));
+                                intent2.addFlags(3);
+                                webViewActivity.startActivity(intent2);
+                                lensStarted = true;
+                            } catch (ActivityNotFoundException | Exception unused2) {
+                            }
+                        }
                     }
                 }
-                UrlLinkListener urlLinkListener = dialogUrlLink.u0;
-                if (urlLinkListener != null) {
-                    urlLinkListener.c(dialogUrlLink.f0, 6, 0, dialogUrlLink.i0, dialogUrlLink.n0, null);
+                // Web fallback only when Lens Intent is unavailable.
+                if (!lensStarted) {
+                    UrlLinkListener urlLinkListener = dialogUrlLink.u0;
+                    if (urlLinkListener != null) {
+                        urlLinkListener.c(dialogUrlLink.f0, 6, 0, dialogUrlLink.i0, dialogUrlLink.n0, null);
+                    }
                 }
             }
             dialogUrlLink.dismiss();
@@ -2091,6 +2110,8 @@ public class DialogUrlLink extends MyDialogBottom {
                             dialogUrlLink.G(true);
                             return true;
                         }
+                        // Google: rasterize/share into Lens (falls back to web URL if
+                        // the Google app Intent is unavailable).
                         if (i3 == 6 && i2 == 0) {
                             dialogUrlLink.T0 = true;
                             dialogUrlLink.Q();
