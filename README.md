@@ -12,6 +12,125 @@ Think of this as [fanfic](https://en.wikipedia.org/wiki/Fan_fiction).
 The app is named Soul2 Browser (`net.kaki87.soul2`) for stable builds and Soul2⁺ Browser (`net.kaki87.soul2.testing`) for testing builds; both support configuration import/export in *Settings* -> *Backup* between each other and the official app.
 <!-- END INFO -->
 
+**LLM usage disclosure** : the modding code mostly being [Smali](https://stackoverflow.com/tags/smali/info), i.e. the **assembly language** (barely readable layer above **bytecode**) for Android's "Java", a vast majority of it is LLM-generated,
+but also extensively tested, both in emulator automatically and on a real phone manually, not to mention I'm daily-driving it.
+
+## Exclusive features
+
+### Privacy
+
+All tracking, advertising and in-app purchase services were removed, as per this summarized diff between the official app's Exodus Privacy report & the modded one :
+
+```diff
+--- v1.4.85
++++ v2.0.0
+ === Information
+-- App version: 1.4.85
++- App version: 2.0.0
+-- App version code: 485
++- App version code: 2000000
+-- App name: Soul
++- App name: Soul2 Browser
+-- App package: com.mycompany.app.soulbrowser
++- App package: net.kaki87.soul2
+-- App permissions: 27
++- App permissions: 22
+-    - android.permission.ACCESS_ADSERVICES_AD_ID
+-    - android.permission.ACCESS_ADSERVICES_ATTRIBUTION
+-    - android.permission.ACCESS_ADSERVICES_TOPICS
+     - android.permission.ACCESS_COARSE_LOCATION
+     - android.permission.ACCESS_FINE_LOCATION
+     - android.permission.ACCESS_NETWORK_STATE
+     - android.permission.USE_FINGERPRINT
+     - android.permission.WAKE_LOCK
+     - com.android.launcher.permission.INSTALL_SHORTCUT
+-    - com.android.vending.BILLING
+-    - com.google.android.gms.permission.AD_ID
+-    - com.mycompany.app.soulbrowser.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
++    - net.kaki87.soul2.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ - App libraries:
+     - org.apache.http.legacy
+-    - android.ext.adservices
+-=== Found trackers: 3
+- - Google Firebase Analytics
+- - Google AdMob
+- - OpenTelemetry (OpenCensus, OpenTracing)
++=== Found trackers: 0
+```
+
+[Implemented in `94e63e5`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/94e63e5973b587c33f5d41d55a92243e652efec7) [and `f4b02ef`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/f4b02ef19b6619a7671c1fd2c589f1591a3cd078).
+
+### YouTube background playback
+
+As it is distributed on Google's Play Store, the official app doesn't support background playback for Google's YouTube.
+This mod does and will not have this constraint, so you can now play YouTube in the background without having to use PiP.
+[Implemented in `af43286`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/af43286ada4d1948c71251ea525739bd46f8d6d0).
+
+### PDF previews
+
+No need to download PDFs before reading them anymore. [Implemented in `b16124c`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/b16124cfea97a20d76c15777b53d4ac1c3532066).
+
+### Website-specific dark theme ([#155](https://github.com/SoulBrowser/SoulBrowser/issues/155))
+
+Disable force-dark specifically for websites that are already dark (or look bad with it). [Implemented in `32481a1`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/32481a1112c28365aefeb69ee29b8c3bedbd94b8).
+
+The opposite, however, is not possible : the webview API does not allow having most websites light by default and a few exceptionally dark.
+
+## Page preview improvements
+
+**Links & image long-press menu :** was completely unavailable in preview mode, now is. [Implemented in `5f3e8d4`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/5f3e8d49c082209b38ae848ab029e8f511c1b307)
+
+**URL bar location :** was hard-coded at the top, can now be at the bottom, or even inline with icon-only *close* & *new tab* buttons. [Implemented in `0f2b1c0`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/0f2b1c0c220ba5dad6bbd7f907f6e115e3def571).
+
+## Tab bar long-press menu improvements
+
+**Items toggling & sorting :** toggle tab long-press menu items just like link/image long-press menu items. [Implemented in `862ec31`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/862ec3199560563accea16f3554dff1d1616ae35).
+
+**Close tab :** simply a new menu item allowing closing a tab in the background. [Implemented in `be46c27`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/be46c27150798d1504161ec7e26d963cd42d880c).
+
+**Tab homepage :** In the fashion of Zen Browser's pinned tabs, pin tabs to a specific homepage by long-pressing the new *Homepage* button, then simple-click it to automatically navigate back to it. [Implemented in `ef6d47f`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/ef6d47fc9d31152ca4e1187e83e3637a8ba93afc).
+
+## Misc
+
+**Default tab group color :** was hard-coded to red, now customizable in settings. [Implemented in `a0499b3`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/a0499b37a5530a6f980e7a1f5e8a387d3889ccdb).
+
+**Default image link long-press menu tab :** was hard-coded to whatever was last used, now customizable in settings. [Implemented in `afa8916`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/afa8916246d171161057bdc769646b3130ded8b6).
+
+## Exclusive bugfixes
+
+### YouTube Picture-in-Picture
+
+The official app shows "video unavailable" when trying to use PiP on YouTube. [Fixed in `7902fe5`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/7902fe5f483428f9e83144616a06409689ec5fda).
+
+### Search by image
+
+Google would return 404. [Fixed in `cad7450`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/cad745025d41fa32b19dc7d22d7ef2b650ff323d).
+
+### JS-triggered file downloads
+
+They would always be named `downloadfile.txt` even when it was supposed to be `Important document.pdf`. [Fixed in `9802419`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/9802419ea3a34cb33794f3777202192e3730f80d).
+
+### Misc
+
+**Focus steal from foreground on system quick settings/notifications pane pull-down :** [Android kills memory-hungry apps when the user pulls down the notifications pane](https://gitlab.e.foundation/e/os/android_frameworks_base/-/commit/4f26be3a00ba220b427832e229b79ecbc57b57c1),
+which may kill Soul's webview, which in return brings itself to the foreground even when the launcher or another app was active, and respawns the webview process. [Fixed in `7259a2a`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/7259a2a10bcaf666bdbab4a81ffdec1dfbf59a01).
+
+**Non-JS URL ending with `*.user.js` triggers userscript install :** a page showing a preview of a userscript rather than the raw file (e.g. on a git platform) will unexpectedly trigger the userscript install prompt. [Fixed in `50f75c3`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/50f75c3054038ee1545c9e464a5b6b711531e627).
+
+**PDF translation fixed on "Updating the text module" :** translation models were downloaded using Google Play Services, which doesn't work on GApps-free devices. [Fixed in `e2c1896`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/e2c18960ec1748b634022b63a55b9dc3aa7524b5).
+
+## Known bugs
+
+### YT PiP controls
+
+PiP controls (⏪/⏯️/⏩) don't work on YouTube, the workaround consists in going fullscreen then using YouTube's controls and going back to PiP if desired.
+
+Other sites aren't affected.
+
+It is unknown whether this bug was inherited from the official app (non-testable due to PiP being broken on the official app) or introduced by the PiP fix (introduced due to PiP being broken on the official app).
+
+Repairing this has been attempted multiple times, without success.
+
 ## Project structure
 
 | Path | Description |
