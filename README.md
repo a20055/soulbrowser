@@ -1,5 +1,11 @@
 # Soul2 Browser
 
+[![](https://shields.kaki87.net/badge/git.kaki87.net-code-green?style=flat&logo=forgejo)](https://git.kaki87.net/VibedByKaKi/soul-browser)
+[![](https://shields.kaki87.net/gitea/stars/VibedByKaKi/soul-browser?logo=forgejo&gitea_url=https%3A%2F%2Fgit.kaki87.net)](https://git.kaki87.net/VibedByKaKi/soul-browser)
+
+[![](https://shields.kaki87.net/badge/github.com-bugtracker-blue?style=flat&logo=github)](https://github.com/SoulBrowser/SoulBrowser/issues)
+[![](https://img.shields.io/github/issues/SoulBrowser/SoulBrowser)](https://github.com/SoulBrowser/SoulBrowser/issues)
+
 <!-- BEGIN INFO -->
 Soul2 Browser is a decompiled & modded source for [Soul Browser by SoulSoft](https://play.google.com/store/apps/details?id=com.mycompany.app.soulbrowser), which hasn't been updated since v1.4.85 on December 10th, 2025 (since exactly 7 months at "fork" time).
 
