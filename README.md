@@ -23,6 +23,12 @@ The app is named Soul2 Browser (`net.kaki87.soul2`) for stable builds and Soul2â
 **LLM usage disclosure** : the modding code mostly being [Smali](https://stackoverflow.com/tags/smali/info), i.e. the **assembly language** (barely readable layer above **bytecode**) for Android's "Java", a vast majority of it is LLM-generated,
 but also extensively tested, both in emulator automatically and on a real phone manually, not to mention I'm daily-driving it.
 
+|  :new: Ads, trackers & in-app purchases removed  |         :new: Website-specific dark theme          |        :new: More display settings         |
+|:------------------------------------------------:|:--------------------------------------------------:|:------------------------------------------:|
+|        ![](./screenshots/1_purchase.webp)        |        ![](./screenshots/2_dark_theme.webp)        | ![](./screenshots/3_display_settings.webp) |
+|    :new: **Tab long-press menu improvements**    | :hammer_and_wrench: **YouTube Picture-in-Picture** |    :hammer_and_wrench: **JS downloads**    |
+|     ![](./screenshots/4_tab_long_press.webp)     |       ![](./screenshots/5_YouTube_PiP.webp)        |   ![](./screenshots/6_JS_downloads.webp)   |
+
 ## Exclusive features
 
 ### Privacy
