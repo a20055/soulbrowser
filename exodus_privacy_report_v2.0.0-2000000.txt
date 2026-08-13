@@ -1,0 +1,39 @@
+=== Information
+- APK path: /app/soul-browser-2.0.0-2000000.apk
+- APK sum: 3338eedbb5d10b7bb508b595f2e1810a4f7f0901c39ef048ba85dd94285df7d1
+- App version: 2.0.0
+- App version code: 2000000
+- App UID: 91DED14CF40849E27C614F4E2A9F1624D24A3229
+- App name: Soul2 Browser
+- App package: net.kaki87.soul2
+- App permissions: 22
+    - android.permission.SET_WALLPAPER
+    - android.permission.POST_NOTIFICATIONS
+    - android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED
+    - android.permission.CAMERA
+    - android.permission.FOREGROUND_SERVICE
+    - android.permission.WAKE_LOCK
+    - android.permission.ACCESS_NETWORK_STATE
+    - android.permission.REQUEST_INSTALL_PACKAGES
+    - android.permission.FOREGROUND_SERVICE_DATA_SYNC
+    - net.kaki87.soul2.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+    - android.permission.USE_BIOMETRIC
+    - android.permission.ACCESS_WIFI_STATE
+    - android.permission.USE_FINGERPRINT
+    - android.permission.READ_EXTERNAL_STORAGE
+    - android.permission.INTERNET
+    - android.permission.MODIFY_AUDIO_SETTINGS
+    - android.permission.CHANGE_WIFI_STATE
+    - android.permission.ACCESS_COARSE_LOCATION
+    - com.android.launcher.permission.INSTALL_SHORTCUT
+    - android.permission.RECORD_AUDIO
+    - android.permission.QUERY_ALL_PACKAGES
+    - android.permission.ACCESS_FINE_LOCATION
+- App libraries:
+    - org.apache.http.legacy
+- Certificates: 1
+    - Issuer: Common Name: Soul2 Browser, Organizational Unit: Release, Organization: KaKi87, Locality: Unknown, State/Province: Unknown, Country: FR 
+Subject: Common Name: Soul2 Browser, Organizational Unit: Release, Organization: KaKi87, Locality: Unknown, State/Province: Unknown, Country: FR 
+Fingerprint: 403499d30106ebbcc943047bfda8954a0ca277e8 
+Serial: 10978092040858119933
+=== Found trackers: 0

@@ -27,7 +27,7 @@ but also extensively tested, both in emulator automatically and on a real phone 
 
 ### Privacy
 
-All tracking, advertising and in-app purchase services were removed, as per this summarized diff between the official app's Exodus Privacy report & the modded one :
+All tracking, advertising and in-app purchase services were removed, as per this summarized diff between [the official app's Exodus Privacy report](./exodus_privacy_report_v1.4.85-485.txt) & [the modded one's](./exodus_privacy_report_v2.0.0-2000000.txt) :
 
 ```diff
 --- v1.4.85
