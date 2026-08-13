@@ -240,7 +240,7 @@ else
       -validity 10000 \
       -storepass "${SOUL_KEYSTORE_PASSWORD}" \
       -keypass "${SOUL_KEY_PASSWORD}" \
-      -dname "CN=Soul Browser Debug, OU=Dev, O=Soul Browser, L=Unknown, ST=Unknown, C=US"
+      -dname "CN=Soul Browser Debug, OU=Dev, O=Soul Browser, L=Unknown, ST=Unknown, C=FR"
   fi
   echo "Using debug keystore: ${KEYSTORE} (alias=${KEY_ALIAS})"
 fi
