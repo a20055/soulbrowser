@@ -52,10 +52,10 @@ All tracking, advertising and in-app purchase services were removed, as per this
      - org.apache.http.legacy
 -    - android.ext.adservices
 -=== Found trackers: 3
++=== Found trackers: 0
 - - Google Firebase Analytics
 - - Google AdMob
 - - OpenTelemetry (OpenCensus, OpenTracing)
-+=== Found trackers: 0
 ```
 
 [Implemented in `94e63e5`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/94e63e5973b587c33f5d41d55a92243e652efec7) [and `f4b02ef`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/f4b02ef19b6619a7671c1fd2c589f1591a3cd078).
