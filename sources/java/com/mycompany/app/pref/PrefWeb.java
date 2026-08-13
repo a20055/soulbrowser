@@ -34,7 +34,7 @@ public class PrefWeb extends PrefCore {
     public static int X;
     public static int Y;
     public static boolean Z;
-    /** Bitmask of enabled tab-bar long-press menu items (ids 0–9). Default: all on. */
+    /** Bitmask of enabled tab-bar long-press menu items (ids 0–10). Default: all on. */
     public static int a0;
     /** Default tab folder (group) color ARGB. Default: red (-65536). */
     public static int b0;
@@ -42,6 +42,8 @@ public class PrefWeb extends PrefCore {
     public static int c0;
     /** Preview URL bar location: 0=Top, 1=Bottom (above buttons), 2=With buttons. Default: 0. */
     public static int d0;
+    /** Slash-separated tab-bar long-press menu order (ids 0-10). Default: "" (natural order). */
+    public static String e0;
     public static String i;
     public static boolean j;
     public static String k;
@@ -131,6 +133,7 @@ public class PrefWeb extends PrefCore {
         b0 = r2.f("mTabFolderColor", -65536);
         c0 = r2.f("mLinkImageTab", 2);
         d0 = r2.f("mPreviewUrlBar", 0);
+        e0 = r2.h("mTabBarOrder", RequestConfiguration.MAX_AD_CONTENT_RATING_UNSPECIFIED);
         F = r2.f("mCookieType", 0);
         G = r2.f("mThirdType", 0);
         H = r2.d("mEnableJs", true);

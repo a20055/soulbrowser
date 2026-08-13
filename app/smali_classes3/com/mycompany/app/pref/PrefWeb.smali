@@ -64,6 +64,8 @@
 
 .field public static d0:I
 
+.field public static e0:Ljava/lang/String;
+
 .field public static i:Ljava/lang/String;
 
 .field public static j:Z
@@ -819,6 +821,16 @@
     move-result p1
 
     sput p1, Lcom/mycompany/app/pref/PrefWeb;->d0:I
+
+    const-string p1, "mTabBarOrder"
+
+    const-string v2, ""
+
+    invoke-virtual {p0, p1, v2}, Lcom/mycompany/app/pref/PrefCore;->h(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    sput-object p1, Lcom/mycompany/app/pref/PrefWeb;->e0:Ljava/lang/String;
 
     .line 210
     .line 211

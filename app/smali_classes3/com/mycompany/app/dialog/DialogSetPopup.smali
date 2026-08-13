@@ -8,6 +8,12 @@
 
 .field public static final p0:[I
 
+.field public static final q0:[I
+
+.field public static final r0:[I
+
+.field public static final s0:[I
+
 
 # instance fields
 .field public a0:Lcom/mycompany/app/web/WebViewActivity;
@@ -41,7 +47,7 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 2
+    .locals 12
 
     .line 1
     const/16 v0, 0xd
@@ -71,6 +77,90 @@
     .line 14
     .line 15
     sput-object v0, Lcom/mycompany/app/dialog/DialogSetPopup;->p0:[I
+
+    sget v0, Lnet/kaki87/soul2/R$string;->group_other_tab:I
+
+    sget v1, Lnet/kaki87/soul2/R$string;->delete_other_tab:I
+
+    sget v2, Lnet/kaki87/soul2/R$string;->delete_all_tab:I
+
+    sget v3, Lnet/kaki87/soul2/R$string;->new_url:I
+
+    sget v4, Lnet/kaki87/soul2/R$string;->group_url:I
+
+    sget v5, Lnet/kaki87/soul2/R$string;->back_url:I
+
+    sget v6, Lnet/kaki87/soul2/R$string;->copy_url:I
+
+    sget v7, Lnet/kaki87/soul2/R$string;->share_url:I
+
+    sget v8, Lnet/kaki87/soul2/R$string;->open_with:I
+
+    sget v9, Lnet/kaki87/soul2/R$string;->delete_tab:I
+
+    sget v10, Lnet/kaki87/soul2/R$string;->tab_homepage:I
+
+    filled-new-array/range {v0 .. v10}, [I
+
+    move-result-object v11
+
+    sput-object v11, Lcom/mycompany/app/dialog/DialogSetPopup;->q0:[I
+
+    sget v0, Lnet/kaki87/soul2/R$drawable;->outline_library_add_black_24:I
+
+    sget v1, Lnet/kaki87/soul2/R$drawable;->outline_cancel_black_24:I
+
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_close_black_24:I
+
+    sget v3, Lnet/kaki87/soul2/R$drawable;->outline_add_box_black_24:I
+
+    sget v4, Lnet/kaki87/soul2/R$drawable;->outline_library_add_black_24:I
+
+    sget v5, Lnet/kaki87/soul2/R$drawable;->outline_flip_to_back_black_24:I
+
+    sget v6, Lnet/kaki87/soul2/R$drawable;->outline_link_black_24:I
+
+    sget v7, Lnet/kaki87/soul2/R$drawable;->outline_share_black_24:I
+
+    sget v8, Lnet/kaki87/soul2/R$drawable;->outline_open_with_black_24:I
+
+    sget v9, Lnet/kaki87/soul2/R$drawable;->outline_close_black_24:I
+
+    sget v10, Lnet/kaki87/soul2/R$drawable;->outline_home_black_24:I
+
+    filled-new-array/range {v0 .. v10}, [I
+
+    move-result-object v11
+
+    sput-object v11, Lcom/mycompany/app/dialog/DialogSetPopup;->r0:[I
+
+    sget v0, Lnet/kaki87/soul2/R$drawable;->outline_library_add_dark_24:I
+
+    sget v1, Lnet/kaki87/soul2/R$drawable;->outline_cancel_dark_24:I
+
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_close_dark_24:I
+
+    sget v3, Lnet/kaki87/soul2/R$drawable;->outline_add_box_dark_24:I
+
+    sget v4, Lnet/kaki87/soul2/R$drawable;->outline_library_add_dark_24:I
+
+    sget v5, Lnet/kaki87/soul2/R$drawable;->outline_flip_to_back_dark_24:I
+
+    sget v6, Lnet/kaki87/soul2/R$drawable;->outline_link_dark_24:I
+
+    sget v7, Lnet/kaki87/soul2/R$drawable;->outline_share_dark_24:I
+
+    sget v8, Lnet/kaki87/soul2/R$drawable;->outline_open_with_dark_24:I
+
+    sget v9, Lnet/kaki87/soul2/R$drawable;->outline_close_dark_24:I
+
+    sget v10, Lnet/kaki87/soul2/R$drawable;->outline_home_dark_24:I
+
+    filled-new-array/range {v0 .. v10}, [I
+
+    move-result-object v11
+
+    sput-object v11, Lcom/mycompany/app/dialog/DialogSetPopup;->s0:[I
 
     .line 16
     .line 17
@@ -119,37 +209,50 @@
 .end method
 
 .method public static B(Lcom/mycompany/app/dialog/DialogSetPopup;IZ)V
-    .locals 1
+    .locals 2
 
     .line 1
     iget v0, p0, Lcom/mycompany/app/dialog/DialogSetPopup;->d0:I
 
     .line 2
     .line 3
-    if-nez v0, :cond_1
+    if-nez v0, :cond_check2
 
-    .line 4
-    .line 5
     sget-object v0, Lcom/mycompany/app/dialog/DialogSetPopup;->o0:[I
 
-    .line 6
-    .line 7
+    aget v1, v0, p1
+
+    goto :goto_mask
+
+    :cond_check2
+    const/4 v1, 0x2
+
+    if-ne v0, v1, :cond_p0
+
+    const/4 v1, 0x1
+
+    shl-int v1, v1, p1
+
+    goto :goto_mask
+
+    :cond_p0
+    sget-object v0, Lcom/mycompany/app/dialog/DialogSetPopup;->p0:[I
+
+    aget v1, v0, p1
+
+    :goto_mask
     if-eqz p2, :cond_0
 
     .line 8
     .line 9
     iget p2, p0, Lcom/mycompany/app/dialog/DialogSetPopup;->l0:I
 
-    .line 10
-    .line 11
-    aget p1, v0, p1
-
     .line 12
     .line 13
-    or-int/2addr p1, p2
+    or-int/2addr v1, p2
 
     .line 14
-    iput p1, p0, Lcom/mycompany/app/dialog/DialogSetPopup;->l0:I
+    iput v1, p0, Lcom/mycompany/app/dialog/DialogSetPopup;->l0:I
 
     .line 15
     .line 16
@@ -159,71 +262,18 @@
     :cond_0
     iget p2, p0, Lcom/mycompany/app/dialog/DialogSetPopup;->l0:I
 
-    .line 18
-    .line 19
-    aget p1, v0, p1
-
     .line 20
     .line 21
-    not-int p1, p1
+    not-int v1, v1
 
     .line 22
-    and-int/2addr p1, p2
+    and-int/2addr v1, p2
 
     .line 23
-    iput p1, p0, Lcom/mycompany/app/dialog/DialogSetPopup;->l0:I
+    iput v1, p0, Lcom/mycompany/app/dialog/DialogSetPopup;->l0:I
 
     .line 24
     .line 25
-    goto :goto_0
-
-    .line 26
-    :cond_1
-    sget-object v0, Lcom/mycompany/app/dialog/DialogSetPopup;->p0:[I
-
-    .line 27
-    .line 28
-    if-eqz p2, :cond_2
-
-    .line 29
-    .line 30
-    iget p2, p0, Lcom/mycompany/app/dialog/DialogSetPopup;->l0:I
-
-    .line 31
-    .line 32
-    aget p1, v0, p1
-
-    .line 33
-    .line 34
-    or-int/2addr p1, p2
-
-    .line 35
-    iput p1, p0, Lcom/mycompany/app/dialog/DialogSetPopup;->l0:I
-
-    .line 36
-    .line 37
-    goto :goto_0
-
-    .line 38
-    :cond_2
-    iget p2, p0, Lcom/mycompany/app/dialog/DialogSetPopup;->l0:I
-
-    .line 39
-    .line 40
-    aget p1, v0, p1
-
-    .line 41
-    .line 42
-    not-int p1, p1
-
-    .line 43
-    and-int/2addr p1, p2
-
-    .line 44
-    iput p1, p0, Lcom/mycompany/app/dialog/DialogSetPopup;->l0:I
-
-    .line 45
-    .line 46
     :goto_0
     invoke-virtual {p0}, Lcom/mycompany/app/dialog/DialogSetPopup;->F()V
 
@@ -270,7 +320,7 @@
 
     .line 15
     .line 16
-    if-nez v0, :cond_4
+    if-nez v0, :cond_check_tab
 
     .line 17
     .line 18
@@ -433,6 +483,66 @@
     goto :goto_0
 
     .line 90
+    :cond_check_tab
+    const/4 v5, 0x2
+
+    if-ne v0, v5, :cond_4
+
+    const/16 v4, 0xb
+
+    move v0, v3
+
+    :goto_tab
+    if-ge v0, v4, :cond_7
+
+    aget v5, p1, v0
+
+    iget v6, p0, Lcom/mycompany/app/dialog/DialogSetPopup;->l0:I
+
+    const/4 v7, 0x1
+
+    shl-int v7, v7, v5
+
+    and-int/2addr v6, v7
+
+    if-eqz v6, :cond_tab_off
+
+    move v6, v2
+
+    goto :goto_tab_state
+
+    :cond_tab_off
+    move v6, v3
+
+    :goto_tab_state
+    sget-boolean v7, Lcom/mycompany/app/main/MainApp;->K1:Z
+
+    if-eqz v7, :cond_tab_light
+
+    sget-object v7, Lcom/mycompany/app/dialog/DialogSetPopup;->s0:[I
+
+    goto :goto_tab_icon
+
+    :cond_tab_light
+    sget-object v7, Lcom/mycompany/app/dialog/DialogSetPopup;->r0:[I
+
+    :goto_tab_icon
+    aget v7, v7, v5
+
+    sget-object v8, Lcom/mycompany/app/dialog/DialogSetPopup;->q0:[I
+
+    aget v8, v8, v5
+
+    new-instance v9, Lcom/mycompany/app/main/MainDragAdapter$MainDragItem;
+
+    invoke-direct {v9, v5, v7, v8, v6}, Lcom/mycompany/app/main/MainDragAdapter$MainDragItem;-><init>(IIIZ)V
+
+    invoke-virtual {v1, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_tab
+
     :cond_4
     move v0, v3
 
@@ -581,7 +691,7 @@
 
     .line 5
     .line 6
-    if-nez v0, :cond_3
+    if-nez v0, :cond_check_tab_e
 
     .line 7
     .line 8
@@ -713,18 +823,87 @@
 
     .line 71
     .line 72
-    check-cast v0, Lcom/mycompany/app/dialog/DialogUrlLink$37;
+    invoke-interface {v0}, Lcom/mycompany/app/dialog/DialogSetFull$DialogApplyListener;->a()V
 
     .line 73
     .line 74
-    invoke-virtual {v0}, Lcom/mycompany/app/dialog/DialogUrlLink$37;->a()V
-
-    .line 75
-    .line 76
     .line 77
     goto :goto_2
 
     .line 78
+    :cond_check_tab_e
+    const/4 v3, 0x2
+
+    if-ne v0, v3, :cond_3
+
+    sget v0, Lcom/mycompany/app/pref/PrefWeb;->a0:I
+
+    iget v3, p0, Lcom/mycompany/app/dialog/DialogSetPopup;->l0:I
+
+    if-ne v0, v3, :cond_tab_changed
+
+    sget-object v0, Lcom/mycompany/app/pref/PrefWeb;->e0:Ljava/lang/String;
+
+    iget-object v3, p0, Lcom/mycompany/app/dialog/DialogSetPopup;->m0:Ljava/lang/String;
+
+    invoke-static {v0, v3}, Lcom/mycompany/app/main/MainUtil;->q5(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_7
+
+    :cond_tab_changed
+    iget v0, p0, Lcom/mycompany/app/dialog/DialogSetPopup;->l0:I
+
+    sput v0, Lcom/mycompany/app/pref/PrefWeb;->a0:I
+
+    iget-object v0, p0, Lcom/mycompany/app/dialog/DialogSetPopup;->m0:Ljava/lang/String;
+
+    sput-object v0, Lcom/mycompany/app/pref/PrefWeb;->e0:Ljava/lang/String;
+
+    if-nez v0, :cond_tab_notnull
+
+    sput-object v2, Lcom/mycompany/app/pref/PrefWeb;->e0:Ljava/lang/String;
+
+    :cond_tab_notnull
+    iget-object v0, p0, Lcom/mycompany/app/dialog/DialogSetPopup;->b0:Landroid/content/Context;
+
+    invoke-static {v0, v1}, Lcom/mycompany/app/pref/PrefWeb;->r(Landroid/content/Context;Z)Lcom/mycompany/app/pref/PrefWeb;
+
+    move-result-object v0
+
+    const-string v1, "mTabBarOrder"
+
+    const-string v2, "mTabBarMenu"
+
+    if-eqz p1, :cond_tab_noapply
+
+    sget v3, Lcom/mycompany/app/pref/PrefWeb;->a0:I
+
+    invoke-virtual {v0, v3, v2}, Lcom/mycompany/app/pref/PrefCore;->n(ILjava/lang/String;)V
+
+    sget-object v2, Lcom/mycompany/app/pref/PrefWeb;->e0:Ljava/lang/String;
+
+    invoke-virtual {v0, v1, v2}, Lcom/mycompany/app/pref/PrefCore;->p(Ljava/lang/String;Ljava/lang/String;)V
+
+    goto :goto_tab_e
+
+    :cond_tab_noapply
+    invoke-virtual {v0, v2}, Lcom/mycompany/app/pref/PrefCore;->q(Ljava/lang/String;)V
+
+    invoke-virtual {v0, v1}, Lcom/mycompany/app/pref/PrefCore;->q(Ljava/lang/String;)V
+
+    :goto_tab_e
+    invoke-virtual {v0}, Lcom/mycompany/app/pref/PrefCore;->a()V
+
+    iget-object v0, p0, Lcom/mycompany/app/dialog/DialogSetPopup;->c0:Lcom/mycompany/app/dialog/DialogSetFull$DialogApplyListener;
+
+    if-eqz v0, :cond_7
+
+    invoke-interface {v0}, Lcom/mycompany/app/dialog/DialogSetFull$DialogApplyListener;->a()V
+
+    goto :goto_2
+
     :cond_3
     sget v0, Lcom/mycompany/app/pref/PrefZone;->f0:I
 
@@ -854,14 +1033,10 @@
 
     .line 141
     .line 142
-    check-cast v0, Lcom/mycompany/app/dialog/DialogUrlLink$37;
+    invoke-interface {v0}, Lcom/mycompany/app/dialog/DialogSetFull$DialogApplyListener;->a()V
 
     .line 143
     .line 144
-    invoke-virtual {v0}, Lcom/mycompany/app/dialog/DialogUrlLink$37;->a()V
-
-    .line 145
-    .line 146
     .line 147
     :cond_7
     :goto_2
@@ -986,6 +1161,25 @@
     .line 49
     .line 50
     .line 51
+    return-void
+.end method
+
+.method public final G()V
+    .locals 2
+
+    iget-object v0, p0, Lcom/mycompany/app/view/MyDialogBottom;->i:Landroid/os/Handler;
+
+    if-nez v0, :cond_post
+
+    return-void
+
+    :cond_post
+    new-instance v1, Lcom/mycompany/app/dialog/DialogSetPopup$1;
+
+    invoke-direct {v1, p0}, Lcom/mycompany/app/dialog/DialogSetPopup$1;-><init>(Lcom/mycompany/app/dialog/DialogSetPopup;)V
+
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
     return-void
 .end method
 

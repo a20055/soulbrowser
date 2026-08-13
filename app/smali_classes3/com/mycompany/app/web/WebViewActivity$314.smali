@@ -408,7 +408,7 @@
     .line 154
     .line 155
     :goto_3
-    sget p2, Lnet/kaki87/soul2/R$string;->copied_clipboard:I
+    sget p2, Lnet/kaki87/soul2/testing/R$string;->copied_clipboard:I
 
     .line 156
     .line 157
@@ -496,9 +496,7 @@
 
     invoke-static {p1, v5}, Lcom/mycompany/app/web/WebViewActivity;->D1edit(Lcom/mycompany/app/web/WebViewActivity;Landroid/view/View;)V
 
-    const/4 p1, 0x0
-
-    return p1
+    return v2
 
     :cond_edit_next
     const/16 v0, 0x9

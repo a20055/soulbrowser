@@ -1,6 +1,7 @@
 package com.mycompany.app.dialog;
 
 import android.content.Context;
+import android.os.Handler;
 import android.view.MotionEvent;
 import androidx.appcompat.widget.AppCompatTextView;
 import com.google.android.gms.ads.RequestConfiguration;
@@ -12,6 +13,7 @@ import com.mycompany.app.main.MainConst;
 import com.mycompany.app.main.MainDragAdapter;
 import com.mycompany.app.main.MainUtil;
 import com.mycompany.app.pref.PrefSync;
+import com.mycompany.app.pref.PrefWeb;
 import com.mycompany.app.pref.PrefZone;
 import com.mycompany.app.soulbrowser.R;
 import com.mycompany.app.view.MyDialogBottom;
@@ -26,6 +28,12 @@ import kotlin.uuid.Uuid;
 public class DialogSetPopup extends MyDialogBottom {
     public static final int[] o0 = {0, 2, 4, 8, 16, 32, 64, Uuid.SIZE_BITS, 256, 512, 1024, 2048, ConstantsKt.DEFAULT_BLOCK_SIZE};
     public static final int[] p0 = {0, 2, 4, 8, 16, 32, 64, Uuid.SIZE_BITS, 256, 512, 1024, 2048, ConstantsKt.DEFAULT_BLOCK_SIZE};
+    /** Tab-bar long-press menu item labels, indexed by item id (0-10). */
+    public static final int[] q0 = {R.string.group_other_tab, R.string.delete_other_tab, R.string.delete_all_tab, R.string.new_url, R.string.group_url, R.string.back_url, R.string.copy_url, R.string.share_url, R.string.open_with, R.string.delete_tab, R.string.tab_homepage};
+    /** Tab-bar long-press menu light icons, indexed by item id (0-10). */
+    public static final int[] r0 = {R.drawable.outline_library_add_black_24, R.drawable.outline_cancel_black_24, R.drawable.outline_close_black_24, R.drawable.outline_add_box_black_24, R.drawable.outline_library_add_black_24, R.drawable.outline_flip_to_back_black_24, R.drawable.outline_link_black_24, R.drawable.outline_share_black_24, R.drawable.outline_open_with_black_24, R.drawable.outline_close_black_24, R.drawable.outline_home_black_24};
+    /** Tab-bar long-press menu dark icons, indexed by item id (0-10). */
+    public static final int[] s0 = {R.drawable.outline_library_add_dark_24, R.drawable.outline_cancel_dark_24, R.drawable.outline_close_dark_24, R.drawable.outline_add_box_dark_24, R.drawable.outline_library_add_dark_24, R.drawable.outline_flip_to_back_dark_24, R.drawable.outline_link_dark_24, R.drawable.outline_share_dark_24, R.drawable.outline_open_with_dark_24, R.drawable.outline_close_dark_24, R.drawable.outline_home_dark_24};
     public WebViewActivity a0;
     public Context b0;
     public DialogSetFull.DialogApplyListener c0;
@@ -42,20 +50,18 @@ public class DialogSetPopup extends MyDialogBottom {
     public ArrayList n0;
 
     public static void B(DialogSetPopup dialogSetPopup, int i, boolean z) {
+        int i2;
         if (dialogSetPopup.d0 == 0) {
-            int[] iArr = o0;
-            if (z) {
-                dialogSetPopup.l0 = iArr[i] | dialogSetPopup.l0;
-            } else {
-                dialogSetPopup.l0 = (~iArr[i]) & dialogSetPopup.l0;
-            }
+            i2 = o0[i];
+        } else if (dialogSetPopup.d0 == 2) {
+            i2 = 1 << i;
         } else {
-            int[] iArr2 = p0;
-            if (z) {
-                dialogSetPopup.l0 = iArr2[i] | dialogSetPopup.l0;
-            } else {
-                dialogSetPopup.l0 = (~iArr2[i]) & dialogSetPopup.l0;
-            }
+            i2 = p0[i];
+        }
+        if (z) {
+            dialogSetPopup.l0 = i2 | dialogSetPopup.l0;
+        } else {
+            dialogSetPopup.l0 = (~i2) & dialogSetPopup.l0;
         }
         dialogSetPopup.F();
     }
@@ -94,6 +100,12 @@ public class DialogSetPopup extends MyDialogBottom {
                     }
                     arrayList.add(new MainDragAdapter.MainDragItem(i6, i2, MainConst.h[i6], z3));
                 }
+            }
+        } else if (i4 == 2) {
+            for (int i9 = 0; i9 < 11; i9++) {
+                int i10 = g3[i9];
+                boolean z4 = (this.l0 & (1 << i10)) != 0;
+                arrayList.add(new MainDragAdapter.MainDragItem(i10, MainApp.K1 ? s0[i10] : r0[i10], q0[i10], z4));
             }
         } else {
             for (int i9 = 0; i9 < 12; i9++) {
@@ -144,7 +156,29 @@ public class DialogSetPopup extends MyDialogBottom {
                 r.a();
                 DialogSetFull.DialogApplyListener dialogApplyListener = this.c0;
                 if (dialogApplyListener != null) {
-                    ((DialogUrlLink.AnonymousClass37) dialogApplyListener).a();
+                    dialogApplyListener.a();
+                }
+            }
+        } else if (this.d0 == 2) {
+            if (PrefWeb.a0 != this.l0 || !MainUtil.q5(PrefWeb.e0, this.m0)) {
+                PrefWeb.a0 = this.l0;
+                String str3 = this.m0;
+                PrefWeb.e0 = str3;
+                if (str3 == null) {
+                    PrefWeb.e0 = RequestConfiguration.MAX_AD_CONTENT_RATING_UNSPECIFIED;
+                }
+                PrefWeb r3 = PrefWeb.r(this.b0, false);
+                if (z) {
+                    r3.n(PrefWeb.a0, "mTabBarMenu");
+                    r3.p("mTabBarOrder", PrefWeb.e0);
+                } else {
+                    r3.q("mTabBarMenu");
+                    r3.q("mTabBarOrder");
+                }
+                r3.a();
+                DialogSetFull.DialogApplyListener dialogApplyListener3 = this.c0;
+                if (dialogApplyListener3 != null) {
+                    dialogApplyListener3.a();
                 }
             }
         } else if (PrefZone.f0 != this.l0 || !MainUtil.q5(PrefZone.h0, this.m0)) {
@@ -165,7 +199,7 @@ public class DialogSetPopup extends MyDialogBottom {
             r2.a();
             DialogSetFull.DialogApplyListener dialogApplyListener2 = this.c0;
             if (dialogApplyListener2 != null) {
-                ((DialogUrlLink.AnonymousClass37) dialogApplyListener2).a();
+                dialogApplyListener2.a();
             }
         }
         if (z) {
@@ -197,6 +231,20 @@ public class DialogSetPopup extends MyDialogBottom {
         }
         appCompatTextView.setTextColor(i);
         this.h0.setEnabled(true);
+    }
+
+    /** Posts the shared UI-builder runnable (package-private $1) so other packages can open this dialog. */
+    public final void G() {
+        Handler handler = this.i;
+        if (handler == null) {
+            return;
+        }
+        handler.post(new Runnable() { // from class: com.mycompany.app.dialog.DialogSetPopup.1
+            @Override // java.lang.Runnable
+            public final void run() {
+                /* implemented in DialogSetPopup$1.smali */
+            }
+        });
     }
 
     @Override // com.mycompany.app.view.MyDialogBottom, android.app.Dialog, android.content.DialogInterface

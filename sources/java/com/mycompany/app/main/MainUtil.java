@@ -8046,6 +8046,21 @@ public class MainUtil {
     public static int[] g3(int i, boolean z) {
         String str;
         String[] strArr;
+        if (i == 2) {
+            int[] iArr = new int[11];
+            if (!z) {
+                String str2 = PrefWeb.e0;
+                String[] split = TextUtils.isEmpty(str2) ? null : str2.split("/");
+                if (split != null && split.length == 11) {
+                    for (int i2 = 0; i2 < 11; i2++) {
+                        iArr[i2] = G6(split[i2]);
+                    }
+                    return iArr;
+                }
+                PrefWeb.e0 = RequestConfiguration.MAX_AD_CONTENT_RATING_UNSPECIFIED;
+            }
+            return new int[]{0, 1, 2, 9, 10, 3, 4, 5, 6, 7, 8};
+        }
         if (i == 0) {
             int[] iArr = DialogSetPopup.o0;
             str = PrefZone.g0;

@@ -58,18 +58,24 @@
 
     .line 13
     :cond_0
-    iget v1, v0, Lcom/mycompany/app/dialog/DialogSetPopup;->l0:I
-
-    .line 14
-    .line 15
     const-string v2, ""
 
-    .line 16
-    .line 17
+    iget v3, v0, Lcom/mycompany/app/dialog/DialogSetPopup;->d0:I
+
+    const/4 v1, 0x2
+
+    if-ne v3, v1, :cond_tab_default
+
+    const/16 v3, 0x7ff
+
+    goto :goto_pick_default
+
+    :cond_tab_default
     const/16 v3, 0x1ffe
 
-    .line 18
-    .line 19
+    :goto_pick_default
+    iget v1, v0, Lcom/mycompany/app/dialog/DialogSetPopup;->l0:I
+
     if-ne v1, v3, :cond_1
 
     .line 20

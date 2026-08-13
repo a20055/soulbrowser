@@ -214,6 +214,7 @@ import com.mycompany.app.dialog.DialogSetFull;
 import com.mycompany.app.dialog.DialogSetImage;
 import com.mycompany.app.dialog.DialogSetJava;
 import com.mycompany.app.dialog.DialogSetMsg;
+import com.mycompany.app.dialog.DialogSetPopup;
 import com.mycompany.app.dialog.DialogSetPrivacy;
 import com.mycompany.app.dialog.DialogSetRate;
 import com.mycompany.app.dialog.DialogSetRead;
@@ -985,8 +986,9 @@ public class WebViewActivity extends MainActivity {
     public boolean Y3;
     public int Y4;
     public MyPopupMenu Y5;
-    /** Edit submenu for toggling which tab-bar long-press items are shown. */
     public MyPopupMenu aA;
+    /** Toggle + drag-reorder dialog for the tab-bar long-press menu. */
+    public DialogSetPopup bA;
     public DialogSetDesk Y6;
     public DialogDownFont Y7;
     public boolean Y8;
@@ -11852,26 +11854,25 @@ public class WebViewActivity extends MainActivity {
             if (view != null) {
                 ArrayList arrayList = new ArrayList();
                 List list = webViewActivity.O2;
-                if (list != null && list.size() > 1) {
-                    if (i != -1) {
-                        arrayList.add(new MyPopupAdapter.PopMenuItem(0, R.string.group_other_tab));
+                boolean multi = list != null && list.size() > 1;
+                int[] labels = {R.string.group_other_tab, R.string.delete_other_tab, R.string.delete_all_tab, R.string.new_url, R.string.group_url, R.string.back_url, R.string.copy_url, R.string.share_url, R.string.open_with, R.string.delete_tab, R.string.tab_homepage};
+                boolean[] allow = new boolean[11];
+                allow[0] = multi && i != -1;
+                allow[1] = multi && (!z || ((webTabBarAdapter = webViewActivity.b3) != null && webTabBarAdapter.d() > 1));
+                allow[2] = multi;
+                allow[3] = true;
+                allow[4] = true;
+                allow[5] = true;
+                allow[6] = !z;
+                allow[7] = !z;
+                allow[8] = !z;
+                allow[9] = true;
+                allow[10] = !z;
+                int mask = PrefWeb.a0;
+                for (int id : MainUtil.g3(2, false)) {
+                    if (allow[id] && (mask & (1 << id)) != 0) {
+                        arrayList.add(new MyPopupAdapter.PopMenuItem(id, labels[id]));
                     }
-                    if (!z || ((webTabBarAdapter = webViewActivity.b3) != null && webTabBarAdapter.d() > 1)) {
-                        arrayList.add(new MyPopupAdapter.PopMenuItem(1, R.string.delete_other_tab));
-                    }
-                    arrayList.add(new MyPopupAdapter.PopMenuItem(2, R.string.delete_all_tab));
-                }
-                arrayList.add(new MyPopupAdapter.PopMenuItem(9, R.string.delete_tab));
-                if (!z) {
-                    arrayList.add(new MyPopupAdapter.PopMenuItem(10, R.string.tab_homepage));
-                }
-                arrayList.add(new MyPopupAdapter.PopMenuItem(3, R.string.new_url));
-                arrayList.add(new MyPopupAdapter.PopMenuItem(4, R.string.group_url));
-                arrayList.add(new MyPopupAdapter.PopMenuItem(5, R.string.back_url));
-                if (!z) {
-                    arrayList.add(new MyPopupAdapter.PopMenuItem(6, R.string.copy_url));
-                    arrayList.add(new MyPopupAdapter.PopMenuItem(7, R.string.share_url));
-                    arrayList.add(new MyPopupAdapter.PopMenuItem(8, R.string.open_with));
                 }
                 D1filter(arrayList);
                 MyPopupMenu myPopupMenu = new MyPopupMenu(webViewActivity, webViewActivity.e2, view, arrayList, MainUtil.k5(webViewActivity.U1), new MyPopupMenu.MyPopupListener() { // from class: com.mycompany.app.web.WebViewActivity.314
@@ -11892,7 +11893,7 @@ public class WebViewActivity extends MainActivity {
                         int i5 = i2;
                         if (i3 == 100) {
                             D1edit(webViewActivity2, view2);
-                            return false;
+                            return true;
                         }
                         if (i3 == 9) {
                             webViewActivity2.U4();
@@ -25111,6 +25112,10 @@ public class WebViewActivity extends MainActivity {
             this.aA.a();
             this.aA = null;
         }
+        if (this.bA != null) {
+            this.bA.dismiss();
+            this.bA = null;
+        }
         if (this.Y5 != null) {
             this.Z0 = null;
             W7();
@@ -25119,75 +25124,45 @@ public class WebViewActivity extends MainActivity {
         }
     }
 
-    /** Drops disabled tab-bar long-press items, then appends Edit. */
+    /** Prepends the cog (Edit) entry; visibility/order filtering is done by D1(). */
     public static void D1filter(ArrayList arrayList) {
         if (arrayList == null) {
             return;
         }
-        int i = PrefWeb.a0;
-        for (int size = arrayList.size() - 1; size >= 0; size--) {
-            MyPopupAdapter.PopMenuItem popMenuItem = (MyPopupAdapter.PopMenuItem) arrayList.get(size);
-            if (popMenuItem != null && (i & (1 << popMenuItem.f18880a)) == 0) {
-                arrayList.remove(size);
-            }
-        }
-        int i2 = MainApp.K1 ? R.drawable.outline_settings_dark_24 : R.drawable.outline_settings_black_24;
-        arrayList.add(0, new MyPopupAdapter.PopMenuItem(100, i2, ""));
+        int i = MainApp.K1 ? R.drawable.outline_settings_dark_24 : R.drawable.outline_settings_black_24;
+        arrayList.add(0, new MyPopupAdapter.PopMenuItem(100, i, ""));
     }
 
-    /** Opens the toggle menu for enabling/disabling tab-bar long-press items. */
+    /** Opens DialogSetPopup (mode 2) to toggle/drag-reorder tab-bar long-press items. */
     public static void D1edit(WebViewActivity webViewActivity, View view) {
-        int i;
-        boolean z;
-        if (webViewActivity == null || view == null || webViewActivity.aA != null) {
+        if (webViewActivity == null || webViewActivity.bA != null) {
             return;
         }
-        ArrayList arrayList = new ArrayList();
-        int[] iArr = {R.string.group_other_tab, R.string.delete_other_tab, R.string.delete_all_tab, R.string.new_url, R.string.group_url, R.string.back_url, R.string.copy_url, R.string.share_url, R.string.open_with, R.string.delete_tab, R.string.tab_homepage};
-        int i2 = PrefWeb.a0;
-        for (int i3 = 0; i3 < 11; i3++) {
-            i = iArr[i3];
-            if ((i2 & (1 << i3)) != 0) {
-                z = true;
-            } else {
-                z = false;
-            }
-            arrayList.add(new MyPopupAdapter.PopMenuItem(i3, i, 0, z));
-        }
-        MyPopupMenu myPopupMenu = new MyPopupMenu(webViewActivity, webViewActivity.e2, view, arrayList, MainUtil.k5(webViewActivity.U1), new MyPopupMenu.MyPopupListener() { // from class: com.mycompany.app.web.WebViewActivity.900
-            @Override // com.mycompany.app.view.MyPopupMenu.MyPopupListener
+        webViewActivity.W4();
+        final DialogSetPopup dialogSetPopup = new DialogSetPopup(webViewActivity);
+        dialogSetPopup.a0 = webViewActivity;
+        dialogSetPopup.b0 = dialogSetPopup.getContext();
+        dialogSetPopup.c0 = new DialogSetFull.DialogApplyListener() { // from class: com.mycompany.app.web.WebViewActivity.900
+            @Override // com.mycompany.app.dialog.DialogSetFull.DialogApplyListener
             public final void a() {
-                WebViewActivity webViewActivity2 = WebViewActivity.this;
-                if (webViewActivity2.aA != null) {
-                    webViewActivity2.Z0 = null;
-                    webViewActivity2.aA.a();
-                    webViewActivity2.aA = null;
-                }
             }
-
-            @Override // com.mycompany.app.view.MyPopupMenu.MyPopupListener
-            public final boolean b(View view2, int i4) {
+        };
+        dialogSetPopup.d0 = 2;
+        dialogSetPopup.l0 = PrefWeb.a0;
+        dialogSetPopup.m0 = PrefWeb.e0;
+        dialogSetPopup.n0 = dialogSetPopup.C(false);
+        dialogSetPopup.G();
+        webViewActivity.bA = dialogSetPopup;
+        dialogSetPopup.setOnDismissListener(new DialogInterface.OnDismissListener() { // from class: com.mycompany.app.web.WebViewActivity.901
+            @Override // android.content.DialogInterface.OnDismissListener
+            public final void onDismiss(DialogInterface dialogInterface) {
                 WebViewActivity webViewActivity2 = WebViewActivity.this;
-                MyPopupMenu myPopupMenu2 = webViewActivity2.aA;
-                if (i4 < 0 || i4 >= 11 || myPopupMenu2 == null) {
-                    return true;
+                if (webViewActivity2.bA != null) {
+                    webViewActivity2.bA.dismiss();
+                    webViewActivity2.bA = null;
                 }
-                boolean z2 = !myPopupMenu2.d(i4);
-                int i5 = PrefWeb.a0;
-                if (z2) {
-                    i5 |= 1 << i4;
-                } else {
-                    i5 &= ~(1 << i4);
-                }
-                PrefWeb.a0 = i5;
-                PrefSet.f(webViewActivity2.i1, 14, i5, "mTabBarMenu");
-                myPopupMenu2.e(i4, z2);
-                return false;
             }
         });
-        myPopupMenu.m = 3;
-        webViewActivity.aA = myPopupMenu;
-        webViewActivity.Z0 = myPopupMenu;
     }
 
     /** Tab homepage: navigate when set; first click or long-press confirms set. */

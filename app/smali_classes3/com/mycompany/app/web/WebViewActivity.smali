@@ -1167,6 +1167,8 @@
 
 .field public aA:Lcom/mycompany/app/view/MyPopupMenu;
 
+.field public bA:Lcom/mycompany/app/dialog/DialogSetPopup;
+
 .field public Y6:Lcom/mycompany/app/dialog/DialogSetDesk;
 
 .field public Y7:Lcom/mycompany/app/dialog/DialogDownFont;
@@ -3785,7 +3787,7 @@
 .end method
 
 .method public static D1(Lcom/mycompany/app/web/WebViewActivity;Landroid/view/View;IIZ)V
-    .locals 8
+    .locals 11
 
     .line 1
     iget-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->Y5:Lcom/mycompany/app/view/MyPopupMenu;
@@ -3824,279 +3826,231 @@
     .line 17
     .line 18
     .line 19
-    iget-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->O2:Ljava/util/List;
+    const/4 v0, 0x0
 
-    .line 20
-    .line 21
-    if-eqz v0, :cond_5
+    iget-object v8, p0, Lcom/mycompany/app/web/WebViewActivity;->O2:Ljava/util/List;
 
-    .line 22
-    .line 23
-    invoke-interface {v0}, Ljava/util/List;->size()I
+    if-eqz v8, :cond_multi_done
 
-    .line 24
-    .line 25
-    .line 26
-    move-result v0
+    invoke-interface {v8}, Ljava/util/List;->size()I
 
-    .line 27
-    const/4 v1, 0x1
+    move-result v8
 
-    .line 28
-    if-le v0, v1, :cond_5
+    const/4 v9, 0x1
 
-    .line 29
-    .line 30
-    const/4 v0, -0x1
+    if-le v8, v9, :cond_multi_done
 
-    .line 31
-    if-eq p2, v0, :cond_2
+    const/4 v0, 0x1
 
-    .line 32
-    .line 33
+    :cond_multi_done
+    const/16 v8, 0xb
+
+    new-array v1, v8, [I
+
+    new-array v2, v8, [Z
+
+    sget v8, Lnet/kaki87/soul2/R$string;->group_other_tab:I
+
+    const/4 v9, 0x0
+
+    aput v8, v1, v9
+
+    sget v8, Lnet/kaki87/soul2/R$string;->delete_other_tab:I
+
+    const/4 v9, 0x1
+
+    aput v8, v1, v9
+
+    sget v8, Lnet/kaki87/soul2/R$string;->delete_all_tab:I
+
+    const/4 v9, 0x2
+
+    aput v8, v1, v9
+
+    sget v8, Lnet/kaki87/soul2/R$string;->new_url:I
+
+    const/4 v9, 0x3
+
+    aput v8, v1, v9
+
+    sget v8, Lnet/kaki87/soul2/R$string;->group_url:I
+
+    const/4 v9, 0x4
+
+    aput v8, v1, v9
+
+    sget v8, Lnet/kaki87/soul2/R$string;->back_url:I
+
+    const/4 v9, 0x5
+
+    aput v8, v1, v9
+
+    sget v8, Lnet/kaki87/soul2/R$string;->copy_url:I
+
+    const/4 v9, 0x6
+
+    aput v8, v1, v9
+
+    sget v8, Lnet/kaki87/soul2/R$string;->share_url:I
+
+    const/4 v9, 0x7
+
+    aput v8, v1, v9
+
+    sget v8, Lnet/kaki87/soul2/R$string;->open_with:I
+
+    const/16 v9, 0x8
+
+    aput v8, v1, v9
+
+    sget v8, Lnet/kaki87/soul2/R$string;->delete_tab:I
+
+    const/16 v9, 0x9
+
+    aput v8, v1, v9
+
+    sget v8, Lnet/kaki87/soul2/R$string;->tab_homepage:I
+
+    const/16 v9, 0xa
+
+    aput v8, v1, v9
+
+    const/4 v8, -0x1
+
+    if-eq p2, v8, :cond_allow0_false
+
+    move v8, v0
+
+    goto :goto_allow0
+
+    :cond_allow0_false
+    const/4 v8, 0x0
+
+    :goto_allow0
+    const/4 v9, 0x0
+
+    aput-boolean v8, v2, v9
+
+    if-nez p4, :cond_check_b3
+
+    const/4 v8, 0x1
+
+    goto :goto_cond1
+
+    :cond_check_b3
+    iget-object v8, p0, Lcom/mycompany/app/web/WebViewActivity;->b3:Lcom/mycompany/app/web/WebTabBarAdapter;
+
+    if-eqz v8, :cond_cond1_false
+
+    invoke-virtual {v8}, Lcom/mycompany/app/web/WebTabBarAdapter;->d()I
+
+    move-result v8
+
+    const/4 v9, 0x1
+
+    if-le v8, v9, :cond_cond1_false
+
+    const/4 v8, 0x1
+
+    goto :goto_cond1
+
+    :cond_cond1_false
+    const/4 v8, 0x0
+
+    :goto_cond1
+    and-int/2addr v8, v0
+
+    const/4 v9, 0x1
+
+    aput-boolean v8, v2, v9
+
+    const/4 v9, 0x2
+
+    aput-boolean v0, v2, v9
+
+    const/4 v8, 0x1
+
+    const/4 v9, 0x3
+
+    aput-boolean v8, v2, v9
+
+    const/4 v9, 0x4
+
+    aput-boolean v8, v2, v9
+
+    const/4 v9, 0x5
+
+    aput-boolean v8, v2, v9
+
+    xor-int/lit8 v8, p4, 0x1
+
+    const/4 v9, 0x6
+
+    aput-boolean v8, v2, v9
+
+    const/4 v9, 0x7
+
+    aput-boolean v8, v2, v9
+
+    const/16 v9, 0x8
+
+    aput-boolean v8, v2, v9
+
+    const/4 v9, 0x1
+
+    const/16 v10, 0x9
+
+    aput-boolean v9, v2, v10
+
+    const/16 v9, 0xa
+
+    aput-boolean v8, v2, v9
+
+    const/4 v8, 0x2
+
+    const/4 v9, 0x0
+
+    invoke-static {v8, v9}, Lcom/mycompany/app/main/MainUtil;->g3(IZ)[I
+
+    move-result-object v3
+
+    sget v6, Lcom/mycompany/app/pref/PrefWeb;->a0:I
+
+    const/4 v7, 0x0
+
+    const/16 v10, 0xb
+
+    :goto_order
+    if-ge v7, v10, :cond_order_done
+
+    aget v8, v3, v7
+
+    aget-boolean v9, v2, v8
+
+    if-eqz v9, :cond_order_skip
+
+    const/4 v9, 0x1
+
+    shl-int v9, v9, v8
+
+    and-int/2addr v9, v6
+
+    if-eqz v9, :cond_order_skip
+
+    aget v9, v1, v8
+
     new-instance v0, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;
 
-    .line 34
-    .line 35
-    const/4 v2, 0x0
-
-    .line 36
-    sget v3, Lnet/kaki87/soul2/R$string;->group_other_tab:I
-
-    .line 37
-    .line 38
-    invoke-direct {v0, v2, v3}, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;-><init>(II)V
-
-    .line 39
-    .line 40
-    .line 41
-    invoke-virtual {v5, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 42
-    .line 43
-    .line 44
-    :cond_2
-    if-eqz p4, :cond_3
-
-    .line 45
-    .line 46
-    iget-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->b3:Lcom/mycompany/app/web/WebTabBarAdapter;
-
-    .line 47
-    .line 48
-    if-eqz v0, :cond_4
-
-    .line 49
-    .line 50
-    invoke-virtual {v0}, Lcom/mycompany/app/web/WebTabBarAdapter;->d()I
-
-    .line 51
-    .line 52
-    .line 53
-    move-result v0
-
-    .line 54
-    if-le v0, v1, :cond_4
-
-    .line 55
-    .line 56
-    :cond_3
-    new-instance v0, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;
-
-    .line 57
-    .line 58
-    sget v2, Lnet/kaki87/soul2/R$string;->delete_other_tab:I
-
-    .line 59
-    .line 60
-    invoke-direct {v0, v1, v2}, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;-><init>(II)V
-
-    .line 61
-    .line 62
-    .line 63
-    invoke-virtual {v5, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 64
-    .line 65
-    .line 66
-    :cond_4
-    new-instance v0, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;
-
-    .line 67
-    .line 68
-    const/4 v1, 0x2
-
-    .line 69
-    sget v2, Lnet/kaki87/soul2/R$string;->delete_all_tab:I
-
-    .line 70
-    .line 71
-    invoke-direct {v0, v1, v2}, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;-><init>(II)V
-
-    .line 72
-    .line 73
-    .line 74
-    invoke-virtual {v5, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 75
-    .line 76
-    .line 77
-    :cond_5
-    new-instance v0, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;
-
-    const/16 v1, 0x9
-
-    sget v2, Lnet/kaki87/soul2/R$string;->delete_tab:I
-
-    invoke-direct {v0, v1, v2}, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;-><init>(II)V
+    invoke-direct {v0, v8, v9}, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;-><init>(II)V
 
     invoke-virtual {v5, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    if-nez p4, :cond_home_skip
+    :cond_order_skip
+    add-int/lit8 v7, v7, 0x1
 
-    new-instance v0, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;
+    goto :goto_order
 
-    const/16 v1, 0xa
-
-    sget v2, Lnet/kaki87/soul2/R$string;->tab_homepage:I
-
-    invoke-direct {v0, v1, v2}, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;-><init>(II)V
-
-    invoke-virtual {v5, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    :cond_home_skip
-    new-instance v0, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;
-
-    .line 78
-    .line 79
-    const/4 v1, 0x3
-
-    .line 80
-    sget v2, Lnet/kaki87/soul2/R$string;->new_url:I
-
-    .line 81
-    .line 82
-    invoke-direct {v0, v1, v2}, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;-><init>(II)V
-
-    .line 83
-    .line 84
-    .line 85
-    invoke-virtual {v5, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 86
-    .line 87
-    .line 88
-    new-instance v0, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;
-
-    .line 89
-    .line 90
-    const/4 v1, 0x4
-
-    .line 91
-    sget v2, Lnet/kaki87/soul2/R$string;->group_url:I
-
-    .line 92
-    .line 93
-    invoke-direct {v0, v1, v2}, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;-><init>(II)V
-
-    .line 94
-    .line 95
-    .line 96
-    invoke-virtual {v5, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 97
-    .line 98
-    .line 99
-    new-instance v0, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;
-
-    .line 100
-    .line 101
-    const/4 v1, 0x5
-
-    .line 102
-    sget v2, Lnet/kaki87/soul2/R$string;->back_url:I
-
-    .line 103
-    .line 104
-    invoke-direct {v0, v1, v2}, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;-><init>(II)V
-
-    .line 105
-    .line 106
-    .line 107
-    invoke-virtual {v5, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 108
-    .line 109
-    .line 110
-    if-nez p4, :cond_6
-
-    .line 111
-    .line 112
-    new-instance v0, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;
-
-    .line 113
-    .line 114
-    const/4 v1, 0x6
-
-    .line 115
-    sget v2, Lnet/kaki87/soul2/R$string;->copy_url:I
-
-    .line 116
-    .line 117
-    invoke-direct {v0, v1, v2}, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;-><init>(II)V
-
-    .line 118
-    .line 119
-    .line 120
-    invoke-virtual {v5, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 121
-    .line 122
-    .line 123
-    new-instance v0, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;
-
-    .line 124
-    .line 125
-    const/4 v1, 0x7
-
-    .line 126
-    sget v2, Lnet/kaki87/soul2/R$string;->share_url:I
-
-    .line 127
-    .line 128
-    invoke-direct {v0, v1, v2}, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;-><init>(II)V
-
-    .line 129
-    .line 130
-    .line 131
-    invoke-virtual {v5, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 132
-    .line 133
-    .line 134
-    new-instance v0, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;
-
-    .line 135
-    .line 136
-    const/16 v1, 0x8
-
-    .line 137
-    .line 138
-    sget v2, Lnet/kaki87/soul2/R$string;->open_with:I
-
-    .line 139
-    .line 140
-    invoke-direct {v0, v1, v2}, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;-><init>(II)V
-
-    .line 141
-    .line 142
-    .line 143
-    invoke-virtual {v5, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 144
-    .line 145
-    .line 146
-    :cond_6
+    :cond_order_done
     invoke-static {v5}, Lcom/mycompany/app/web/WebViewActivity;->D1filter(Ljava/util/ArrayList;)V
 
     new-instance v1, Lcom/mycompany/app/view/MyPopupMenu;
@@ -4182,57 +4136,13 @@
 .end method
 
 .method public static D1filter(Ljava/util/ArrayList;)V
-    .locals 5
+    .locals 4
 
     if-nez p0, :cond_start
 
     return-void
 
     :cond_start
-    sget v0, Lcom/mycompany/app/pref/PrefWeb;->a0:I
-
-    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
-
-    move-result v1
-
-    add-int/lit8 v1, v1, -0x1
-
-    :goto_loop
-    if-gez v1, :cond_check
-
-    goto :goto_add_edit
-
-    :cond_check
-    invoke-virtual {p0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v2
-
-    check-cast v2, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;
-
-    if-nez v2, :cond_bit
-
-    goto :goto_next
-
-    :cond_bit
-    iget v3, v2, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;->a:I
-
-    const/4 v4, 0x1
-
-    shl-int v3, v4, v3
-
-    and-int/2addr v3, v0
-
-    if-nez v3, :cond_next_ok
-
-    invoke-virtual {p0, v1}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
-
-    :cond_next_ok
-    :goto_next
-    add-int/lit8 v1, v1, -0x1
-
-    goto :goto_loop
-
-    :goto_add_edit
     new-instance v0, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;
 
     const/16 v1, 0x64
@@ -4261,159 +4171,68 @@
 .end method
 
 .method public static D1edit(Lcom/mycompany/app/web/WebViewActivity;Landroid/view/View;)V
-    .locals 11
+    .locals 3
 
     if-eqz p0, :cond_ret
 
-    if-nez p1, :cond_build
+    iget-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->bA:Lcom/mycompany/app/dialog/DialogSetPopup;
 
-    :cond_ret
+    if-eqz v0, :cond_build
+
     return-void
 
     :cond_build
-    iget-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->aA:Lcom/mycompany/app/view/MyPopupMenu;
+    invoke-virtual {p0}, Lcom/mycompany/app/web/WebViewActivity;->W4()V
 
-    if-eqz v0, :cond_make
+    new-instance v0, Lcom/mycompany/app/dialog/DialogSetPopup;
 
-    return-void
+    new-instance v1, Lcom/mycompany/app/web/WebViewActivity$900;
 
-    :cond_make
-    new-instance v5, Ljava/util/ArrayList;
+    invoke-direct {v1, p0}, Lcom/mycompany/app/web/WebViewActivity$900;-><init>(Lcom/mycompany/app/web/WebViewActivity;)V
 
-    invoke-direct {v5}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v0, p0}, Lcom/mycompany/app/view/MyDialogBottom;-><init>(Landroid/content/Context;)V
 
-    const/16 v0, 0xb
+    iput-object p0, v0, Lcom/mycompany/app/dialog/DialogSetPopup;->a0:Lcom/mycompany/app/web/WebViewActivity;
 
-    new-array v1, v0, [I
+    invoke-virtual {v0}, Landroid/app/Dialog;->getContext()Landroid/content/Context;
 
-    sget v2, Lnet/kaki87/soul2/R$string;->group_other_tab:I
+    move-result-object v2
 
-    const/4 v3, 0x0
+    iput-object v2, v0, Lcom/mycompany/app/dialog/DialogSetPopup;->b0:Landroid/content/Context;
 
-    aput v2, v1, v3
+    iput-object v1, v0, Lcom/mycompany/app/dialog/DialogSetPopup;->c0:Lcom/mycompany/app/dialog/DialogSetFull$DialogApplyListener;
 
-    sget v2, Lnet/kaki87/soul2/R$string;->delete_other_tab:I
+    const/4 v1, 0x2
 
-    const/4 v4, 0x1
+    iput v1, v0, Lcom/mycompany/app/dialog/DialogSetPopup;->d0:I
 
-    aput v2, v1, v4
+    sget v1, Lcom/mycompany/app/pref/PrefWeb;->a0:I
 
-    sget v2, Lnet/kaki87/soul2/R$string;->delete_all_tab:I
+    iput v1, v0, Lcom/mycompany/app/dialog/DialogSetPopup;->l0:I
 
-    const/4 v6, 0x2
+    sget-object v1, Lcom/mycompany/app/pref/PrefWeb;->e0:Ljava/lang/String;
 
-    aput v2, v1, v6
+    iput-object v1, v0, Lcom/mycompany/app/dialog/DialogSetPopup;->m0:Ljava/lang/String;
 
-    sget v2, Lnet/kaki87/soul2/R$string;->new_url:I
+    const/4 v1, 0x0
 
-    const/4 v6, 0x3
+    invoke-virtual {v0, v1}, Lcom/mycompany/app/dialog/DialogSetPopup;->C(Z)Ljava/util/ArrayList;
 
-    aput v2, v1, v6
+    move-result-object v1
 
-    sget v2, Lnet/kaki87/soul2/R$string;->group_url:I
+    iput-object v1, v0, Lcom/mycompany/app/dialog/DialogSetPopup;->n0:Ljava/util/ArrayList;
 
-    const/4 v6, 0x4
+    invoke-virtual {v0}, Lcom/mycompany/app/dialog/DialogSetPopup;->G()V
 
-    aput v2, v1, v6
+    iput-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->bA:Lcom/mycompany/app/dialog/DialogSetPopup;
 
-    sget v2, Lnet/kaki87/soul2/R$string;->back_url:I
+    new-instance v1, Lcom/mycompany/app/web/WebViewActivity$901;
 
-    const/4 v6, 0x5
+    invoke-direct {v1, p0}, Lcom/mycompany/app/web/WebViewActivity$901;-><init>(Lcom/mycompany/app/web/WebViewActivity;)V
 
-    aput v2, v1, v6
+    invoke-virtual {v0, v1}, Lcom/mycompany/app/view/MyDialogBottom;->setOnDismissListener(Landroid/content/DialogInterface$OnDismissListener;)V
 
-    sget v2, Lnet/kaki87/soul2/R$string;->copy_url:I
-
-    const/4 v6, 0x6
-
-    aput v2, v1, v6
-
-    sget v2, Lnet/kaki87/soul2/R$string;->share_url:I
-
-    const/4 v6, 0x7
-
-    aput v2, v1, v6
-
-    sget v2, Lnet/kaki87/soul2/R$string;->open_with:I
-
-    const/16 v6, 0x8
-
-    aput v2, v1, v6
-
-    sget v2, Lnet/kaki87/soul2/R$string;->delete_tab:I
-
-    const/16 v6, 0x9
-
-    aput v2, v1, v6
-
-    sget v2, Lnet/kaki87/soul2/R$string;->tab_homepage:I
-
-    const/16 v6, 0xa
-
-    aput v2, v1, v6
-
-    sget v2, Lcom/mycompany/app/pref/PrefWeb;->a0:I
-
-    :goto_items
-    if-ge v3, v0, :cond_show
-
-    aget v7, v1, v3
-
-    shl-int v8, v4, v3
-
-    and-int/2addr v8, v2
-
-    if-eqz v8, :cond_off
-
-    move v8, v4
-
-    goto :goto_state
-
-    :cond_off
-    const/4 v8, 0x0
-
-    :goto_state
-    new-instance v9, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;
-
-    const/4 v10, 0x0
-
-    invoke-direct {v9, v3, v7, v10, v8}, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;-><init>(IIIZ)V
-
-    invoke-virtual {v5, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    add-int/lit8 v3, v3, 0x1
-
-    goto :goto_items
-
-    :cond_show
-    new-instance v1, Lcom/mycompany/app/view/MyPopupMenu;
-
-    iget-object v3, p0, Lcom/mycompany/app/web/WebViewActivity;->e2:Lcom/mycompany/app/view/MyWebBody;
-
-    iget-boolean v0, p0, Lcom/mycompany/app/web/WebViewActivity;->U1:Z
-
-    invoke-static {v0}, Lcom/mycompany/app/main/MainUtil;->k5(Z)Z
-
-    move-result v6
-
-    new-instance v7, Lcom/mycompany/app/web/WebViewActivity$900;
-
-    invoke-direct {v7, p0}, Lcom/mycompany/app/web/WebViewActivity$900;-><init>(Lcom/mycompany/app/web/WebViewActivity;)V
-
-    move-object v2, p0
-
-    move-object v4, p1
-
-    invoke-direct/range {v1 .. v7}, Lcom/mycompany/app/view/MyPopupMenu;-><init>(Lcom/mycompany/app/main/MainActivity;Landroid/view/View;Landroid/view/View;Ljava/util/ArrayList;ZLcom/mycompany/app/view/MyPopupMenu$MyPopupListener;)V
-
-    const/4 v0, 0x3
-
-    iput v0, v1, Lcom/mycompany/app/view/MyPopupMenu;->m:I
-
-    iput-object v1, p0, Lcom/mycompany/app/web/WebViewActivity;->aA:Lcom/mycompany/app/view/MyPopupMenu;
-
-    iput-object v1, p0, Lcom/mycompany/app/main/MainActivity;->Z0:Lcom/mycompany/app/view/MyPopupWrap;
-
+    :cond_ret
     return-void
 .end method
 
@@ -57007,6 +56826,17 @@
     iput-object v1, p0, Lcom/mycompany/app/web/WebViewActivity;->aA:Lcom/mycompany/app/view/MyPopupMenu;
 
     :cond_y5
+    iget-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->bA:Lcom/mycompany/app/dialog/DialogSetPopup;
+
+    if-eqz v0, :cond_ba
+
+    invoke-virtual {v0}, Lcom/mycompany/app/dialog/DialogSetPopup;->dismiss()V
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->bA:Lcom/mycompany/app/dialog/DialogSetPopup;
+
+    :cond_ba
     iget-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->Y5:Lcom/mycompany/app/view/MyPopupMenu;
 
     .line 2
