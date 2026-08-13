@@ -55,10 +55,40 @@ jobs:
       - name: Install Android build-tools
         run: sdkmanager "build-tools;35.0.0"
 
-      - name: Build APK
+      - name: Prepare release signing keystore
+        env:
+          SOUL_KEYSTORE_BASE64: ${{ secrets.SOUL_KEYSTORE_BASE64 }}
         run: |
+          set -euo pipefail
+          if [[ -z "${SOUL_KEYSTORE_BASE64}" ]]; then
+            echo "Missing repository secret SOUL_KEYSTORE_BASE64 (base64-encoded PKCS12/JKS)." >&2
+            exit 1
+          fi
+          mkdir -p keystore
+          # Avoid echoing secret material; write decoded bytes only.
+          printf '%s' "${SOUL_KEYSTORE_BASE64}" | base64 -d > keystore/release.keystore
+          chmod 600 keystore/release.keystore
+          echo "SOUL_KEYSTORE=${GITHUB_WORKSPACE}/keystore/release.keystore" >> "${GITHUB_ENV}"
+
+      - name: Build APK
+        env:
+          SOUL_KEY_ALIAS: ${{ secrets.SOUL_KEY_ALIAS }}
+          SOUL_KEYSTORE_PASSWORD: ${{ secrets.SOUL_KEYSTORE_PASSWORD }}
+          SOUL_KEY_PASSWORD: ${{ secrets.SOUL_KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          if [[ -z "${SOUL_KEYSTORE:-}" || -z "${SOUL_KEYSTORE_PASSWORD:-}" || -z "${SOUL_KEY_PASSWORD:-}" ]]; then
+            echo "Missing signing secrets (SOUL_KEYSTORE / SOUL_KEYSTORE_PASSWORD / SOUL_KEY_PASSWORD)." >&2
+            exit 1
+          fi
+          # Default alias matches local/debug builds when the secret is unset.
+          export SOUL_KEY_ALIAS="${SOUL_KEY_ALIAS:-soulbrowser}"
           chmod +x scripts/build.sh
           ./scripts/build.sh
+
+      - name: Remove signing keystore
+        if: always()
+        run: rm -f keystore/release.keystore
 
       - name: Resolve signed APK
         id: apk

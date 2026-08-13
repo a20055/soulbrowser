@@ -161,11 +161,36 @@ The build script:
 5. Merges native libraries from ABI split APKs
 6. Signs the APK with apksigner (v1+v2+v3)
 
+Local builds sign with a generated `keystore/debug.keystore` (passwords `android` / alias `soulbrowser`) unless you set:
+
+| Variable | Purpose |
+|----------|---------|
+| `SOUL_KEYSTORE` | Path to a PKCS12/JKS keystore |
+| `SOUL_KEYSTORE_PASSWORD` | Keystore password |
+| `SOUL_KEY_PASSWORD` | Key password |
+| `SOUL_KEY_ALIAS` | Key alias (default: `soulbrowser`) |
+
 The rebuilt APK is a standalone install (split APK metadata removed from the manifest).
 
 ## CI
 
-GitHub Actions workflow [`.github/workflows/build-apk.yml`](.github/workflows/build-apk.yml) builds and uploads APK artifacts on every push.
+GitHub Actions workflow [`.github/workflows/build-apk.yml`](.github/workflows/build-apk.yml) builds and uploads APK artifacts on every push. Release signing uses repository secrets (never committed):
+
+| Secret | Purpose |
+|--------|---------|
+| `SOUL_KEYSTORE_BASE64` | Base64-encoded keystore file |
+| `SOUL_KEYSTORE_PASSWORD` | Keystore password |
+| `SOUL_KEY_PASSWORD` | Key password |
+| `SOUL_KEY_ALIAS` | Key alias (optional; defaults to `soulbrowser`) |
+
+Example to rotate secrets from a local keystore:
+
+```bash
+base64 -w0 keystore/release.keystore | gh secret set SOUL_KEYSTORE_BASE64
+printf '%s' "$STORE_PASS" | gh secret set SOUL_KEYSTORE_PASSWORD
+printf '%s' "$KEY_PASS" | gh secret set SOUL_KEY_PASSWORD
+printf '%s' soulbrowser | gh secret set SOUL_KEY_ALIAS
+```
 
 ## Decompilation details
 

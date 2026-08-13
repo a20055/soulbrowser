@@ -27,9 +27,8 @@ bundled-ocr/
 .DS_Store
 Thumbs.db
 
-# Signing (generated locally)
-keystore/*
-!keystore/debug.keystore
+# Signing material must never be committed (CI injects release key via secrets)
+keystore/
 # Ignore signing keystores but keep app-bundled resources from decompilation
 *.jks
 !app/unknown/**/*.jks

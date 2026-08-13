@@ -211,19 +211,38 @@ if [[ -d "${SPLITS_DIR}" ]]; then
   rm -rf "${TMP_DIR}"
 fi
 
-KEYSTORE="${ROOT_DIR}/keystore/debug.keystore"
-if [[ ! -f "${KEYSTORE}" ]]; then
-  echo "Generating debug keystore..."
-  mkdir -p "$(dirname "${KEYSTORE}")"
-  keytool -genkeypair -v \
-    -keystore "${KEYSTORE}" \
-    -alias soulbrowser \
-    -keyalg RSA \
-    -keysize 2048 \
-    -validity 10000 \
-    -storepass android \
-    -keypass android \
-    -dname "CN=Soul Browser Debug, OU=CI, O=Soul Browser, L=Unknown, ST=Unknown, C=US"
+# Signing: prefer SOUL_* env vars (CI/release). Local builds fall back to a
+# generated debug keystore under keystore/debug.keystore.
+KEYSTORE="${SOUL_KEYSTORE:-}"
+KEY_ALIAS="${SOUL_KEY_ALIAS:-soulbrowser}"
+if [[ -n "${KEYSTORE}" ]]; then
+  if [[ ! -f "${KEYSTORE}" ]]; then
+    echo "error: SOUL_KEYSTORE not found: ${KEYSTORE}" >&2
+    exit 1
+  fi
+  if [[ -z "${SOUL_KEYSTORE_PASSWORD:-}" || -z "${SOUL_KEY_PASSWORD:-}" ]]; then
+    echo "error: SOUL_KEYSTORE_PASSWORD and SOUL_KEY_PASSWORD must be set with SOUL_KEYSTORE" >&2
+    exit 1
+  fi
+  echo "Using release keystore: ${KEYSTORE} (alias=${KEY_ALIAS})"
+else
+  KEYSTORE="${ROOT_DIR}/keystore/debug.keystore"
+  export SOUL_KEYSTORE_PASSWORD="${SOUL_KEYSTORE_PASSWORD:-android}"
+  export SOUL_KEY_PASSWORD="${SOUL_KEY_PASSWORD:-android}"
+  if [[ ! -f "${KEYSTORE}" ]]; then
+    echo "Generating debug keystore..."
+    mkdir -p "$(dirname "${KEYSTORE}")"
+    keytool -genkeypair -v \
+      -keystore "${KEYSTORE}" \
+      -alias "${KEY_ALIAS}" \
+      -keyalg RSA \
+      -keysize 2048 \
+      -validity 10000 \
+      -storepass "${SOUL_KEYSTORE_PASSWORD}" \
+      -keypass "${SOUL_KEY_PASSWORD}" \
+      -dname "CN=Soul Browser Debug, OU=Dev, O=Soul Browser, L=Unknown, ST=Unknown, C=US"
+  fi
+  echo "Using debug keystore: ${KEYSTORE} (alias=${KEY_ALIAS})"
 fi
 
 ALIGNED_APK="${DIST_DIR}/${OUTPUT_NAME}-aligned.apk"
@@ -246,9 +265,9 @@ fi
 echo "Signing with apksigner (v1+v2+v3)..."
 "${APKSIGNER}" sign \
   --ks "${KEYSTORE}" \
-  --ks-key-alias soulbrowser \
-  --ks-pass pass:android \
-  --key-pass pass:android \
+  --ks-key-alias "${KEY_ALIAS}" \
+  --ks-pass env:SOUL_KEYSTORE_PASSWORD \
+  --key-pass env:SOUL_KEY_PASSWORD \
   --v1-signing-enabled true \
   --v2-signing-enabled true \
   --v3-signing-enabled true \
