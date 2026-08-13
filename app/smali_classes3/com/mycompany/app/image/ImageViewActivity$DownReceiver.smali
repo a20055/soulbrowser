@@ -62,7 +62,7 @@
     .line 9
     .line 10
     .line 11
-    const-string v0, "com.github.kaki87.soulbrowser.ACTION_DOWN_COMPLETE"
+    const-string v0, "net.kaki87.soul2.ACTION_DOWN_COMPLETE"
 
     .line 12
     .line 13

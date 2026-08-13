@@ -46,7 +46,7 @@
     .line 6
     .line 7
     .line 8
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->added:I
+    sget v1, Lnet/kaki87/soul2/R$string;->added:I
 
     .line 9
     .line 10
@@ -136,7 +136,7 @@
     .line 6
     .line 7
     .line 8
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->changed:I
+    sget v1, Lnet/kaki87/soul2/R$string;->changed:I
 
     .line 9
     .line 10

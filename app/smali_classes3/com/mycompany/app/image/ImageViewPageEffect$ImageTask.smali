@@ -2453,7 +2453,7 @@
 
     .line 1043
     .line 1044
-    sget v8, Lcom/github/kaki87/soulbrowser/R$string;->next_file:I
+    sget v8, Lnet/kaki87/soul2/R$string;->next_file:I
 
     .line 1045
     .line 1046

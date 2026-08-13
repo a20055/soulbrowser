@@ -163,7 +163,7 @@
 
     .line 50
     .line 51
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->baseline_check_circle_dark_24:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->baseline_check_circle_dark_24:I
 
     .line 52
     .line 53
@@ -171,7 +171,7 @@
 
     .line 54
     :cond_4
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->baseline_check_circle_black_24:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->baseline_check_circle_black_24:I
 
     .line 55
     .line 56

@@ -212,7 +212,7 @@
 
     .line 80
     .line 81
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->fail:I
+    sget v2, Lnet/kaki87/soul2/R$string;->fail:I
 
     .line 82
     .line 83

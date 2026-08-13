@@ -49,7 +49,7 @@
     .line 7
     .line 8
     .line 9
-    sget p3, Lcom/github/kaki87/soulbrowser/R$string;->play_error:I
+    sget p3, Lnet/kaki87/soul2/R$string;->play_error:I
 
     .line 10
     .line 11

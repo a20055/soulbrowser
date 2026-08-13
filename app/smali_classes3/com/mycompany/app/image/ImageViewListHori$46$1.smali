@@ -125,7 +125,7 @@
 
     .line 42
     .line 43
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->invalid_path:I
+    sget v2, Lnet/kaki87/soul2/R$string;->invalid_path:I
 
     .line 44
     .line 45

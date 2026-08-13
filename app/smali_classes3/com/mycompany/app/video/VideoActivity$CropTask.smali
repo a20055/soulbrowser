@@ -830,7 +830,7 @@
 
     .line 55
     .line 56
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->image_fail:I
+    sget v1, Lnet/kaki87/soul2/R$string;->image_fail:I
 
     .line 57
     .line 58

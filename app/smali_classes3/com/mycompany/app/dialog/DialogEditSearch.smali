@@ -476,7 +476,7 @@
 
     .line 164
     .line 165
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->edit_cursor:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->edit_cursor:I
 
     .line 166
     .line 167
@@ -486,7 +486,7 @@
     .line 169
     .line 170
     :cond_1
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->name:I
+    sget v2, Lnet/kaki87/soul2/R$string;->name:I
 
     .line 171
     .line 172
@@ -679,7 +679,7 @@
 
     .line 274
     .line 275
-    sget v5, Lcom/github/kaki87/soulbrowser/R$drawable;->edit_cursor:I
+    sget v5, Lnet/kaki87/soul2/R$drawable;->edit_cursor:I
 
     .line 276
     .line 277
@@ -741,7 +741,7 @@
     .line 306
     .line 307
     .line 308
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->save:I
+    sget v1, Lnet/kaki87/soul2/R$string;->save:I
 
     .line 309
     .line 310
@@ -893,7 +893,7 @@
 
     .line 15
     .line 16
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_search_white_24:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_search_white_24:I
 
     .line 17
     .line 18
@@ -1111,7 +1111,7 @@
 
     .line 98
     .line 99
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_search_white_24:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->outline_search_white_24:I
 
     .line 100
     .line 101

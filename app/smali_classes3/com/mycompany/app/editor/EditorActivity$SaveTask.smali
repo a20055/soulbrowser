@@ -314,7 +314,7 @@
     .line 25
     .line 26
     :cond_2
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->fail:I
+    sget v1, Lnet/kaki87/soul2/R$string;->fail:I
 
     .line 27
     .line 28
@@ -394,7 +394,7 @@
 
     .line 29
     .line 30
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->fail:I
+    sget v1, Lnet/kaki87/soul2/R$string;->fail:I
 
     .line 31
     .line 32
@@ -491,7 +491,7 @@
 
     .line 76
     :cond_6
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->save_success:I
+    sget v1, Lnet/kaki87/soul2/R$string;->save_success:I
 
     .line 77
     .line 78

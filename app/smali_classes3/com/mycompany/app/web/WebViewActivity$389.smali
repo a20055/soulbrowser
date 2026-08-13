@@ -108,7 +108,7 @@
 
     .line 35
     .line 36
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->not_supported_page:I
+    sget v1, Lnet/kaki87/soul2/R$string;->not_supported_page:I
 
     .line 37
     .line 38
@@ -143,7 +143,7 @@
     .line 52
     :cond_3
     :goto_0
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->blank_page:I
+    sget v1, Lnet/kaki87/soul2/R$string;->blank_page:I
 
     .line 53
     .line 54

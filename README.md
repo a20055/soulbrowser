@@ -1,12 +1,16 @@
-# Soul Browser
+# Soul2 Browser
 
-Decompiled and recreated source for [Soul Browser](https://play.google.com/store/apps/details?id=com.mycompany.app.soulbrowser).
+<!-- BEGIN INFO -->
+Soul2 Browser is a decompiled & modded source for [Soul Browser by SoulSoft](https://play.google.com/store/apps/details?id=com.mycompany.app.soulbrowser), which hasn't been updated since v1.4.85 on December 10th, 2025 (since exactly 7 months at "fork" time).
 
-**Package ID:** `com.github.kaki87.soulbrowser` (installs alongside the original app)  
-**App label:** Soul Rebuild  
-**Version:** base in `VERSION`. CI writes `{VERSION}` on `main`, or `{VERSION}-testing.{run_number}{run_attempt}` on other branches (and a matching `versionCode`).  
+It aims to fix long-standing bugs, add long-awaited features, i.e. make it comfortably usable past its creator's abandonment. Although the [original decompiled code](https://git.kaki87.net/VibedByKaKi/soul-browser/src/commit/550ddb041351ebcf37bfc5fb1d3143aaf178b310) and [the patches](https://git.kaki87.net/VibedByKaKi/soul-browser/commits/branch/main) are both source-available and welcome contributions, they cannot be open source for the simple reason that the original Soul Browser is proprietary, therefore any third-party redistribution (including this one) is illegal, despite the circumstances. Out of respect for the original developer, all changes to the project will remain minimal and faithful to the original works in terms of branding, architecture, interface, experience and features.
 
-**Original developer:** SoulSoft
+The development will mainly address the bug reports & feature requests from [the official bug tracker](https://github.com/SoulBrowser/SoulBrowser/issues) and will be advertised there, requests for Soul2 in particular will also be welcomed there, with the hope that Soul's creator will eventually notice the continued interest shown by the community for their app, and decide to resume maintenance and backport the added improvements, at which point this modding project will have achieved its goal and be terminated.
+
+Think of this as [fanfic](https://en.wikipedia.org/wiki/Fan_fiction).
+
+The app is named Soul2 Browser (`net.kaki87.soul2`) for stable builds and Soul2⁺ Browser (`net.kaki87.soul2.testing`) for testing builds; both support configuration import/export in *Settings* -> *Backup* between each other and the official app.
+<!-- END INFO -->
 
 ## Project structure
 

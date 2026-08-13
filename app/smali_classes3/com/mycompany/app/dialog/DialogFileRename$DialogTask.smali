@@ -1173,7 +1173,7 @@
 
     .line 23
     .line 24
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->fail:I
+    sget v2, Lnet/kaki87/soul2/R$string;->fail:I
 
     .line 25
     .line 26
@@ -1198,7 +1198,7 @@
 
     .line 35
     .line 36
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->success:I
+    sget v2, Lnet/kaki87/soul2/R$string;->success:I
 
     .line 37
     .line 38

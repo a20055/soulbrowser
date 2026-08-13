@@ -149,7 +149,7 @@
 
     .line 54
     .line 55
-    sget v5, Lcom/github/kaki87/soulbrowser/R$string;->recent_secret:I
+    sget v5, Lnet/kaki87/soul2/R$string;->recent_secret:I
 
     .line 56
     .line 57

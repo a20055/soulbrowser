@@ -49,7 +49,7 @@
     .line 7
     .line 8
     .line 9
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->fail:I
+    sget p1, Lnet/kaki87/soul2/R$string;->fail:I
 
     .line 10
     .line 11

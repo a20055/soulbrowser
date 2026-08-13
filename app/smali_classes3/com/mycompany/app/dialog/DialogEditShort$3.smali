@@ -161,7 +161,7 @@
 
     .line 62
     .line 63
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->default_image:I
+    sget v2, Lnet/kaki87/soul2/R$string;->default_image:I
 
     .line 64
     .line 65
@@ -182,7 +182,7 @@
     const/4 v2, 0x1
 
     .line 74
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->image:I
+    sget v3, Lnet/kaki87/soul2/R$string;->image:I
 
     .line 75
     .line 76
@@ -203,7 +203,7 @@
     const/4 v2, 0x2
 
     .line 85
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->camera:I
+    sget v3, Lnet/kaki87/soul2/R$string;->camera:I
 
     .line 86
     .line 87

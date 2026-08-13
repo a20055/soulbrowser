@@ -232,7 +232,7 @@
     .line 99
     .line 100
     .line 101
-    sget v13, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_brightness_6_white_36:I
+    sget v13, Lnet/kaki87/soul2/R$drawable;->outline_brightness_6_white_36:I
 
     .line 102
     .line 103
@@ -479,7 +479,7 @@
     .line 236
     .line 237
     .line 238
-    sget v11, Lcom/github/kaki87/soulbrowser/R$drawable;->ic_volume:I
+    sget v11, Lnet/kaki87/soul2/R$drawable;->ic_volume:I
 
     .line 239
     .line 240

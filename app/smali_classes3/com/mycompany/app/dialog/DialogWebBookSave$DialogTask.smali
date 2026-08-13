@@ -126,7 +126,7 @@
 
     .line 50
     .line 51
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->cancel:I
+    sget v1, Lnet/kaki87/soul2/R$string;->cancel:I
 
     .line 52
     .line 53
@@ -514,7 +514,7 @@
 
     .line 21
     .line 22
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->cancelled:I
+    sget v2, Lnet/kaki87/soul2/R$string;->cancelled:I
 
     .line 23
     .line 24
@@ -594,7 +594,7 @@
 
     .line 27
     .line 28
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->cancelled:I
+    sget v2, Lnet/kaki87/soul2/R$string;->cancelled:I
 
     .line 29
     .line 30
@@ -661,7 +661,7 @@
 
     .line 58
     .line 59
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->fail:I
+    sget v3, Lnet/kaki87/soul2/R$string;->fail:I
 
     .line 60
     .line 61
@@ -720,7 +720,7 @@
 
     .line 89
     .line 90
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->retry:I
+    sget v3, Lnet/kaki87/soul2/R$string;->retry:I
 
     .line 91
     .line 92
@@ -746,7 +746,7 @@
 
     .line 102
     .line 103
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->success:I
+    sget v2, Lnet/kaki87/soul2/R$string;->success:I
 
     .line 104
     .line 105
@@ -773,7 +773,7 @@
 
     .line 115
     .line 116
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->no_bookmark:I
+    sget v2, Lnet/kaki87/soul2/R$string;->no_bookmark:I
 
     .line 117
     .line 118

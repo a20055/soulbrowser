@@ -136,7 +136,7 @@
 
     .line 46
     .line 47
-    sget p3, Lcom/github/kaki87/soulbrowser/R$string;->js_black:I
+    sget p3, Lnet/kaki87/soul2/R$string;->js_black:I
 
     .line 48
     .line 49

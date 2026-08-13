@@ -523,7 +523,7 @@
 
     .line 180
     .line 181
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_search_white_24:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->outline_search_white_24:I
 
     .line 182
     .line 183

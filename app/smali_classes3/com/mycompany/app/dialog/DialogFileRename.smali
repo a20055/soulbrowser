@@ -418,7 +418,7 @@
 
     .line 127
     .line 128
-    sget v8, Lcom/github/kaki87/soulbrowser/R$drawable;->edit_cursor:I
+    sget v8, Lnet/kaki87/soul2/R$drawable;->edit_cursor:I
 
     .line 129
     .line 130
@@ -614,7 +614,7 @@
 
     .line 23
     .line 24
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->input_name:I
+    sget v0, Lnet/kaki87/soul2/R$string;->input_name:I
 
     .line 25
     .line 26
@@ -654,7 +654,7 @@
 
     .line 42
     .line 43
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->long_name:I
+    sget v0, Lnet/kaki87/soul2/R$string;->long_name:I
 
     .line 44
     .line 45
@@ -728,7 +728,7 @@
 
     .line 77
     .line 78
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->input_name:I
+    sget v0, Lnet/kaki87/soul2/R$string;->input_name:I
 
     .line 79
     .line 80
@@ -798,7 +798,7 @@
 
     .line 111
     .line 112
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->noti_invalid:I
+    sget v0, Lnet/kaki87/soul2/R$string;->noti_invalid:I
 
     .line 113
     .line 114
@@ -828,7 +828,7 @@
 
     .line 125
     .line 126
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->same_name:I
+    sget v0, Lnet/kaki87/soul2/R$string;->same_name:I
 
     .line 127
     .line 128
@@ -954,7 +954,7 @@
 
     .line 27
     .line 28
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->cancel:I
+    sget v0, Lnet/kaki87/soul2/R$string;->cancel:I
 
     .line 29
     .line 30
@@ -1011,7 +1011,7 @@
 
     .line 55
     .line 56
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->rename:I
+    sget v0, Lnet/kaki87/soul2/R$string;->rename:I
 
     .line 57
     .line 58
@@ -1132,7 +1132,7 @@
 
     .line 26
     .line 27
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->canceling:I
+    sget v1, Lnet/kaki87/soul2/R$string;->canceling:I
 
     .line 28
     .line 29

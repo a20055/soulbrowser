@@ -93,7 +93,7 @@
 
     .line 28
     .line 29
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->font:I
+    sget v3, Lnet/kaki87/soul2/R$string;->font:I
 
     .line 30
     .line 31

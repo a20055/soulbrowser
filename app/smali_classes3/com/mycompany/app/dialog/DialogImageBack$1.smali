@@ -594,7 +594,7 @@
     .line 293
     .line 294
     .line 295
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->apply:I
+    sget v2, Lnet/kaki87/soul2/R$string;->apply:I
 
     .line 296
     .line 297

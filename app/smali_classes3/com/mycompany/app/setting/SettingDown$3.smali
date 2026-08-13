@@ -92,7 +92,7 @@
     .line 26
     .line 27
     .line 28
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->size_guide_1:I
+    sget v1, Lnet/kaki87/soul2/R$string;->size_guide_1:I
 
     .line 29
     .line 30
@@ -118,7 +118,7 @@
     .line 40
     .line 41
     .line 42
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->size_guide_2:I
+    sget v1, Lnet/kaki87/soul2/R$string;->size_guide_2:I
 
     .line 43
     .line 44
@@ -144,7 +144,7 @@
     .line 54
     .line 55
     .line 56
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->size_guide_3:I
+    sget v1, Lnet/kaki87/soul2/R$string;->size_guide_3:I
 
     .line 57
     .line 58

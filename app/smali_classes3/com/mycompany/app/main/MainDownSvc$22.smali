@@ -371,7 +371,7 @@
 
     .line 9
     .line 10
-    const-string v2, "com.github.kaki87.soulbrowser.ACTION_DOWN_DELETE"
+    const-string v2, "net.kaki87.soul2.ACTION_DOWN_DELETE"
 
     .line 11
     .line 12

@@ -566,7 +566,7 @@
     .line 232
     .line 233
     .line 234
-    sget v10, Lcom/github/kaki87/soulbrowser/R$string;->exist_file:I
+    sget v10, Lnet/kaki87/soul2/R$string;->exist_file:I
 
     .line 235
     .line 236
@@ -686,7 +686,7 @@
     move-result-object v9
 
     .line 294
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->name:I
+    sget v2, Lnet/kaki87/soul2/R$string;->name:I
 
     .line 295
     .line 296
@@ -745,7 +745,7 @@
 
     .line 324
     .line 325
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->edit_cursor:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->edit_cursor:I
 
     .line 326
     .line 327
@@ -940,7 +940,7 @@
 
     .line 21
     .line 22
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->select_dir:I
+    sget v0, Lnet/kaki87/soul2/R$string;->select_dir:I
 
     .line 23
     .line 24
@@ -984,7 +984,7 @@
 
     .line 42
     .line 43
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->input_name:I
+    sget v0, Lnet/kaki87/soul2/R$string;->input_name:I
 
     .line 44
     .line 45
@@ -1024,7 +1024,7 @@
 
     .line 61
     .line 62
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->long_name:I
+    sget v0, Lnet/kaki87/soul2/R$string;->long_name:I
 
     .line 63
     .line 64
@@ -1065,7 +1065,7 @@
 
     .line 81
     .line 82
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->input_name:I
+    sget v0, Lnet/kaki87/soul2/R$string;->input_name:I
 
     .line 83
     .line 84
@@ -1175,7 +1175,7 @@
 
     .line 19
     .line 20
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->invalid_path:I
+    sget p2, Lnet/kaki87/soul2/R$string;->invalid_path:I
 
     .line 21
     .line 22
@@ -1212,7 +1212,7 @@
 
     .line 37
     .line 38
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->invalid_path:I
+    sget p2, Lnet/kaki87/soul2/R$string;->invalid_path:I
 
     .line 39
     .line 40
@@ -1479,7 +1479,7 @@
 
     .line 52
     .line 53
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->not_selected:I
+    sget v1, Lnet/kaki87/soul2/R$string;->not_selected:I
 
     .line 54
     .line 55

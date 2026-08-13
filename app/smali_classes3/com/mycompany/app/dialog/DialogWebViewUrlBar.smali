@@ -442,12 +442,12 @@
 
     if-eqz p1, :cond_d
 
-    sget p1, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_close_dark_24:I
+    sget p1, Lnet/kaki87/soul2/R$drawable;->outline_close_dark_24:I
 
     goto :goto_close
 
     :cond_d
-    sget p1, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_close_black_24:I
+    sget p1, Lnet/kaki87/soul2/R$drawable;->outline_close_black_24:I
 
     :goto_close
     iget-object v0, p0, Lcom/mycompany/app/dialog/DialogWebView;->P0:Lcom/mycompany/app/view/MyLineText;
@@ -462,12 +462,12 @@
 
     if-eqz v0, :cond_e
 
-    sget v0, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_tab_new_right_dark_24:I
+    sget v0, Lnet/kaki87/soul2/R$drawable;->outline_tab_new_right_dark_24:I
 
     goto :goto_new
 
     :cond_e
-    sget v0, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_tab_new_right_black_24:I
+    sget v0, Lnet/kaki87/soul2/R$drawable;->outline_tab_new_right_black_24:I
 
     :goto_new
     invoke-static {p1, v0}, Lcom/mycompany/app/dialog/DialogWebViewUrlBar;->d(Lcom/mycompany/app/view/MyLineText;I)V

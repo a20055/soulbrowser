@@ -326,7 +326,7 @@
 
     .line 107
     :cond_8
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->no_title:I
+    sget v2, Lnet/kaki87/soul2/R$string;->no_title:I
 
     .line 108
     .line 109

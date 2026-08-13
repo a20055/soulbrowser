@@ -100,7 +100,7 @@
 
     .line 18
     :cond_1
-    sget p4, Lcom/github/kaki87/soulbrowser/R$string;->down_start:I
+    sget p4, Lnet/kaki87/soul2/R$string;->down_start:I
 
     .line 19
     .line 20

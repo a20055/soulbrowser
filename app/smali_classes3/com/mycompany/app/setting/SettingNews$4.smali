@@ -234,7 +234,7 @@
 
     .line 97
     .line 98
-    sget p3, Lcom/github/kaki87/soulbrowser/R$string;->locale:I
+    sget p3, Lnet/kaki87/soul2/R$string;->locale:I
 
     .line 99
     .line 100
@@ -252,7 +252,7 @@
 
     .line 107
     .line 108
-    sget p3, Lcom/github/kaki87/soulbrowser/R$string;->not_used:I
+    sget p3, Lnet/kaki87/soul2/R$string;->not_used:I
 
     .line 109
     .line 110
@@ -648,7 +648,7 @@
 
     .line 301
     .line 302
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->news_info_2:I
+    sget v0, Lnet/kaki87/soul2/R$string;->news_info_2:I
 
     .line 303
     .line 304
@@ -666,7 +666,7 @@
 
     .line 311
     .line 312
-    sget p4, Lcom/github/kaki87/soulbrowser/R$string;->direct_input:I
+    sget p4, Lnet/kaki87/soul2/R$string;->direct_input:I
 
     .line 313
     .line 314

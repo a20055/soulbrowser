@@ -69,7 +69,7 @@
 
     .line 18
     .line 19
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->empty:I
+    sget v2, Lnet/kaki87/soul2/R$string;->empty:I
 
     .line 20
     .line 21

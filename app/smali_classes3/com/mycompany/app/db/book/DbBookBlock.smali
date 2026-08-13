@@ -424,7 +424,7 @@
 
     .line 151
     .line 152
-    sget p2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_public_black_24:I
+    sget p2, Lnet/kaki87/soul2/R$drawable;->outline_public_black_24:I
 
     .line 153
     .line 154

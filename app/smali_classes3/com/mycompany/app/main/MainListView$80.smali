@@ -138,7 +138,7 @@
 
     .line 39
     .line 40
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->empty:I
+    sget v1, Lnet/kaki87/soul2/R$string;->empty:I
 
     .line 41
     .line 42
@@ -167,7 +167,7 @@
 
     .line 53
     .line 54
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->not_supported_page:I
+    sget v1, Lnet/kaki87/soul2/R$string;->not_supported_page:I
 
     .line 55
     .line 56
@@ -898,7 +898,7 @@
     move-result-object v1
 
     .line 410
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->copied_clipboard:I
+    sget v2, Lnet/kaki87/soul2/R$string;->copied_clipboard:I
 
     .line 411
     .line 412
@@ -915,7 +915,7 @@
 
     .line 417
     .line 418
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->copied_clipboard:I
+    sget v2, Lnet/kaki87/soul2/R$string;->copied_clipboard:I
 
     .line 419
     .line 420

@@ -380,7 +380,7 @@
 
     .line 127
     .line 128
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_public_black_24:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->outline_public_black_24:I
 
     .line 129
     .line 130

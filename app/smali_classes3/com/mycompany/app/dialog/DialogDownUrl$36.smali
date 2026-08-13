@@ -297,7 +297,7 @@
 
     .line 125
     .line 126
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->video_down_guide_3:I
+    sget v4, Lnet/kaki87/soul2/R$string;->video_down_guide_3:I
 
     .line 127
     .line 128
@@ -314,7 +314,7 @@
 
     .line 133
     .line 134
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->no_down_video:I
+    sget v4, Lnet/kaki87/soul2/R$string;->no_down_video:I
 
     .line 135
     .line 136

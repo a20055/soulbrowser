@@ -49,7 +49,7 @@
 
     .line 8
     .line 9
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->wait_retry:I
+    sget v0, Lnet/kaki87/soul2/R$string;->wait_retry:I
 
     .line 10
     .line 11

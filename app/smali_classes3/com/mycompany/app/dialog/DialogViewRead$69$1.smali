@@ -180,7 +180,7 @@
 
     .line 70
     .line 71
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->empty:I
+    sget v1, Lnet/kaki87/soul2/R$string;->empty:I
 
     .line 72
     .line 73

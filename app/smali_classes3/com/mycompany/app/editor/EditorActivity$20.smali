@@ -90,7 +90,7 @@
 
     .line 28
     .line 29
-    sget v2, Lcom/github/kaki87/soulbrowser/R$anim;->ic_slide_in:I
+    sget v2, Lnet/kaki87/soul2/R$anim;->ic_slide_in:I
 
     .line 30
     .line 31

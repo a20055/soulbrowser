@@ -450,7 +450,7 @@
 
     .line 34
     .line 35
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->notice_tos:I
+    sget p1, Lnet/kaki87/soul2/R$string;->notice_tos:I
 
     .line 36
     .line 37
@@ -458,16 +458,16 @@
 
     .line 38
     :cond_0
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->notice_privacy:I
+    sget p1, Lnet/kaki87/soul2/R$string;->notice_privacy:I
 
     .line 39
     .line 40
     :goto_0
-    sget v0, Lcom/github/kaki87/soulbrowser/R$id;->set_icon_frame:I
+    sget v0, Lnet/kaki87/soul2/R$id;->set_icon_frame:I
 
     .line 41
     .line 42
-    sget v2, Lcom/github/kaki87/soulbrowser/R$id;->set_cast_ctrl:I
+    sget v2, Lnet/kaki87/soul2/R$id;->set_cast_ctrl:I
 
     .line 43
     .line 44

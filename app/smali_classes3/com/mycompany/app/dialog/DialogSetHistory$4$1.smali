@@ -143,7 +143,7 @@
 
     .line 53
     .line 54
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->cancel:I
+    sget v4, Lnet/kaki87/soul2/R$string;->cancel:I
 
     .line 55
     .line 56

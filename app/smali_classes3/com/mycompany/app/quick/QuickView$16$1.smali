@@ -88,7 +88,7 @@
 
     .line 23
     .line 24
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->deleted:I
+    sget v3, Lnet/kaki87/soul2/R$string;->deleted:I
 
     .line 25
     .line 26

@@ -751,7 +751,7 @@
 
     .line 64
     .line 65
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->update_fail:I
+    sget v1, Lnet/kaki87/soul2/R$string;->update_fail:I
 
     .line 66
     .line 67

@@ -65,7 +65,7 @@
 
     invoke-static {v2, v3, v4, v1}, Lcom/mycompany/app/db/book/DbBookTab;->B(Landroid/content/Context;JLjava/lang/String;)V
 
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->tab_homepage_set:I
+    sget v0, Lnet/kaki87/soul2/R$string;->tab_homepage_set:I
 
     invoke-static {p1, v0}, Lcom/mycompany/app/main/MainUtil;->e8(Landroid/content/Context;I)V
 

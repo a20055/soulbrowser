@@ -139,7 +139,7 @@
 
     .line 50
     .line 51
-    sget v7, Lcom/github/kaki87/soulbrowser/R$string;->normal_rate:I
+    sget v7, Lnet/kaki87/soul2/R$string;->normal_rate:I
 
     .line 52
     .line 53

@@ -36,7 +36,7 @@
 
     .line 2
     .line 3
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->web_stream:I
+    sget v1, Lnet/kaki87/soul2/R$string;->web_stream:I
 
     .line 4
     .line 5
@@ -57,7 +57,7 @@
     .line 12
     .line 13
     .line 14
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->video:I
+    sget v3, Lnet/kaki87/soul2/R$string;->video:I
 
     .line 15
     .line 16
@@ -105,7 +105,7 @@
     .line 38
     .line 39
     .line 40
-    sget v5, Lcom/github/kaki87/soulbrowser/R$string;->image:I
+    sget v5, Lnet/kaki87/soul2/R$string;->image:I
 
     .line 41
     .line 42
@@ -159,7 +159,7 @@
 
     .line 67
     .line 68
-    sget v3, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_help_dark_20:I
+    sget v3, Lnet/kaki87/soul2/R$drawable;->outline_help_dark_20:I
 
     .line 69
     .line 70
@@ -171,7 +171,7 @@
 
     .line 72
     :cond_0
-    sget v3, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_help_black_20:I
+    sget v3, Lnet/kaki87/soul2/R$drawable;->outline_help_black_20:I
 
     .line 73
     .line 74
@@ -209,7 +209,7 @@
 
     .line 90
     .line 91
-    sget v18, Lcom/github/kaki87/soulbrowser/R$string;->cast_on:I
+    sget v18, Lnet/kaki87/soul2/R$string;->cast_on:I
 
     .line 92
     .line 93
@@ -251,7 +251,7 @@
 
     .line 112
     .line 113
-    sget v7, Lcom/github/kaki87/soulbrowser/R$string;->repeat_play:I
+    sget v7, Lnet/kaki87/soul2/R$string;->repeat_play:I
 
     .line 114
     .line 115
@@ -353,11 +353,11 @@
 
     .line 160
     .line 161
-    sget v12, Lcom/github/kaki87/soulbrowser/R$string;->local_file:I
+    sget v12, Lnet/kaki87/soul2/R$string;->local_file:I
 
     .line 162
     .line 163
-    sget v13, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_live_tv_dark_24:I
+    sget v13, Lnet/kaki87/soul2/R$drawable;->outline_live_tv_dark_24:I
 
     .line 164
     .line 165
@@ -375,11 +375,11 @@
 
     .line 172
     .line 173
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->subtitle:I
+    sget v6, Lnet/kaki87/soul2/R$string;->subtitle:I
 
     .line 174
     .line 175
-    sget v11, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_subtitles_dark_24:I
+    sget v11, Lnet/kaki87/soul2/R$drawable;->outline_subtitles_dark_24:I
 
     .line 176
     .line 177
@@ -397,7 +397,7 @@
 
     .line 184
     .line 185
-    sget v6, Lcom/github/kaki87/soulbrowser/R$drawable;->baseline_play_arrow_dark_24:I
+    sget v6, Lnet/kaki87/soul2/R$drawable;->baseline_play_arrow_dark_24:I
 
     .line 186
     .line 187
@@ -415,7 +415,7 @@
 
     .line 194
     .line 195
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_image_dark_24:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->outline_image_dark_24:I
 
     .line 196
     .line 197
@@ -437,11 +437,11 @@
 
     .line 205
     .line 206
-    sget v12, Lcom/github/kaki87/soulbrowser/R$string;->local_file:I
+    sget v12, Lnet/kaki87/soul2/R$string;->local_file:I
 
     .line 207
     .line 208
-    sget v13, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_live_tv_black_24:I
+    sget v13, Lnet/kaki87/soul2/R$drawable;->outline_live_tv_black_24:I
 
     .line 209
     .line 210
@@ -459,11 +459,11 @@
 
     .line 217
     .line 218
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->subtitle:I
+    sget v6, Lnet/kaki87/soul2/R$string;->subtitle:I
 
     .line 219
     .line 220
-    sget v11, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_subtitles_black_24:I
+    sget v11, Lnet/kaki87/soul2/R$drawable;->outline_subtitles_black_24:I
 
     .line 221
     .line 222
@@ -481,7 +481,7 @@
 
     .line 229
     .line 230
-    sget v6, Lcom/github/kaki87/soulbrowser/R$drawable;->baseline_play_arrow_black_24:I
+    sget v6, Lnet/kaki87/soul2/R$drawable;->baseline_play_arrow_black_24:I
 
     .line 231
     .line 232
@@ -499,7 +499,7 @@
 
     .line 239
     .line 240
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_image_black_24:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->outline_image_black_24:I
 
     .line 241
     .line 242
@@ -574,7 +574,7 @@
     .line 2
     .line 3
     .line 4
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->tv_cast:I
+    sget p1, Lnet/kaki87/soul2/R$string;->tv_cast:I
 
     .line 5
     .line 6

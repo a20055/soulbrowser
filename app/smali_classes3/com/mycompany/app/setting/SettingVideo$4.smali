@@ -430,7 +430,7 @@
 
     .line 190
     .line 191
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->swipe_sense:I
+    sget v3, Lnet/kaki87/soul2/R$string;->swipe_sense:I
 
     .line 192
     .line 193
@@ -577,7 +577,7 @@
 
     .line 259
     .line 260
-    sget p4, Lcom/github/kaki87/soulbrowser/R$string;->video_icon_tap:I
+    sget p4, Lnet/kaki87/soul2/R$string;->video_icon_tap:I
 
     .line 261
     .line 262
@@ -602,7 +602,7 @@
 
     .line 272
     .line 273
-    sget p3, Lcom/github/kaki87/soulbrowser/R$string;->video_icon_long:I
+    sget p3, Lnet/kaki87/soul2/R$string;->video_icon_long:I
 
     .line 274
     .line 275

@@ -54,11 +54,11 @@
     .line 10
     .line 11
     :cond_0
-    sget v3, Lcom/github/kaki87/soulbrowser/R$id;->tab_bottom_view:I
+    sget v3, Lnet/kaki87/soul2/R$id;->tab_bottom_view:I
 
     .line 12
     .line 13
-    sget v4, Lcom/github/kaki87/soulbrowser/R$id;->tab_cast_icon:I
+    sget v4, Lnet/kaki87/soul2/R$id;->tab_cast_icon:I
 
     .line 14
     .line 15
@@ -958,7 +958,7 @@
     .line 491
     .line 492
     .line 493
-    sget v12, Lcom/github/kaki87/soulbrowser/R$string;->delete_all:I
+    sget v12, Lnet/kaki87/soul2/R$string;->delete_all:I
 
     .line 494
     .line 495

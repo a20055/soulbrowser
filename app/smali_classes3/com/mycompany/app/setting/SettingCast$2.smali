@@ -372,7 +372,7 @@
 
     .line 156
     .line 157
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->repeat_play:I
+    sget v3, Lnet/kaki87/soul2/R$string;->repeat_play:I
 
     .line 158
     .line 159

@@ -121,7 +121,7 @@
 
     .line 40
     .line 41
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->save_fail:I
+    sget v2, Lnet/kaki87/soul2/R$string;->save_fail:I
 
     .line 42
     .line 43
@@ -151,7 +151,7 @@
 
     .line 55
     .line 56
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->save_success:I
+    sget v2, Lnet/kaki87/soul2/R$string;->save_success:I
 
     .line 57
     .line 58

@@ -1040,7 +1040,7 @@
     move-result-object v0
 
     .line 531
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->ok:I
+    sget v2, Lnet/kaki87/soul2/R$string;->ok:I
 
     .line 532
     .line 533

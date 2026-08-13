@@ -169,7 +169,7 @@
 
     .line 26
     .line 27
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->cancel:I
+    sget v1, Lnet/kaki87/soul2/R$string;->cancel:I
 
     .line 28
     .line 29

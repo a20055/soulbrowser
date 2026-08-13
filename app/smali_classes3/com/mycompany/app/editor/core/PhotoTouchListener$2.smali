@@ -259,7 +259,7 @@
 
     .line 41
     .line 42
-    sget v3, Lcom/github/kaki87/soulbrowser/R$drawable;->text_border:I
+    sget v3, Lnet/kaki87/soul2/R$drawable;->text_border:I
 
     .line 43
     .line 44

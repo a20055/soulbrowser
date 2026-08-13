@@ -602,7 +602,7 @@
 
     .line 282
     .line 283
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_public_black_24:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_public_black_24:I
 
     .line 284
     .line 285

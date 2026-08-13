@@ -53,7 +53,7 @@
 
     .line 10
     .line 11
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->not_support_land:I
+    sget p2, Lnet/kaki87/soul2/R$string;->not_support_land:I
 
     .line 12
     .line 13

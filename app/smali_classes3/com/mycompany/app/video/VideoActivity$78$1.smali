@@ -149,7 +149,7 @@
     .line 59
     .line 60
     .line 61
-    sget v6, Lcom/github/kaki87/soulbrowser/R$drawable;->ic_sub_pos:I
+    sget v6, Lnet/kaki87/soul2/R$drawable;->ic_sub_pos:I
 
     .line 62
     .line 63

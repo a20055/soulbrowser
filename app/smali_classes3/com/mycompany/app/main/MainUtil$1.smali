@@ -57,7 +57,7 @@
 
     .line 11
     .line 12
-    const-string v3, "com.github.kaki87.soulbrowser.ACTION_SECRET_EXIT"
+    const-string v3, "net.kaki87.soul2.ACTION_SECRET_EXIT"
 
     .line 13
     .line 14
@@ -98,11 +98,11 @@
 
     .line 32
     .line 33
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_close_black_24:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->outline_close_black_24:I
 
     .line 34
     .line 35
-    sget v5, Lcom/github/kaki87/soulbrowser/R$string;->secret_exit:I
+    sget v5, Lnet/kaki87/soul2/R$string;->secret_exit:I
 
     .line 36
     .line 37
@@ -132,7 +132,7 @@
     .line 49
     .line 50
     .line 51
-    sget v6, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_secret_mode_white_24:I
+    sget v6, Lnet/kaki87/soul2/R$drawable;->outline_secret_mode_white_24:I
 
     .line 52
     .line 53
@@ -144,7 +144,7 @@
 
     .line 56
     .line 57
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->secret_exit:I
+    sget v6, Lnet/kaki87/soul2/R$string;->secret_exit:I
 
     .line 58
     .line 59
@@ -186,7 +186,7 @@
 
     .line 76
     .line 77
-    const-string v2, "com.github.kaki87.soulbrowser.NOTI_GROUP_SECRET"
+    const-string v2, "net.kaki87.soul2.NOTI_GROUP_SECRET"
 
     .line 78
     .line 79
@@ -235,7 +235,7 @@
 
     .line 101
     .line 102
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->secret_mode:I
+    sget v3, Lnet/kaki87/soul2/R$string;->secret_mode:I
 
     .line 103
     .line 104

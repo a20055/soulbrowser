@@ -90,7 +90,7 @@
 
     .line 24
     .line 25
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->icon_color:I
+    sget v3, Lnet/kaki87/soul2/R$string;->icon_color:I
 
     .line 26
     .line 27
@@ -149,7 +149,7 @@
 
     .line 52
     .line 53
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->icon_color:I
+    sget v3, Lnet/kaki87/soul2/R$string;->icon_color:I
 
     .line 54
     .line 55
@@ -209,7 +209,7 @@
 
     .line 81
     .line 82
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->icon_color:I
+    sget v3, Lnet/kaki87/soul2/R$string;->icon_color:I
 
     .line 83
     .line 84

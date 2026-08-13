@@ -69,7 +69,7 @@
 
     .line 18
     .line 19
-    sget p3, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_public_black_24:I
+    sget p3, Lnet/kaki87/soul2/R$drawable;->outline_public_black_24:I
 
     .line 20
     .line 21

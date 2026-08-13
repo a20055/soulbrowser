@@ -119,7 +119,7 @@
 
     .line 38
     .line 39
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->save_fail:I
+    sget v1, Lnet/kaki87/soul2/R$string;->save_fail:I
 
     .line 40
     .line 41

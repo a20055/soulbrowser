@@ -65,7 +65,7 @@
 
     .line 15
     .line 16
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->wait_retry:I
+    sget v1, Lnet/kaki87/soul2/R$string;->wait_retry:I
 
     .line 17
     .line 18
@@ -166,7 +166,7 @@
 
     .line 15
     .line 16
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->wait_retry:I
+    sget v0, Lnet/kaki87/soul2/R$string;->wait_retry:I
 
     .line 17
     .line 18

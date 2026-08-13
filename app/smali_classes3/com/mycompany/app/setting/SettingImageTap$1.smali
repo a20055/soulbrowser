@@ -71,7 +71,7 @@
 
     .line 19
     .line 20
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_chevron_left_dark_24:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_chevron_left_dark_24:I
 
     .line 21
     .line 22
@@ -93,7 +93,7 @@
 
     .line 31
     .line 32
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_replay_dark_20:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_replay_dark_20:I
 
     .line 33
     .line 34
@@ -106,7 +106,7 @@
 
     .line 38
     .line 39
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_check_dark_20:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_check_dark_20:I
 
     .line 40
     .line 41
@@ -169,7 +169,7 @@
 
     .line 72
     .line 73
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_chevron_left_black_24:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_chevron_left_black_24:I
 
     .line 74
     .line 75
@@ -191,7 +191,7 @@
 
     .line 84
     .line 85
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_replay_black_20:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_replay_black_20:I
 
     .line 86
     .line 87
@@ -204,7 +204,7 @@
 
     .line 91
     .line 92
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_check_black_20:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_check_black_20:I
 
     .line 93
     .line 94
@@ -273,7 +273,7 @@
 
     .line 127
     .line 128
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->view_land:I
+    sget v2, Lnet/kaki87/soul2/R$string;->view_land:I
 
     .line 129
     .line 130
@@ -290,7 +290,7 @@
 
     .line 135
     .line 136
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->view_port:I
+    sget v2, Lnet/kaki87/soul2/R$string;->view_port:I
 
     .line 137
     .line 138
@@ -456,7 +456,7 @@
 
     .line 219
     .line 220
-    sget v3, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_normal_dark:I
+    sget v3, Lnet/kaki87/soul2/R$drawable;->selector_normal_dark:I
 
     .line 221
     .line 222
@@ -477,7 +477,7 @@
 
     .line 229
     .line 230
-    sget v3, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_normal:I
+    sget v3, Lnet/kaki87/soul2/R$drawable;->selector_normal:I
 
     .line 231
     .line 232
@@ -678,7 +678,7 @@
 
     .line 327
     .line 328
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_swipe_hori:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_swipe_hori:I
 
     .line 329
     .line 330
@@ -703,7 +703,7 @@
 
     .line 340
     .line 341
-    sget v5, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_swipe_hori:I
+    sget v5, Lnet/kaki87/soul2/R$drawable;->outline_swipe_hori:I
 
     .line 342
     .line 343

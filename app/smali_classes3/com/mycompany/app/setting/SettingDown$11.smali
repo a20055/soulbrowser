@@ -352,7 +352,7 @@
     .line 155
     .line 156
     .line 157
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->time_hour:I
+    sget p1, Lnet/kaki87/soul2/R$string;->time_hour:I
 
     .line 158
     .line 159

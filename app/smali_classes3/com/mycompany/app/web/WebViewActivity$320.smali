@@ -243,7 +243,7 @@
 
     .line 88
     .line 89
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->do_change:I
+    sget v1, Lnet/kaki87/soul2/R$string;->do_change:I
 
     .line 90
     .line 91
@@ -261,7 +261,7 @@
 
     .line 98
     .line 99
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->not_used:I
+    sget v1, Lnet/kaki87/soul2/R$string;->not_used:I
 
     .line 100
     .line 101

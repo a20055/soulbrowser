@@ -87,11 +87,11 @@
 
     .line 27
     .line 28
-    sget v10, Lcom/github/kaki87/soulbrowser/R$string;->vpn:I
+    sget v10, Lnet/kaki87/soul2/R$string;->vpn:I
 
     .line 29
     .line 30
-    sget v11, Lcom/github/kaki87/soulbrowser/R$string;->not_support_locale:I
+    sget v11, Lnet/kaki87/soul2/R$string;->not_support_locale:I
 
     .line 31
     .line 32
@@ -122,7 +122,7 @@
 
     .line 44
     .line 45
-    sget v11, Lcom/github/kaki87/soulbrowser/R$string;->vpn_server:I
+    sget v11, Lnet/kaki87/soul2/R$string;->vpn_server:I
 
     .line 46
     .line 47
@@ -157,7 +157,7 @@
 
     .line 61
     .line 62
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->visit_site:I
+    sget v4, Lnet/kaki87/soul2/R$string;->visit_site:I
 
     .line 63
     .line 64

@@ -268,7 +268,7 @@
     move-result-object v7
 
     .line 119
-    sget v15, Lcom/github/kaki87/soulbrowser/R$string;->color_alpha:I
+    sget v15, Lnet/kaki87/soul2/R$string;->color_alpha:I
 
     .line 120
     .line 121
@@ -388,7 +388,7 @@
     .line 183
     .line 184
     .line 185
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_remove_white_24:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->outline_remove_white_24:I
 
     .line 186
     .line 187
@@ -464,7 +464,7 @@
     move-result-object v6
 
     .line 227
-    sget v8, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_add_white_24:I
+    sget v8, Lnet/kaki87/soul2/R$drawable;->outline_add_white_24:I
 
     .line 228
     .line 229
@@ -1049,7 +1049,7 @@
     .line 528
     .line 529
     .line 530
-    sget v11, Lcom/github/kaki87/soulbrowser/R$string;->reset:I
+    sget v11, Lnet/kaki87/soul2/R$string;->reset:I
 
     .line 531
     .line 532
@@ -1111,7 +1111,7 @@
     .line 558
     .line 559
     .line 560
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->apply:I
+    sget v3, Lnet/kaki87/soul2/R$string;->apply:I
 
     .line 561
     .line 562

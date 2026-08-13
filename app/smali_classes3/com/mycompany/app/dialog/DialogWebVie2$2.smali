@@ -124,7 +124,7 @@
 
     .line 48
     .line 49
-    sget v9, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_refresh_dark_24:I
+    sget v9, Lnet/kaki87/soul2/R$drawable;->outline_refresh_dark_24:I
 
     .line 50
     .line 51
@@ -137,7 +137,7 @@
 
     .line 55
     .line 56
-    sget v9, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_close_dark_24:I
+    sget v9, Lnet/kaki87/soul2/R$drawable;->outline_close_dark_24:I
 
     .line 57
     .line 58
@@ -159,6 +159,16 @@
 
     .line 67
     .line 68
+    invoke-virtual {v3, v8}, Lcom/mycompany/app/view/MyButtonImage;->setBgPreColor(I)V
+
+    iget-object v3, v0, Lcom/mycompany/app/dialog/DialogWebVie2;->r1:Lcom/mycompany/app/view/MyButtonImage;
+
+    sget v9, Lnet/kaki87/soul2/R$drawable;->outline_chevron_left_dark_24:I
+
+    invoke-virtual {v3, v9}, Lcom/mycompany/app/view/MyButtonImage;->setImageResource(I)V
+
+    iget-object v3, v0, Lcom/mycompany/app/dialog/DialogWebVie2;->r1:Lcom/mycompany/app/view/MyButtonImage;
+
     invoke-virtual {v3, v8}, Lcom/mycompany/app/view/MyButtonImage;->setBgPreColor(I)V
 
     .line 69
@@ -214,7 +224,7 @@
 
     .line 97
     .line 98
-    sget v6, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_refresh_black_24:I
+    sget v6, Lnet/kaki87/soul2/R$drawable;->outline_refresh_black_24:I
 
     .line 99
     .line 100
@@ -227,7 +237,7 @@
 
     .line 104
     .line 105
-    sget v6, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_close_black_24:I
+    sget v6, Lnet/kaki87/soul2/R$drawable;->outline_close_black_24:I
 
     .line 106
     .line 107
@@ -249,6 +259,16 @@
 
     .line 116
     .line 117
+    invoke-virtual {v3, v7}, Lcom/mycompany/app/view/MyButtonImage;->setBgPreColor(I)V
+
+    iget-object v3, v0, Lcom/mycompany/app/dialog/DialogWebVie2;->r1:Lcom/mycompany/app/view/MyButtonImage;
+
+    sget v6, Lnet/kaki87/soul2/R$drawable;->outline_chevron_left_black_24:I
+
+    invoke-virtual {v3, v6}, Lcom/mycompany/app/view/MyButtonImage;->setImageResource(I)V
+
+    iget-object v3, v0, Lcom/mycompany/app/dialog/DialogWebVie2;->r1:Lcom/mycompany/app/view/MyButtonImage;
+
     invoke-virtual {v3, v7}, Lcom/mycompany/app/view/MyButtonImage;->setBgPreColor(I)V
 
     .line 118
@@ -378,6 +398,14 @@
     .line 182
     .line 183
     .line 184
+    iget-object v1, v0, Lcom/mycompany/app/dialog/DialogWebVie2;->r1:Lcom/mycompany/app/view/MyButtonImage;
+
+    new-instance v3, Lcom/mycompany/app/dialog/DialogWebVie2$31;
+
+    invoke-direct {v3, v0}, Lcom/mycompany/app/dialog/DialogWebVie2$31;-><init>(Lcom/mycompany/app/dialog/DialogWebVie2;)V
+
+    invoke-virtual {v1, v3}, Lcom/mycompany/app/view/MyButtonImage;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
     iget-object v1, v0, Lcom/mycompany/app/dialog/DialogWebVie2;->v0:Lcom/mycompany/app/view/MyButtonImage;
 
     .line 185
@@ -390,7 +418,7 @@
 
     .line 189
     .line 190
-    sget v3, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_share_dark_24:I
+    sget v3, Lnet/kaki87/soul2/R$drawable;->outline_share_dark_24:I
 
     .line 191
     .line 192
@@ -412,7 +440,7 @@
 
     .line 201
     :cond_4
-    sget v3, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_share_black_24:I
+    sget v3, Lnet/kaki87/soul2/R$drawable;->outline_share_black_24:I
 
     .line 202
     .line 203
@@ -462,7 +490,7 @@
 
     .line 226
     .line 227
-    sget v3, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_link_dark_24:I
+    sget v3, Lnet/kaki87/soul2/R$drawable;->outline_link_dark_24:I
 
     .line 228
     .line 229
@@ -484,7 +512,7 @@
 
     .line 238
     :cond_6
-    sget v3, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_link_black_24:I
+    sget v3, Lnet/kaki87/soul2/R$drawable;->outline_link_black_24:I
 
     .line 239
     .line 240

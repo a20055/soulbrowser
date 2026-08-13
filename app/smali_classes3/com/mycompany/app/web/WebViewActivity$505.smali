@@ -254,7 +254,7 @@
 
     .line 101
     :cond_7
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->apps_none:I
+    sget p1, Lnet/kaki87/soul2/R$string;->apps_none:I
 
     .line 102
     .line 103

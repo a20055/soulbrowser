@@ -37,7 +37,7 @@
 
     .line 2
     .line 3
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->out_of_memory:I
+    sget v1, Lnet/kaki87/soul2/R$string;->out_of_memory:I
 
     .line 4
     .line 5

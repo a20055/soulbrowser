@@ -108,7 +108,7 @@
 
     .line 37
     .line 38
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->search_engine:I
+    sget v4, Lnet/kaki87/soul2/R$string;->search_engine:I
 
     .line 39
     .line 40

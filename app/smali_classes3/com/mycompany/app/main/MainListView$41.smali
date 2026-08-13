@@ -106,7 +106,7 @@
 
     .line 33
     .line 34
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->local_cast_guide_2:I
+    sget v0, Lnet/kaki87/soul2/R$string;->local_cast_guide_2:I
 
     .line 35
     .line 36

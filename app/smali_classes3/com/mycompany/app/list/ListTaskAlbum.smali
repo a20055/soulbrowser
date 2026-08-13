@@ -234,7 +234,7 @@
 
     .line 45
     .line 46
-    sget p0, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_local_library_black_24:I
+    sget p0, Lnet/kaki87/soul2/R$drawable;->outline_local_library_black_24:I
 
     .line 47
     .line 48

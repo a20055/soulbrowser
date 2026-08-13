@@ -657,7 +657,7 @@
 
     .line 68
     .line 69
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->check_network:I
+    sget v1, Lnet/kaki87/soul2/R$string;->check_network:I
 
     .line 70
     .line 71
@@ -674,7 +674,7 @@
 
     .line 76
     .line 77
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->invalid_url:I
+    sget v1, Lnet/kaki87/soul2/R$string;->invalid_url:I
 
     .line 78
     .line 79

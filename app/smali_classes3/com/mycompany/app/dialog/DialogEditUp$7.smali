@@ -115,7 +115,7 @@
     move-result-object v4
 
     .line 42
-    sget v5, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_arrow_upward_dark_24:I
+    sget v5, Lnet/kaki87/soul2/R$drawable;->outline_arrow_upward_dark_24:I
 
     .line 43
     .line 44
@@ -158,7 +158,7 @@
     move-result-object v4
 
     .line 64
-    sget v5, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_arrow_upward_black_24:I
+    sget v5, Lnet/kaki87/soul2/R$drawable;->outline_arrow_upward_black_24:I
 
     .line 65
     .line 66

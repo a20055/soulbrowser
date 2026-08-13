@@ -137,7 +137,7 @@
     move-result-object v12
 
     .line 52
-    sget v13, Lcom/github/kaki87/soulbrowser/R$string;->loading:I
+    sget v13, Lnet/kaki87/soul2/R$string;->loading:I
 
     .line 53
     .line 54
@@ -334,7 +334,7 @@
     .line 157
     .line 158
     .line 159
-    sget v10, Lcom/github/kaki87/soulbrowser/R$string;->new_url:I
+    sget v10, Lnet/kaki87/soul2/R$string;->new_url:I
 
     .line 160
     .line 161
@@ -391,7 +391,7 @@
     .line 188
     .line 189
     .line 190
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->retry:I
+    sget v3, Lnet/kaki87/soul2/R$string;->retry:I
 
     .line 191
     .line 192

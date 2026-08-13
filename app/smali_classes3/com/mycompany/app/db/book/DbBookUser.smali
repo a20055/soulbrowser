@@ -1329,7 +1329,7 @@
 
     .line 155
     .line 156
-    sget p1, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_verified_user_black_24:I
+    sget p1, Lnet/kaki87/soul2/R$drawable;->outline_verified_user_black_24:I
 
     .line 157
     .line 158

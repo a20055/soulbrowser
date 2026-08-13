@@ -195,7 +195,7 @@
 
     .line 75
     .line 76
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->undelete:I
+    sget v6, Lnet/kaki87/soul2/R$string;->undelete:I
 
     .line 77
     .line 78

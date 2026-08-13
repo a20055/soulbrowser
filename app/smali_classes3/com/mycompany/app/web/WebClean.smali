@@ -692,7 +692,7 @@
     move-result-object p1
 
     .line 13
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->setting:I
+    sget v0, Lnet/kaki87/soul2/R$string;->setting:I
 
     .line 14
     .line 15
@@ -10227,7 +10227,7 @@
     invoke-direct {v12}, Ljava/lang/StringBuilder;-><init>()V
 
     .line 45
-    sget v15, Lcom/github/kaki87/soulbrowser/R$string;->ads_filter:I
+    sget v15, Lnet/kaki87/soul2/R$string;->ads_filter:I
 
     .line 46
     const-string v7, " "
@@ -10236,7 +10236,7 @@
     invoke-static {v1, v15, v12, v7}, Lcom/google/android/gms/internal/mlkit_vision_text_common/a;->x(Landroid/content/Context;ILjava/lang/StringBuilder;Ljava/lang/String;)V
 
     .line 48
-    sget v7, Lcom/github/kaki87/soulbrowser/R$string;->loading:I
+    sget v7, Lnet/kaki87/soul2/R$string;->loading:I
 
     invoke-virtual {v1, v7}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -10251,7 +10251,7 @@
 
     invoke-direct {v7, v1, v15}, Landroidx/core/app/NotificationCompat$Builder;-><init>(Landroid/content/Context;Ljava/lang/String;)V
 
-    sget v13, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_verified_user_white_24:I
+    sget v13, Lnet/kaki87/soul2/R$drawable;->outline_verified_user_white_24:I
 
     .line 50
     iget-object v14, v7, Landroidx/core/app/NotificationCompat$Builder;->u:Landroid/app/Notification;
@@ -10279,7 +10279,7 @@
     iput v12, v7, Landroidx/core/app/NotificationCompat$Builder;->r:I
 
     .line 55
-    const-string v12, "com.github.kaki87.soulbrowser.NOTI_GROUP_FILTER"
+    const-string v12, "net.kaki87.soul2.NOTI_GROUP_FILTER"
 
     .line 56
     iput-object v12, v7, Landroidx/core/app/NotificationCompat$Builder;->o:Ljava/lang/String;
@@ -10310,7 +10310,7 @@
     .line 62
     new-instance v12, Landroid/app/NotificationChannel;
 
-    sget v12, Lcom/github/kaki87/soulbrowser/R$string;->ads_block:I
+    sget v12, Lnet/kaki87/soul2/R$string;->ads_block:I
 
     invoke-virtual {v1, v12}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -14227,7 +14227,7 @@
     move-result-object v1
 
     .line 515
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->preview:I
+    sget v2, Lnet/kaki87/soul2/R$string;->preview:I
 
     .line 516
     .line 517
@@ -14240,7 +14240,7 @@
     .line 520
     .line 521
     .line 522
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->open_url:I
+    sget v2, Lnet/kaki87/soul2/R$string;->open_url:I
 
     .line 523
     .line 524

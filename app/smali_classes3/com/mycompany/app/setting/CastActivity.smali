@@ -538,7 +538,7 @@
     move-result-object v0
 
     .line 29
-    sget v3, Lcom/github/kaki87/soulbrowser/R$id;->cast_mini_controller:I
+    sget v3, Lnet/kaki87/soul2/R$id;->cast_mini_controller:I
 
     .line 30
     .line 31
@@ -622,7 +622,7 @@
 
     .line 69
     .line 70
-    sget v4, Lcom/github/kaki87/soulbrowser/R$layout;->cast_icon_layout:I
+    sget v4, Lnet/kaki87/soul2/R$layout;->cast_icon_layout:I
 
     .line 71
     .line 72
@@ -672,7 +672,7 @@
     .line 94
     .line 95
     .line 96
-    sget v3, Lcom/github/kaki87/soulbrowser/R$layout;->cast_mini_control:I
+    sget v3, Lnet/kaki87/soul2/R$layout;->cast_mini_control:I
 
     .line 97
     .line 98
@@ -1603,7 +1603,7 @@
     move-result-object v0
 
     .line 64
-    sget v1, Lcom/github/kaki87/soulbrowser/R$id;->cast_mini_controller:I
+    sget v1, Lnet/kaki87/soul2/R$id;->cast_mini_controller:I
 
     .line 65
     .line 66

@@ -76,7 +76,7 @@
 
     .line 20
     .line 21
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->fail:I
+    sget v1, Lnet/kaki87/soul2/R$string;->fail:I
 
     .line 22
     .line 23

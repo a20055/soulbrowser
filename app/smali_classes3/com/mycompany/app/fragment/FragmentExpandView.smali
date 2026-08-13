@@ -456,7 +456,7 @@
     move-result-object p1
 
     .line 21
-    sget v0, Lcom/github/kaki87/soulbrowser/R$drawable;->shadow_list_up:I
+    sget v0, Lnet/kaki87/soul2/R$drawable;->shadow_list_up:I
 
     .line 22
     .line 23

@@ -494,7 +494,7 @@
     .line 245
     .line 246
     .line 247
-    sget v11, Lcom/github/kaki87/soulbrowser/R$string;->link:I
+    sget v11, Lnet/kaki87/soul2/R$string;->link:I
 
     .line 248
     .line 249
@@ -535,7 +535,7 @@
     .line 266
     .line 267
     .line 268
-    sget v11, Lcom/github/kaki87/soulbrowser/R$string;->image:I
+    sget v11, Lnet/kaki87/soul2/R$string;->image:I
 
     .line 269
     .line 270

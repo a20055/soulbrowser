@@ -121,7 +121,7 @@
 
     .line 39
     .line 40
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->success:I
+    sget v1, Lnet/kaki87/soul2/R$string;->success:I
 
     .line 41
     .line 42
@@ -138,7 +138,7 @@
 
     .line 47
     .line 48
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->import_no_book:I
+    sget v1, Lnet/kaki87/soul2/R$string;->import_no_book:I
 
     .line 49
     .line 50

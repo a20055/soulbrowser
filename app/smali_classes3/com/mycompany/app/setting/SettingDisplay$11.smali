@@ -137,7 +137,7 @@
 
     .line 31
     .line 32
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->screen_info_system:I
+    sget v2, Lnet/kaki87/soul2/R$string;->screen_info_system:I
 
     .line 33
     .line 34

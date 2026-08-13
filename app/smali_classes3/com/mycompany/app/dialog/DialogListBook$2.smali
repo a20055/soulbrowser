@@ -148,7 +148,7 @@
 
     .line 54
     .line 55
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->bookmark:I
+    sget v2, Lnet/kaki87/soul2/R$string;->bookmark:I
 
     .line 56
     .line 57

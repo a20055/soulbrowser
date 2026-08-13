@@ -53,7 +53,7 @@
 
     .line 10
     .line 11
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->input_name:I
+    sget v0, Lnet/kaki87/soul2/R$string;->input_name:I
 
     .line 12
     .line 13

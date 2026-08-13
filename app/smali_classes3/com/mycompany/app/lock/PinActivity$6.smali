@@ -80,7 +80,7 @@
 
     .line 22
     .line 23
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->input:I
+    sget v2, Lnet/kaki87/soul2/R$string;->input:I
 
     .line 24
     .line 25
@@ -140,7 +140,7 @@
 
     .line 52
     .line 53
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->continue_input:I
+    sget v2, Lnet/kaki87/soul2/R$string;->continue_input:I
 
     .line 54
     .line 55

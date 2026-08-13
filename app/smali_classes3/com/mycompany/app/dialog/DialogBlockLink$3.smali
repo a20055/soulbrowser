@@ -137,7 +137,7 @@
 
     .line 48
     .line 49
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->blocked_link:I
+    sget p2, Lnet/kaki87/soul2/R$string;->blocked_link:I
 
     .line 50
     .line 51

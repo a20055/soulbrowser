@@ -85,7 +85,7 @@
 
     .line 24
     .line 25
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->secret_reset:I
+    sget v1, Lnet/kaki87/soul2/R$string;->secret_reset:I
 
     .line 26
     .line 27
@@ -100,7 +100,7 @@
 
     .line 30
     .line 31
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->cancel:I
+    sget v1, Lnet/kaki87/soul2/R$string;->cancel:I
 
     .line 32
     .line 33
@@ -116,7 +116,7 @@
 
     .line 37
     .line 38
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->normal_start:I
+    sget v1, Lnet/kaki87/soul2/R$string;->normal_start:I
 
     .line 39
     .line 40
@@ -124,7 +124,7 @@
 
     .line 41
     :cond_4
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->secret_reset:I
+    sget v1, Lnet/kaki87/soul2/R$string;->secret_reset:I
 
     .line 42
     .line 43
@@ -238,7 +238,7 @@
 
     .line 97
     .line 98
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->finger_print:I
+    sget v3, Lnet/kaki87/soul2/R$string;->finger_print:I
 
     .line 99
     .line 100

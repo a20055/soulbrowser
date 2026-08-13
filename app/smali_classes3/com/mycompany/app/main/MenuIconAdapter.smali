@@ -2055,7 +2055,7 @@
 
     .line 166
     .line 167
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->address_bar:I
+    sget v3, Lnet/kaki87/soul2/R$string;->address_bar:I
 
     .line 168
     .line 169

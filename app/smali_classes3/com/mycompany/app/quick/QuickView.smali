@@ -933,7 +933,7 @@
 
     .line 58
     .line 59
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->import_no_quick:I
+    sget v0, Lnet/kaki87/soul2/R$string;->import_no_quick:I
 
     .line 60
     .line 61
@@ -1185,7 +1185,7 @@
 
     .line 31
     .line 32
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_arrow_drop_down_black_24:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->outline_arrow_drop_down_black_24:I
 
     .line 33
     .line 34
@@ -1240,7 +1240,7 @@
 
     .line 58
     .line 59
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_arrow_drop_down_dark_24:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->outline_arrow_drop_down_dark_24:I
 
     .line 60
     .line 61
@@ -1306,7 +1306,7 @@
 
     .line 91
     .line 92
-    sget v3, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_arrow_drop_down_dark_24:I
+    sget v3, Lnet/kaki87/soul2/R$drawable;->outline_arrow_drop_down_dark_24:I
 
     .line 93
     .line 94
@@ -1346,7 +1346,7 @@
 
     .line 112
     .line 113
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_arrow_drop_down_black_24:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->outline_arrow_drop_down_black_24:I
 
     .line 114
     .line 115
@@ -4140,7 +4140,7 @@
     .line 9
     .line 10
     .line 11
-    sget v2, Lcom/github/kaki87/soulbrowser/R$id;->quick_view_set:I
+    sget v2, Lnet/kaki87/soul2/R$id;->quick_view_set:I
 
     .line 12
     .line 13

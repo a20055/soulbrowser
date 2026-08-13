@@ -69,7 +69,7 @@
 
     .line 17
     .line 18
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->wait_retry:I
+    sget v0, Lnet/kaki87/soul2/R$string;->wait_retry:I
 
     .line 19
     .line 20
@@ -450,7 +450,7 @@
 
     .line 195
     .line 196
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->wait_retry:I
+    sget v1, Lnet/kaki87/soul2/R$string;->wait_retry:I
 
     .line 197
     .line 198

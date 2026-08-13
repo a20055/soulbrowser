@@ -166,7 +166,7 @@
     .line 66
     .line 67
     .line 68
-    sget v9, Lcom/github/kaki87/soulbrowser/R$string;->size:I
+    sget v9, Lnet/kaki87/soul2/R$string;->size:I
 
     .line 69
     .line 70

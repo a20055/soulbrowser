@@ -106,7 +106,7 @@
     .line 37
     .line 38
     .line 39
-    sget v7, Lcom/github/kaki87/soulbrowser/R$string;->edit:I
+    sget v7, Lnet/kaki87/soul2/R$string;->edit:I
 
     .line 40
     .line 41
@@ -347,7 +347,7 @@
     .line 165
     .line 166
     .line 167
-    sget v14, Lcom/github/kaki87/soulbrowser/R$string;->reset:I
+    sget v14, Lnet/kaki87/soul2/R$string;->reset:I
 
     .line 168
     .line 169
@@ -381,7 +381,7 @@
     .line 183
     .line 184
     .line 185
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->apply:I
+    sget v2, Lnet/kaki87/soul2/R$string;->apply:I
 
     .line 186
     .line 187

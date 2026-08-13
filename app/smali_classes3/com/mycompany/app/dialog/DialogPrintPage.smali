@@ -394,7 +394,7 @@
     move-result-object v3
 
     .line 158
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->name:I
+    sget v4, Lnet/kaki87/soul2/R$string;->name:I
 
     .line 159
     .line 160
@@ -442,7 +442,7 @@
 
     .line 183
     .line 184
-    sget v8, Lcom/github/kaki87/soulbrowser/R$drawable;->edit_cursor:I
+    sget v8, Lnet/kaki87/soul2/R$drawable;->edit_cursor:I
 
     .line 185
     .line 186
@@ -516,7 +516,7 @@
     .line 223
     .line 224
     .line 225
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->apply:I
+    sget v0, Lnet/kaki87/soul2/R$string;->apply:I
 
     .line 226
     .line 227
@@ -648,7 +648,7 @@
 
     .line 22
     .line 23
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->input_name:I
+    sget v0, Lnet/kaki87/soul2/R$string;->input_name:I
 
     .line 24
     .line 25
@@ -688,7 +688,7 @@
 
     .line 41
     .line 42
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->long_name:I
+    sget v0, Lnet/kaki87/soul2/R$string;->long_name:I
 
     .line 43
     .line 44

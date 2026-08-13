@@ -77,7 +77,7 @@
 
     .line 22
     .line 23
-    sget p3, Lcom/github/kaki87/soulbrowser/R$mipmap;->ic_launcher:I
+    sget p3, Lnet/kaki87/soul2/R$mipmap;->ic_launcher:I
 
     .line 24
     .line 25
@@ -97,7 +97,7 @@
 
     .line 31
     .line 32
-    sget p1, Lcom/github/kaki87/soulbrowser/R$mipmap;->ic_launcher:I
+    sget p1, Lnet/kaki87/soul2/R$mipmap;->ic_launcher:I
 
     .line 33
     .line 34

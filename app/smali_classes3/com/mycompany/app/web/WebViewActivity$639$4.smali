@@ -132,7 +132,7 @@
     .line 45
     .line 46
     :cond_3
-    sget v2, Lcom/github/kaki87/soulbrowser/R$style;->DialogExpandTheme:I
+    sget v2, Lnet/kaki87/soul2/R$style;->DialogExpandTheme:I
 
     .line 47
     .line 48

@@ -747,7 +747,7 @@
     .line 340
     .line 341
     .line 342
-    sget v7, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_stay_current_portrait_dark_24:I
+    sget v7, Lnet/kaki87/soul2/R$drawable;->outline_stay_current_portrait_dark_24:I
 
     .line 343
     .line 344
@@ -814,7 +814,7 @@
     .line 375
     .line 376
     .line 377
-    sget v10, Lcom/github/kaki87/soulbrowser/R$string;->view_port:I
+    sget v10, Lnet/kaki87/soul2/R$string;->view_port:I
 
     .line 378
     .line 379
@@ -872,7 +872,7 @@
     .line 405
     .line 406
     .line 407
-    sget v10, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_image_white_24:I
+    sget v10, Lnet/kaki87/soul2/R$drawable;->outline_image_white_24:I
 
     .line 408
     .line 409
@@ -1080,7 +1080,7 @@
     .line 517
     .line 518
     .line 519
-    sget v8, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_stay_current_landscape_dark_24:I
+    sget v8, Lnet/kaki87/soul2/R$drawable;->outline_stay_current_landscape_dark_24:I
 
     .line 520
     .line 521
@@ -1143,7 +1143,7 @@
     .line 550
     .line 551
     .line 552
-    sget v8, Lcom/github/kaki87/soulbrowser/R$string;->view_land:I
+    sget v8, Lnet/kaki87/soul2/R$string;->view_land:I
 
     .line 553
     .line 554
@@ -1337,7 +1337,7 @@
     .line 652
     .line 653
     .line 654
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_image_white_24:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->outline_image_white_24:I
 
     .line 655
     .line 656

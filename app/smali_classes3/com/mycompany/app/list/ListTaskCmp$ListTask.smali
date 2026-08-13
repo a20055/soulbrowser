@@ -1635,7 +1635,7 @@
 
     .line 668
     .line 669
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_folder_zip_black_24:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->outline_folder_zip_black_24:I
 
     .line 670
     .line 671

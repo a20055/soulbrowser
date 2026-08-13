@@ -93,7 +93,7 @@
 
     .line 29
     .line 30
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->input_name:I
+    sget v3, Lnet/kaki87/soul2/R$string;->input_name:I
 
     .line 31
     .line 32
@@ -144,7 +144,7 @@
 
     .line 55
     .line 56
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->input_url:I
+    sget v3, Lnet/kaki87/soul2/R$string;->input_url:I
 
     .line 57
     .line 58
@@ -183,7 +183,7 @@
 
     .line 75
     .line 76
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->invalid_url:I
+    sget v3, Lnet/kaki87/soul2/R$string;->invalid_url:I
 
     .line 77
     .line 78
@@ -434,7 +434,7 @@
 
     .line 189
     .line 190
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->already_added:I
+    sget v3, Lnet/kaki87/soul2/R$string;->already_added:I
 
     .line 191
     .line 192

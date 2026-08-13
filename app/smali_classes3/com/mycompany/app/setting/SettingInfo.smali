@@ -31,247 +31,121 @@
 .method public final D0()Ljava/util/List;
     .locals 12
 
-    .line 1
     new-instance v0, Ljava/util/ArrayList;
 
-    .line 2
-    .line 3
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    .line 4
-    .line 5
-    .line 6
     new-instance v1, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
 
-    .line 7
-    .line 8
     const/4 v2, 0x0
 
-    .line 9
     const/4 v3, 0x1
 
-    .line 10
     invoke-direct {v1, v2, v3}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IZ)V
 
-    .line 11
-    .line 12
-    .line 13
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 14
-    .line 15
-    .line 16
+    # App version (id=1)
     new-instance v1, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
 
-    .line 17
-    .line 18
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->app_ver:I
+    sget v4, Lnet/kaki87/soul2/R$string;->app_ver:I
 
-    .line 19
-    .line 20
     iget-object v5, p0, Lcom/mycompany/app/setting/CastActivity;->f1:Landroid/content/Context;
 
-    .line 21
-    .line 22
     invoke-static {v5}, Lcom/mycompany/app/main/MainUtil;->c4(Landroid/content/Context;)Ljava/lang/String;
 
-    .line 23
-    .line 24
-    .line 25
     move-result-object v5
 
-    .line 26
-    const/4 v6, 0x3
+    invoke-direct {v1, v3, v4, v5, v3}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IILjava/lang/String;I)V
 
-    .line 27
-    invoke-direct {v1, v3, v4, v5, v6}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IILjava/lang/String;I)V
-
-    .line 28
-    .line 29
-    .line 30
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 31
-    .line 32
-    .line 33
-    new-instance v1, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
-
-    .line 34
-    .line 35
-    const/4 v3, 0x2
-
-    .line 36
-    invoke-direct {v1, v3, v2}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IZ)V
-
-    .line 37
-    .line 38
-    .line 39
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 40
-    .line 41
-    .line 42
+    # Source code (id=2)
     new-instance v4, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
 
-    .line 43
-    .line 44
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->notice_tos:I
+    sget v6, Lnet/kaki87/soul2/R$string;->source_code:I
 
-    .line 45
-    .line 46
     const/4 v8, 0x0
 
-    .line 47
-    const/4 v9, 0x1
-
-    .line 48
-    const/4 v5, 0x3
-
-    .line 49
-    const/4 v7, 0x0
-
-    .line 50
-    invoke-direct/range {v4 .. v9}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIIII)V
-
-    .line 51
-    .line 52
-    .line 53
-    invoke-virtual {v0, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 54
-    .line 55
-    .line 56
-    new-instance v5, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
-
-    .line 57
-    .line 58
-    sget v7, Lcom/github/kaki87/soulbrowser/R$string;->notice_privacy:I
-
-    .line 59
-    .line 60
     const/4 v9, 0x0
 
-    .line 61
+    const/4 v5, 0x2
+
+    const/4 v7, 0x0
+
+    invoke-direct/range {v4 .. v9}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIIII)V
+
+    invoke-virtual {v0, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    # Bug tracker (id=3)
+    new-instance v5, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
+
+    sget v7, Lnet/kaki87/soul2/R$string;->bug_tracker:I
+
+    const/4 v9, 0x0
+
     const/4 v10, 0x0
 
-    .line 62
-    const/4 v6, 0x4
+    const/4 v6, 0x3
 
-    .line 63
     invoke-direct/range {v5 .. v10}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIIII)V
 
-    .line 64
-    .line 65
-    .line 66
     invoke-virtual {v0, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 67
-    .line 68
-    .line 69
+    # License (id=4)
     new-instance v6, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
 
-    .line 70
-    .line 71
-    sget v8, Lcom/github/kaki87/soulbrowser/R$string;->license:I
+    sget v8, Lnet/kaki87/soul2/R$string;->license:I
 
-    .line 72
-    .line 73
+    const/4 v10, 0x0
+
     const/4 v11, 0x2
 
-    .line 74
-    const/4 v7, 0x5
+    const/4 v7, 0x4
 
-    .line 75
     invoke-direct/range {v6 .. v11}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIIII)V
 
-    .line 76
-    .line 77
-    .line 78
     invoke-virtual {v0, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 79
-    .line 80
-    .line 81
+    # spacer (id=5)
     new-instance v1, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
 
-    .line 82
-    .line 83
-    const/4 v3, 0x6
+    const/4 v3, 0x5
 
-    .line 84
     invoke-direct {v1, v3, v2}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IZ)V
 
-    .line 85
-    .line 86
-    .line 87
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 88
-    .line 89
-    .line 90
-    new-instance v4, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
+    # INFO paragraph (id=6, type=4)
+    sget v1, Lnet/kaki87/soul2/R$string;->soul2_info_text:I
 
-    .line 91
-    .line 92
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->freq_asked:I
+    invoke-virtual {p0, v1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
-    .line 93
-    .line 94
-    const/4 v8, 0x0
+    move-result-object v8
 
-    .line 95
-    const/4 v9, 0x1
-
-    .line 96
-    const/4 v5, 0x7
-
-    .line 97
-    const/4 v7, 0x0
-
-    .line 98
-    invoke-direct/range {v4 .. v9}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIIII)V
-
-    .line 99
-    .line 100
-    .line 101
-    invoke-virtual {v0, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 102
-    .line 103
-    .line 104
     new-instance v5, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
 
-    .line 105
-    .line 106
-    sget v7, Lcom/github/kaki87/soulbrowser/R$string;->blog_title:I
+    const/4 v6, 0x6
 
-    .line 107
-    .line 108
+    const/4 v7, 0x0
+
     const/4 v9, 0x0
 
-    .line 109
-    const/4 v10, 0x2
+    const/4 v10, 0x3
 
-    .line 110
-    const/16 v6, 0x8
+    invoke-direct/range {v5 .. v10}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IILjava/lang/String;ZI)V
 
-    .line 111
-    .line 112
-    invoke-direct/range {v5 .. v10}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIIII)V
+    invoke-virtual {v0, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 113
-    .line 114
-    .line 115
-    const/16 v1, 0x9
-
-    .line 116
-    .line 117
-    invoke-static {v0, v5, v1, v2}, Lcom/mycompany/app/dialog/a;->u(Ljava/util/ArrayList;Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;IZ)V
-
-    .line 118
-    .line 119
-    .line 120
     return-object v0
+.end method
+
+.method public final Q0(Ljava/lang/String;)V
+    .locals 0
+
+    invoke-static {p0, p1}, Lcom/mycompany/app/main/MainUtil;->I4(Landroid/app/Activity;Ljava/lang/String;)Z
+
+    return-void
 .end method
 
 .method public final O0(Z)V
@@ -465,17 +339,14 @@
     .line 2
     .line 3
     .line 4
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->info:I
+    sget p1, Lnet/kaki87/soul2/R$string;->info:I
 
     .line 5
     .line 6
     const/4 v0, 0x0
 
     .line 7
-    const/4 v1, 0x1
-
-    .line 8
-    invoke-virtual {p0, p1, v0, v1}, Lcom/mycompany/app/setting/SettingActivity;->F0(IZZ)V
+    invoke-virtual {p0, p1, v0, v0}, Lcom/mycompany/app/setting/SettingActivity;->F0(IZZ)V
 
     .line 9
     .line 10

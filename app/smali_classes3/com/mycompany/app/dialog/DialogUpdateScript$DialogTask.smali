@@ -339,7 +339,7 @@
 
     .line 155
     .line 156
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->cancel:I
+    sget v2, Lnet/kaki87/soul2/R$string;->cancel:I
 
     .line 157
     .line 158
@@ -624,7 +624,7 @@
 
     .line 118
     :cond_7
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->invalid_path:I
+    sget v4, Lnet/kaki87/soul2/R$string;->invalid_path:I
 
     .line 119
     .line 120
@@ -957,7 +957,7 @@
 
     .line 19
     .line 20
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->cancelled:I
+    sget v2, Lnet/kaki87/soul2/R$string;->cancelled:I
 
     .line 21
     .line 22
@@ -1034,7 +1034,7 @@
 
     .line 25
     .line 26
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->cancelled:I
+    sget v2, Lnet/kaki87/soul2/R$string;->cancelled:I
 
     .line 27
     .line 28
@@ -1151,7 +1151,7 @@
 
     .line 82
     .line 83
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->install_fail:I
+    sget v3, Lnet/kaki87/soul2/R$string;->install_fail:I
 
     .line 84
     .line 85
@@ -1168,7 +1168,7 @@
 
     .line 90
     .line 91
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->update_fail:I
+    sget v3, Lnet/kaki87/soul2/R$string;->update_fail:I
 
     .line 92
     .line 93
@@ -1270,7 +1270,7 @@
 
     .line 141
     .line 142
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->retry:I
+    sget v3, Lnet/kaki87/soul2/R$string;->retry:I
 
     .line 143
     .line 144

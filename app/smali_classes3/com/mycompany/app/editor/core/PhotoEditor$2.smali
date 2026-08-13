@@ -98,7 +98,7 @@
     .line 21
     .line 22
     .line 23
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->text_border:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->text_border:I
 
     .line 24
     .line 25
@@ -259,7 +259,7 @@
     .line 106
     .line 107
     .line 108
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_cancel_white_24:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->outline_cancel_white_24:I
 
     .line 109
     .line 110
@@ -268,7 +268,7 @@
     .line 111
     .line 112
     .line 113
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_circle_close:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->selector_circle_close:I
 
     .line 114
     .line 115

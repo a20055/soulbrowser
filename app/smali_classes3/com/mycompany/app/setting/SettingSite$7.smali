@@ -201,7 +201,7 @@
 
     .line 62
     .line 63
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->home_page:I
+    sget v0, Lnet/kaki87/soul2/R$string;->home_page:I
 
     .line 64
     .line 65

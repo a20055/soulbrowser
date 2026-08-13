@@ -81,7 +81,7 @@
 
     .line 23
     .line 24
-    sget v0, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_public_black_24:I
+    sget v0, Lnet/kaki87/soul2/R$drawable;->outline_public_black_24:I
 
     .line 25
     .line 26
@@ -98,7 +98,7 @@
 
     .line 31
     .line 32
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_public_black_24:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->outline_public_black_24:I
 
     .line 33
     .line 34

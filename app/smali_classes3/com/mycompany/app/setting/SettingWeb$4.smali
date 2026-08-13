@@ -167,7 +167,7 @@
 
     .line 62
     .line 63
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->user_script_title:I
+    sget p2, Lnet/kaki87/soul2/R$string;->user_script_title:I
 
     .line 64
     .line 65

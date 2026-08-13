@@ -289,7 +289,7 @@
 
     .line 94
     .line 95
-    sget v3, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_check_dark_24:I
+    sget v3, Lnet/kaki87/soul2/R$drawable;->outline_check_dark_24:I
 
     .line 96
     .line 97
@@ -306,7 +306,7 @@
 
     .line 102
     .line 103
-    sget v3, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_check_black_24:I
+    sget v3, Lnet/kaki87/soul2/R$drawable;->outline_check_black_24:I
 
     .line 104
     .line 105
@@ -410,7 +410,7 @@
 
     .line 152
     .line 153
-    sget p2, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_normal_dark:I
+    sget p2, Lnet/kaki87/soul2/R$drawable;->selector_normal_dark:I
 
     .line 154
     .line 155
@@ -437,7 +437,7 @@
 
     .line 167
     :cond_8
-    sget p2, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_normal:I
+    sget p2, Lnet/kaki87/soul2/R$drawable;->selector_normal:I
 
     .line 168
     .line 169

@@ -143,7 +143,7 @@
 
     .line 31
     .line 32
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->float_button:I
+    sget v3, Lnet/kaki87/soul2/R$string;->float_button:I
 
     .line 33
     .line 34
@@ -151,7 +151,7 @@
 
     .line 35
     :cond_2
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->address_bar:I
+    sget v3, Lnet/kaki87/soul2/R$string;->address_bar:I
 
     .line 36
     .line 37
@@ -160,7 +160,7 @@
 
     .line 38
     .line 39
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->drag_move_guide:I
+    sget p1, Lnet/kaki87/soul2/R$string;->drag_move_guide:I
 
     .line 40
     .line 41

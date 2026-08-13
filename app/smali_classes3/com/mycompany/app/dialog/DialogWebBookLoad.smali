@@ -951,7 +951,7 @@
 
     .line 15
     .line 16
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->canceling:I
+    sget v1, Lnet/kaki87/soul2/R$string;->canceling:I
 
     .line 17
     .line 18

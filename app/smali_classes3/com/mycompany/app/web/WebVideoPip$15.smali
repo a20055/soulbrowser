@@ -98,7 +98,7 @@
 
     .line 29
     .line 30
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->play_error:I
+    sget v1, Lnet/kaki87/soul2/R$string;->play_error:I
 
     .line 31
     .line 32

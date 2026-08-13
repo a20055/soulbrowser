@@ -49,7 +49,7 @@
     :cond_0
     new-instance v1, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
 
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->folder_color:I
+    sget v3, Lnet/kaki87/soul2/R$string;->folder_color:I
 
     sget v4, Lcom/mycompany/app/pref/PrefWeb;->b0:I
 

@@ -245,7 +245,7 @@
     move-result-object v1
 
     .line 110
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->delete:I
+    sget v4, Lnet/kaki87/soul2/R$string;->delete:I
 
     .line 111
     .line 112

@@ -568,7 +568,7 @@
 
     .line 58
     .line 59
-    sget v5, Lcom/github/kaki87/soulbrowser/R$string;->filtered_image:I
+    sget v5, Lnet/kaki87/soul2/R$string;->filtered_image:I
 
     .line 60
     .line 61

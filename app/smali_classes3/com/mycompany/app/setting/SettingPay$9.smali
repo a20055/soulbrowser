@@ -90,7 +90,7 @@
 
     .line 25
     .line 26
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->paid:I
+    sget v1, Lnet/kaki87/soul2/R$string;->paid:I
 
     .line 27
     .line 28

@@ -303,7 +303,7 @@
     const/4 p4, 0x0
 
     .line 128
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->do_change:I
+    sget v0, Lnet/kaki87/soul2/R$string;->do_change:I
 
     .line 129
     .line 130
@@ -324,7 +324,7 @@
     const/4 p4, 0x1
 
     .line 139
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->not_used:I
+    sget v0, Lnet/kaki87/soul2/R$string;->not_used:I
 
     .line 140
     .line 141

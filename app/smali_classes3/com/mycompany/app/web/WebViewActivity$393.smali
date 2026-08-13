@@ -82,7 +82,7 @@
 
     .line 24
     .line 25
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->not_supported_page:I
+    sget p1, Lnet/kaki87/soul2/R$string;->not_supported_page:I
 
     .line 26
     .line 27

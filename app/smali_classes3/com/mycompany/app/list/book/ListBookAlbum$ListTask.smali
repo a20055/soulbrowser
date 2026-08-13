@@ -915,7 +915,7 @@
 
     .line 352
     .line 353
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_local_library_black_24:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_local_library_black_24:I
 
     .line 354
     .line 355

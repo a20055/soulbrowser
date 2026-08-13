@@ -41,7 +41,7 @@
 
     .line 4
     .line 5
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->registered:I
+    sget v1, Lnet/kaki87/soul2/R$string;->registered:I
 
     .line 6
     .line 7

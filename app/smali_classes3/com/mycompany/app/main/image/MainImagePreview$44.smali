@@ -190,7 +190,7 @@
 
     .line 18
     .line 19
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->image_fail:I
+    sget v0, Lnet/kaki87/soul2/R$string;->image_fail:I
 
     .line 20
     .line 21

@@ -1669,7 +1669,7 @@
     move-result p1
 
     .line 15
-    sget v0, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_arrow_upward_dark_24:I
+    sget v0, Lnet/kaki87/soul2/R$drawable;->outline_arrow_upward_dark_24:I
 
     .line 16
     .line 17
@@ -1702,7 +1702,7 @@
     move-result p1
 
     .line 31
-    sget v0, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_arrow_upward_black_24:I
+    sget v0, Lnet/kaki87/soul2/R$drawable;->outline_arrow_upward_black_24:I
 
     .line 32
     .line 33

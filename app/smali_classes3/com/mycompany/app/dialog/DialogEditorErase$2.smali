@@ -92,7 +92,7 @@
 
     .line 30
     .line 31
-    sget v3, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_remove_white_24:I
+    sget v3, Lnet/kaki87/soul2/R$drawable;->outline_remove_white_24:I
 
     .line 32
     .line 33
@@ -105,7 +105,7 @@
 
     .line 37
     .line 38
-    sget v3, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_add_white_24:I
+    sget v3, Lnet/kaki87/soul2/R$drawable;->outline_add_white_24:I
 
     .line 39
     .line 40
@@ -145,7 +145,7 @@
 
     .line 59
     .line 60
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->seek_progress_w:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->seek_progress_w:I
 
     .line 61
     .line 62
@@ -170,7 +170,7 @@
 
     .line 72
     .line 73
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->seek_thumb_w:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->seek_thumb_w:I
 
     .line 74
     .line 75
@@ -191,7 +191,7 @@
 
     .line 83
     .line 84
-    sget v3, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_view:I
+    sget v3, Lnet/kaki87/soul2/R$drawable;->selector_view:I
 
     .line 85
     .line 86
@@ -225,7 +225,7 @@
 
     .line 101
     .line 102
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->color_size:I
+    sget v3, Lnet/kaki87/soul2/R$string;->color_size:I
 
     .line 103
     .line 104

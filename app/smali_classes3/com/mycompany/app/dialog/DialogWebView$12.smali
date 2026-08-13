@@ -172,7 +172,7 @@
 
     .line 65
     .line 66
-    sget v5, Lcom/github/kaki87/soulbrowser/R$string;->only_image:I
+    sget v5, Lnet/kaki87/soul2/R$string;->only_image:I
 
     .line 67
     .line 68
@@ -190,7 +190,7 @@
 
     .line 75
     .line 76
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->image_list:I
+    sget v1, Lnet/kaki87/soul2/R$string;->image_list:I
 
     .line 77
     .line 78
@@ -208,7 +208,7 @@
 
     .line 85
     .line 86
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->pop_allow:I
+    sget v1, Lnet/kaki87/soul2/R$string;->pop_allow:I
 
     .line 87
     .line 88
@@ -230,7 +230,7 @@
 
     .line 96
     .line 97
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->trans_auto:I
+    sget v4, Lnet/kaki87/soul2/R$string;->trans_auto:I
 
     .line 98
     .line 99
@@ -310,7 +310,7 @@
 
     .line 138
     .line 139
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->normal_tab:I
+    sget v4, Lnet/kaki87/soul2/R$string;->normal_tab:I
 
     .line 140
     .line 141
@@ -416,7 +416,7 @@
 
     .line 194
     .line 195
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->block_area:I
+    sget v3, Lnet/kaki87/soul2/R$string;->block_area:I
 
     .line 196
     .line 197

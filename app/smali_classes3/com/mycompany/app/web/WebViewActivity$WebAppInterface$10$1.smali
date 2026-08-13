@@ -99,7 +99,7 @@
 
     .line 31
     .line 32
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->no_down_video:I
+    sget v1, Lnet/kaki87/soul2/R$string;->no_down_video:I
 
     .line 33
     .line 34
@@ -167,7 +167,7 @@
 
     .line 62
     .line 63
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->no_down_video:I
+    sget v1, Lnet/kaki87/soul2/R$string;->no_down_video:I
 
     .line 64
     .line 65

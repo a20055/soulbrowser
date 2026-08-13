@@ -223,7 +223,7 @@
 
     .line 52
     .line 53
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_error_dark_web_48:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->outline_error_dark_web_48:I
 
     .line 54
     .line 55
@@ -231,7 +231,7 @@
 
     .line 56
     :cond_3
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_error_black_web_48:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->outline_error_black_web_48:I
 
     .line 57
     .line 58

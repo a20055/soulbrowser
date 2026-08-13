@@ -463,7 +463,7 @@
     .line 226
     .line 227
     .line 228
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->ok:I
+    sget v2, Lnet/kaki87/soul2/R$string;->ok:I
 
     .line 229
     .line 230

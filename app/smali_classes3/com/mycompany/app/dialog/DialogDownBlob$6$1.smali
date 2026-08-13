@@ -57,7 +57,7 @@
 
     .line 11
     .line 12
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->exist_file:I
+    sget v2, Lnet/kaki87/soul2/R$string;->exist_file:I
 
     .line 13
     .line 14

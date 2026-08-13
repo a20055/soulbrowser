@@ -196,7 +196,7 @@
 
     .line 76
     .line 77
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->filter_color:I
+    sget v6, Lnet/kaki87/soul2/R$string;->filter_color:I
 
     .line 78
     .line 79

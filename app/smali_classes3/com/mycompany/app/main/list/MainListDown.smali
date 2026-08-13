@@ -229,7 +229,7 @@
     .line 32
     .line 33
     :cond_2
-    sget p2, Lcom/github/kaki87/soulbrowser/R$style;->DialogExpandTheme:I
+    sget p2, Lnet/kaki87/soul2/R$style;->DialogExpandTheme:I
 
     .line 34
     .line 35
@@ -362,7 +362,7 @@
 
     .line 14
     .line 15
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->invalid_url:I
+    sget p1, Lnet/kaki87/soul2/R$string;->invalid_url:I
 
     .line 16
     .line 17
@@ -896,7 +896,7 @@
 
     .line 33
     .line 34
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->invalid_path:I
+    sget p2, Lnet/kaki87/soul2/R$string;->invalid_path:I
 
     .line 35
     .line 36
@@ -933,7 +933,7 @@
 
     .line 51
     .line 52
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->invalid_path:I
+    sget p2, Lnet/kaki87/soul2/R$string;->invalid_path:I
 
     .line 53
     .line 54
@@ -1282,19 +1282,19 @@
     .line 45
     .line 46
     :goto_0
-    sget v2, Lcom/github/kaki87/soulbrowser/R$id;->list_title_text:I
+    sget v2, Lnet/kaki87/soul2/R$id;->list_title_text:I
 
     .line 47
     .line 48
-    sget v4, Lcom/github/kaki87/soulbrowser/R$id;->list_icon_frame:I
+    sget v4, Lnet/kaki87/soul2/R$id;->list_icon_frame:I
 
     .line 49
     .line 50
-    sget v5, Lcom/github/kaki87/soulbrowser/R$id;->list_bottom_view:I
+    sget v5, Lnet/kaki87/soul2/R$id;->list_bottom_view:I
 
     .line 51
     .line 52
-    sget v6, Lcom/github/kaki87/soulbrowser/R$id;->list_cast_icon:I
+    sget v6, Lnet/kaki87/soul2/R$id;->list_cast_icon:I
 
     .line 53
     .line 54
@@ -1526,7 +1526,7 @@
     .line 176
     .line 177
     .line 178
-    sget v15, Lcom/github/kaki87/soulbrowser/R$drawable;->logo_gray:I
+    sget v15, Lnet/kaki87/soul2/R$drawable;->logo_gray:I
 
     .line 179
     .line 180
@@ -1783,7 +1783,7 @@
     .line 315
     .line 316
     .line 317
-    sget v9, Lcom/github/kaki87/soulbrowser/R$string;->down_list:I
+    sget v9, Lnet/kaki87/soul2/R$string;->down_list:I
 
     .line 318
     .line 319

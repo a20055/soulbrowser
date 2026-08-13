@@ -549,7 +549,7 @@
 
     .line 141
     .line 142
-    sget v0, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_list_back_dark:I
+    sget v0, Lnet/kaki87/soul2/R$drawable;->selector_list_back_dark:I
 
     .line 143
     .line 144
@@ -580,7 +580,7 @@
 
     .line 157
     .line 158
-    sget v0, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_list_back:I
+    sget v0, Lnet/kaki87/soul2/R$drawable;->selector_list_back:I
 
     .line 159
     .line 160

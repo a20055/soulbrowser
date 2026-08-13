@@ -352,7 +352,7 @@
 
     .line 16
     .line 17
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->invalid_url:I
+    sget p1, Lnet/kaki87/soul2/R$string;->invalid_url:I
 
     .line 18
     .line 19

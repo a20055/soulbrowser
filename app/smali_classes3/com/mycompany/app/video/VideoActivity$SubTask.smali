@@ -441,7 +441,7 @@
 
     .line 31
     .line 32
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->invalid_file:I
+    sget v1, Lnet/kaki87/soul2/R$string;->invalid_file:I
 
     .line 33
     .line 34

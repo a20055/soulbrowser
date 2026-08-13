@@ -147,7 +147,7 @@
 
     .line 57
     .line 58
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->sort:I
+    sget v6, Lnet/kaki87/soul2/R$string;->sort:I
 
     .line 59
     .line 60
@@ -166,7 +166,7 @@
 
     .line 67
     .line 68
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->show_detail:I
+    sget v6, Lnet/kaki87/soul2/R$string;->show_detail:I
 
     .line 69
     .line 70
@@ -195,7 +195,7 @@
 
     .line 82
     .line 83
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->show_single:I
+    sget v6, Lnet/kaki87/soul2/R$string;->show_single:I
 
     .line 84
     .line 85
@@ -235,7 +235,7 @@
     const/4 v2, 0x3
 
     .line 103
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->import_html:I
+    sget v3, Lnet/kaki87/soul2/R$string;->import_html:I
 
     .line 104
     .line 105
@@ -256,7 +256,7 @@
     const/4 v2, 0x4
 
     .line 114
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->export_html:I
+    sget v3, Lnet/kaki87/soul2/R$string;->export_html:I
 
     .line 115
     .line 116
@@ -285,7 +285,7 @@
     const/4 v2, 0x5
 
     .line 129
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->import_normal:I
+    sget v3, Lnet/kaki87/soul2/R$string;->import_normal:I
 
     .line 130
     .line 131

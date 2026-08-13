@@ -362,7 +362,7 @@
     .line 116
     .line 117
     .line 118
-    sget v10, Lcom/github/kaki87/soulbrowser/R$drawable;->noti_dot_red:I
+    sget v10, Lnet/kaki87/soul2/R$drawable;->noti_dot_red:I
 
     .line 119
     .line 120
@@ -473,7 +473,7 @@
 
     .line 174
     .line 175
-    sget v13, Lcom/github/kaki87/soulbrowser/R$drawable;->edit_cursor:I
+    sget v13, Lnet/kaki87/soul2/R$drawable;->edit_cursor:I
 
     .line 176
     .line 177
@@ -483,7 +483,7 @@
     .line 179
     .line 180
     :cond_2
-    sget v13, Lcom/github/kaki87/soulbrowser/R$string;->name:I
+    sget v13, Lnet/kaki87/soul2/R$string;->name:I
 
     .line 181
     .line 182
@@ -564,7 +564,7 @@
     move-result-object v0
 
     .line 225
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->apply:I
+    sget v1, Lnet/kaki87/soul2/R$string;->apply:I
 
     .line 226
     .line 227
@@ -732,7 +732,7 @@
 
     .line 26
     .line 27
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->canceling:I
+    sget v1, Lnet/kaki87/soul2/R$string;->canceling:I
 
     .line 28
     .line 29

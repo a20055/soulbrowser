@@ -1221,7 +1221,7 @@
 
     .line 177
     .line 178
-    sget p0, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_folder_black_24:I
+    sget p0, Lnet/kaki87/soul2/R$drawable;->outline_folder_black_24:I
 
     .line 179
     .line 180
@@ -1303,7 +1303,7 @@
 
     .line 217
     .line 218
-    sget p0, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_public_black_24:I
+    sget p0, Lnet/kaki87/soul2/R$drawable;->outline_public_black_24:I
 
     .line 219
     .line 220
@@ -2517,7 +2517,7 @@
     move-result-object p1
 
     .line 81
-    sget p2, Lcom/github/kaki87/soulbrowser/R$drawable;->baseline_search_youtube:I
+    sget p2, Lnet/kaki87/soul2/R$drawable;->baseline_search_youtube:I
 
     .line 82
     .line 83
@@ -3393,7 +3393,7 @@
     move-result-object v3
 
     .line 87
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->baseline_search_youtube:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->baseline_search_youtube:I
 
     .line 88
     .line 89

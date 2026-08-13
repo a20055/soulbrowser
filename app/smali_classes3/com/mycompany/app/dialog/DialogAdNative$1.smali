@@ -66,7 +66,7 @@
 
     .line 15
     :cond_1
-    sget v3, Lcom/github/kaki87/soulbrowser/R$id;->ads_load_text:I
+    sget v3, Lnet/kaki87/soul2/R$id;->ads_load_text:I
 
     .line 16
     .line 17

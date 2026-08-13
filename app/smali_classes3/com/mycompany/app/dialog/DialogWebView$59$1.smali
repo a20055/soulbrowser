@@ -193,7 +193,7 @@
 
     .line 71
     .line 72
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->backup_target:I
+    sget v1, Lnet/kaki87/soul2/R$string;->backup_target:I
 
     .line 73
     .line 74

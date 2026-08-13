@@ -276,7 +276,7 @@
 
     .line 98
     .line 99
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->default_title:I
+    sget v0, Lnet/kaki87/soul2/R$string;->default_title:I
 
     .line 100
     .line 101

@@ -158,7 +158,7 @@
 
     .line 58
     .line 59
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->trans_except:I
+    sget p2, Lnet/kaki87/soul2/R$string;->trans_except:I
 
     .line 60
     .line 61
@@ -358,7 +358,7 @@
 
     .line 159
     .line 160
-    sget p3, Lcom/github/kaki87/soulbrowser/R$string;->address_bar:I
+    sget p3, Lnet/kaki87/soul2/R$string;->address_bar:I
 
     .line 161
     .line 162
@@ -383,7 +383,7 @@
 
     .line 172
     .line 173
-    sget p3, Lcom/github/kaki87/soulbrowser/R$string;->float_button:I
+    sget p3, Lnet/kaki87/soul2/R$string;->float_button:I
 
     .line 174
     .line 175
@@ -536,7 +536,7 @@
 
     .line 248
     .line 249
-    sget p4, Lcom/github/kaki87/soulbrowser/R$string;->history_zero:I
+    sget p4, Lnet/kaki87/soul2/R$string;->history_zero:I
 
     .line 250
     .line 251
@@ -554,7 +554,7 @@
 
     .line 258
     .line 259
-    sget p4, Lcom/github/kaki87/soulbrowser/R$string;->history_none:I
+    sget p4, Lnet/kaki87/soul2/R$string;->history_none:I
 
     .line 260
     .line 261
@@ -572,7 +572,7 @@
 
     .line 268
     .line 269
-    sget p4, Lcom/github/kaki87/soulbrowser/R$string;->setting:I
+    sget p4, Lnet/kaki87/soul2/R$string;->setting:I
 
     .line 270
     .line 271

@@ -54,7 +54,7 @@
     .line 10
     .line 11
     :cond_0
-    sget v3, Lcom/github/kaki87/soulbrowser/R$id;->item_seek_text:I
+    sget v3, Lnet/kaki87/soul2/R$id;->item_seek_text:I
 
     .line 12
     .line 13
@@ -424,7 +424,7 @@
     .line 209
     .line 210
     .line 211
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->reset:I
+    sget v4, Lnet/kaki87/soul2/R$string;->reset:I
 
     .line 212
     .line 213
@@ -468,7 +468,7 @@
     .line 231
     .line 232
     .line 233
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->apply:I
+    sget v4, Lnet/kaki87/soul2/R$string;->apply:I
 
     .line 234
     .line 235

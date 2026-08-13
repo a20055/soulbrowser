@@ -95,7 +95,7 @@
     const/4 v2, 0x0
 
     .line 29
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->inapp_ads:I
+    sget v3, Lnet/kaki87/soul2/R$string;->inapp_ads:I
 
     .line 30
     .line 31
@@ -116,7 +116,7 @@
     const/4 v2, 0x1
 
     .line 40
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->greeting:I
+    sget v3, Lnet/kaki87/soul2/R$string;->greeting:I
 
     .line 41
     .line 42

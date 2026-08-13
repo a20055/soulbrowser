@@ -443,7 +443,7 @@
 
     .line 193
     .line 194
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->lock_reset_target:I
+    sget p2, Lnet/kaki87/soul2/R$string;->lock_reset_target:I
 
     .line 195
     .line 196

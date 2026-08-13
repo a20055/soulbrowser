@@ -70,35 +70,35 @@
     .locals 10
 
     .line 1
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->not_used:I
+    sget v0, Lnet/kaki87/soul2/R$string;->not_used:I
 
     .line 2
     .line 3
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->folder_dir:I
+    sget v1, Lnet/kaki87/soul2/R$string;->folder_dir:I
 
     .line 4
     .line 5
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->file:I
+    sget v2, Lnet/kaki87/soul2/R$string;->file:I
 
     .line 6
     .line 7
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->sort_data:I
+    sget v3, Lnet/kaki87/soul2/R$string;->sort_data:I
 
     .line 8
     .line 9
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->sort_ext:I
+    sget v4, Lnet/kaki87/soul2/R$string;->sort_ext:I
 
     .line 10
     .line 11
-    sget v5, Lcom/github/kaki87/soulbrowser/R$string;->sort_time:I
+    sget v5, Lnet/kaki87/soul2/R$string;->sort_time:I
 
     .line 12
     .line 13
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->domain_name:I
+    sget v6, Lnet/kaki87/soul2/R$string;->domain_name:I
 
     .line 14
     .line 15
-    sget v7, Lcom/github/kaki87/soulbrowser/R$string;->permission:I
+    sget v7, Lnet/kaki87/soul2/R$string;->permission:I
 
     .line 16
     .line 17
@@ -234,11 +234,11 @@
 
     .line 78
     .line 79
-    sget v8, Lcom/github/kaki87/soulbrowser/R$string;->sort_name:I
+    sget v8, Lnet/kaki87/soul2/R$string;->sort_name:I
 
     .line 80
     .line 81
-    sget v9, Lcom/github/kaki87/soulbrowser/R$string;->sort_size:I
+    sget v9, Lnet/kaki87/soul2/R$string;->sort_size:I
 
     .line 82
     .line 83

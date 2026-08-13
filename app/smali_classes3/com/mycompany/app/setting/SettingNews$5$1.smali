@@ -69,7 +69,7 @@
 
     .line 17
     .line 18
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->news_locale:I
+    sget v4, Lnet/kaki87/soul2/R$string;->news_locale:I
 
     .line 19
     .line 20

@@ -78,7 +78,7 @@
     .locals 1
 
     .line 1
-    sget v0, Lcom/github/kaki87/soulbrowser/R$style;->DialogBlackTheme:I
+    sget v0, Lnet/kaki87/soul2/R$style;->DialogBlackTheme:I
 
     .line 2
     .line 3

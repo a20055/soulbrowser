@@ -73,7 +73,7 @@
 
     .line 18
     :cond_0
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->down_complete:I
+    sget p1, Lnet/kaki87/soul2/R$string;->down_complete:I
 
     .line 19
     .line 20

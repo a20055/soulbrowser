@@ -964,7 +964,7 @@
     .line 16
     .line 17
     .line 18
-    const-string v1, "com.github.kaki87.soulbrowser.ACTION_DOWN_COMPLETE"
+    const-string v1, "net.kaki87.soul2.ACTION_DOWN_COMPLETE"
 
     .line 19
     .line 20

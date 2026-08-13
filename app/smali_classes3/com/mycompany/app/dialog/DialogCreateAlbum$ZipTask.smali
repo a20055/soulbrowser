@@ -256,7 +256,7 @@
 
     .line 113
     .line 114
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->create_album:I
+    sget v2, Lnet/kaki87/soul2/R$string;->create_album:I
 
     .line 115
     .line 116
@@ -1220,7 +1220,7 @@
 
     .line 150
     .line 151
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->retry:I
+    sget v2, Lnet/kaki87/soul2/R$string;->retry:I
 
     .line 152
     .line 153
@@ -1280,7 +1280,7 @@
 
     .line 180
     .line 181
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->list:I
+    sget v3, Lnet/kaki87/soul2/R$string;->list:I
 
     .line 182
     .line 183
@@ -1369,7 +1369,7 @@
 
     .line 223
     .line 224
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->list:I
+    sget v2, Lnet/kaki87/soul2/R$string;->list:I
 
     .line 225
     .line 226

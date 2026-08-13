@@ -630,7 +630,7 @@
 
     .line 168
     .line 169
-    sget v14, Lcom/github/kaki87/soulbrowser/R$drawable;->edit_cursor:I
+    sget v14, Lnet/kaki87/soul2/R$drawable;->edit_cursor:I
 
     .line 170
     .line 171
@@ -1580,7 +1580,7 @@
 
     .line 20
     .line 21
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->empty:I
+    sget v0, Lnet/kaki87/soul2/R$string;->empty:I
 
     .line 22
     .line 23
@@ -1609,7 +1609,7 @@
 
     .line 34
     .line 35
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->noti_invalid:I
+    sget v0, Lnet/kaki87/soul2/R$string;->noti_invalid:I
 
     .line 36
     .line 37

@@ -30,7 +30,7 @@
 
 # virtual methods
 .method public final run()V
-    .locals 18
+    .locals 19
 
     .line 1
     move-object/from16 v0, p0
@@ -391,7 +391,7 @@
     .line 182
     .line 183
     .line 184
-    sget v15, Lcom/mycompany/app/main/MainApp;->E1:I
+    sget v15, Lcom/mycompany/app/main/MainApp;->g1:I
 
     .line 185
     .line 186
@@ -460,6 +460,30 @@
     .line 221
     .line 222
     invoke-virtual {v6, v12, v15}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    new-instance v8, Lcom/mycompany/app/view/MyButtonImage;
+
+    invoke-direct {v8, v3}, Lcom/mycompany/app/view/MyButtonImage;-><init>(Landroid/content/Context;)V
+
+    invoke-virtual {v8, v5, v5, v5, v5}, Landroid/view/View;->setPadding(IIII)V
+
+    invoke-virtual {v8, v13}, Landroid/widget/ImageView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V
+
+    new-instance v15, Landroid/widget/FrameLayout$LayoutParams;
+
+    sget v0, Lcom/mycompany/app/main/MainApp;->g1:I
+
+    sget v10, Lcom/mycompany/app/main/MainApp;->b1:I
+
+    invoke-direct {v15, v0, v10}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
+
+    const v0, 0x800003
+
+    iput v0, v15, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
+
+    invoke-virtual {v6, v8, v15}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    move-object/from16 v18, v8
 
     .line 223
     .line 224
@@ -906,6 +930,10 @@
     .line 459
     .line 460
     iput-object v0, v1, Lcom/mycompany/app/dialog/DialogWebVie2;->w0:Lcom/mycompany/app/view/MyButtonImage;
+
+    move-object/from16 v0, v18
+
+    iput-object v0, v1, Lcom/mycompany/app/dialog/DialogWebVie2;->r1:Lcom/mycompany/app/view/MyButtonImage;
 
     .line 461
     .line 462

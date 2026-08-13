@@ -181,7 +181,7 @@
     .line 52
     :cond_3
     :goto_0
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->no_password:I
+    sget p2, Lnet/kaki87/soul2/R$string;->no_password:I
 
     .line 53
     .line 54

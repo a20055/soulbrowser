@@ -929,7 +929,7 @@
 
     .line 6
     .line 7
-    sget p2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_keyboard_arrow_up_black_24:I
+    sget p2, Lnet/kaki87/soul2/R$drawable;->outline_keyboard_arrow_up_black_24:I
 
     .line 8
     .line 9
@@ -937,7 +937,7 @@
 
     .line 10
     :cond_0
-    sget p2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_keyboard_arrow_up_dark_24:I
+    sget p2, Lnet/kaki87/soul2/R$drawable;->outline_keyboard_arrow_up_dark_24:I
 
     .line 11
     .line 12

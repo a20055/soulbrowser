@@ -154,7 +154,7 @@
 
     .line 56
     .line 57
-    sget v9, Lcom/github/kaki87/soulbrowser/R$string;->reinput:I
+    sget v9, Lnet/kaki87/soul2/R$string;->reinput:I
 
     .line 58
     .line 59

@@ -856,7 +856,7 @@
 
     .line 83
     .line 84
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->invalid_url:I
+    sget v2, Lnet/kaki87/soul2/R$string;->invalid_url:I
 
     .line 85
     .line 86
@@ -1000,7 +1000,7 @@
 
     .line 158
     .line 159
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->invalid_url:I
+    sget v2, Lnet/kaki87/soul2/R$string;->invalid_url:I
 
     .line 160
     .line 161

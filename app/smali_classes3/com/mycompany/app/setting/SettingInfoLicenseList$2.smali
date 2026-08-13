@@ -75,11 +75,11 @@
 
     .line 19
     .line 20
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->open_source:I
+    sget v1, Lnet/kaki87/soul2/R$string;->open_source:I
 
     .line 21
     .line 22
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->ok:I
+    sget v2, Lnet/kaki87/soul2/R$string;->ok:I
 
     .line 23
     .line 24

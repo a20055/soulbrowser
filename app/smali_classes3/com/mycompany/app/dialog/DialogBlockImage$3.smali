@@ -129,7 +129,7 @@
 
     .line 43
     .line 44
-    sget p3, Lcom/github/kaki87/soulbrowser/R$string;->blocked_image:I
+    sget p3, Lnet/kaki87/soul2/R$string;->blocked_image:I
 
     .line 45
     .line 46

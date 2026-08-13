@@ -115,7 +115,7 @@
     .line 41
     .line 42
     .line 43
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->round_guide_16:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->round_guide_16:I
 
     .line 44
     .line 45
@@ -279,7 +279,7 @@
 
     .line 126
     .line 127
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_pinch:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->outline_pinch:I
 
     .line 128
     .line 129
@@ -288,7 +288,7 @@
     .line 130
     .line 131
     .line 132
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->guide_pinch:I
+    sget v1, Lnet/kaki87/soul2/R$string;->guide_pinch:I
 
     .line 133
     .line 134

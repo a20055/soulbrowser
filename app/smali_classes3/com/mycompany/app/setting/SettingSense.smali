@@ -960,7 +960,7 @@
 
     .line 60
     .line 61
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_chevron_left_dark_24:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_chevron_left_dark_24:I
 
     .line 62
     .line 63
@@ -982,7 +982,7 @@
 
     .line 72
     .line 73
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_replay_dark_20:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_replay_dark_20:I
 
     .line 74
     .line 75
@@ -995,7 +995,7 @@
 
     .line 79
     .line 80
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_check_dark_20:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_check_dark_20:I
 
     .line 81
     .line 82
@@ -1058,7 +1058,7 @@
 
     .line 113
     .line 114
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_chevron_left_black_24:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_chevron_left_black_24:I
 
     .line 115
     .line 116
@@ -1080,7 +1080,7 @@
 
     .line 125
     .line 126
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_replay_black_20:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_replay_black_20:I
 
     .line 127
     .line 128
@@ -1093,7 +1093,7 @@
 
     .line 132
     .line 133
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_check_black_20:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_check_black_20:I
 
     .line 134
     .line 135
@@ -1195,7 +1195,7 @@
 
     .line 183
     .line 184
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_normal_dark:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->selector_normal_dark:I
 
     .line 185
     .line 186
@@ -1242,7 +1242,7 @@
 
     .line 207
     .line 208
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_normal:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->selector_normal:I
 
     .line 209
     .line 210
@@ -1372,35 +1372,35 @@
 
     .line 39
     .line 40
-    sget v2, Lcom/github/kaki87/soulbrowser/R$id;->set_icon_reset:I
+    sget v2, Lnet/kaki87/soul2/R$id;->set_icon_reset:I
 
     .line 41
     .line 42
-    sget v3, Lcom/github/kaki87/soulbrowser/R$id;->set_icon_apply:I
+    sget v3, Lnet/kaki87/soul2/R$id;->set_icon_apply:I
 
     .line 43
     .line 44
-    sget v9, Lcom/github/kaki87/soulbrowser/R$id;->area_view_1:I
+    sget v9, Lnet/kaki87/soul2/R$id;->area_view_1:I
 
     .line 45
     .line 46
-    sget v10, Lcom/github/kaki87/soulbrowser/R$id;->area_view_2:I
+    sget v10, Lnet/kaki87/soul2/R$id;->area_view_2:I
 
     .line 47
     .line 48
-    sget v11, Lcom/github/kaki87/soulbrowser/R$id;->area_view_3:I
+    sget v11, Lnet/kaki87/soul2/R$id;->area_view_3:I
 
     .line 49
     .line 50
-    sget v12, Lcom/github/kaki87/soulbrowser/R$id;->area_view_4:I
+    sget v12, Lnet/kaki87/soul2/R$id;->area_view_4:I
 
     .line 51
     .line 52
-    sget v13, Lcom/github/kaki87/soulbrowser/R$id;->set_cast_icon:I
+    sget v13, Lnet/kaki87/soul2/R$id;->set_cast_icon:I
 
     .line 53
     .line 54
-    sget v14, Lcom/github/kaki87/soulbrowser/R$id;->set_cast_ctrl:I
+    sget v14, Lnet/kaki87/soul2/R$id;->set_cast_ctrl:I
 
     .line 55
     .line 56

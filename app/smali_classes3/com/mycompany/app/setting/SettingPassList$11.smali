@@ -524,7 +524,7 @@
 
     .line 77
     .line 78
-    sget v0, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_public_black_24:I
+    sget v0, Lnet/kaki87/soul2/R$drawable;->outline_public_black_24:I
 
     .line 79
     .line 80
@@ -669,7 +669,7 @@
 
     .line 150
     :cond_7
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_public_black_24:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_public_black_24:I
 
     .line 151
     .line 152
@@ -696,7 +696,7 @@
 
     .line 164
     .line 165
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->items:I
+    sget v1, Lnet/kaki87/soul2/R$string;->items:I
 
     .line 166
     .line 167
@@ -704,7 +704,7 @@
 
     .line 168
     :cond_8
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->item:I
+    sget v1, Lnet/kaki87/soul2/R$string;->item:I
 
     .line 169
     .line 170

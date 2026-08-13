@@ -85,7 +85,7 @@
 
     .line 25
     .line 26
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->icon_color:I
+    sget v3, Lnet/kaki87/soul2/R$string;->icon_color:I
 
     .line 27
     .line 28
@@ -137,7 +137,7 @@
 
     .line 50
     .line 51
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->icon_color:I
+    sget v3, Lnet/kaki87/soul2/R$string;->icon_color:I
 
     .line 52
     .line 53

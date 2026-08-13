@@ -73,31 +73,31 @@
 
     .line 8
     .line 9
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->history_zero:I
+    sget v1, Lnet/kaki87/soul2/R$string;->history_zero:I
 
     .line 10
     .line 11
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->history_1day:I
+    sget v2, Lnet/kaki87/soul2/R$string;->history_1day:I
 
     .line 12
     .line 13
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->history_1week:I
+    sget v3, Lnet/kaki87/soul2/R$string;->history_1week:I
 
     .line 14
     .line 15
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->history_1mon:I
+    sget v4, Lnet/kaki87/soul2/R$string;->history_1mon:I
 
     .line 16
     .line 17
-    sget v5, Lcom/github/kaki87/soulbrowser/R$string;->history_6mon:I
+    sget v5, Lnet/kaki87/soul2/R$string;->history_6mon:I
 
     .line 18
     .line 19
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->history_1year:I
+    sget v6, Lnet/kaki87/soul2/R$string;->history_1year:I
 
     .line 20
     .line 21
-    sget v7, Lcom/github/kaki87/soulbrowser/R$string;->history_none:I
+    sget v7, Lnet/kaki87/soul2/R$string;->history_none:I
 
     .line 22
     .line 23
@@ -113,15 +113,15 @@
 
     .line 28
     .line 29
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->history_info_zero:I
+    sget v1, Lnet/kaki87/soul2/R$string;->history_info_zero:I
 
     .line 30
     .line 31
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->history_info_limit:I
+    sget v2, Lnet/kaki87/soul2/R$string;->history_info_limit:I
 
     .line 32
     .line 33
-    sget v7, Lcom/github/kaki87/soulbrowser/R$string;->history_info_none:I
+    sget v7, Lnet/kaki87/soul2/R$string;->history_info_none:I
 
     .line 34
     .line 35
@@ -284,7 +284,7 @@
 
     .line 26
     .line 27
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->canceling:I
+    sget v1, Lnet/kaki87/soul2/R$string;->canceling:I
 
     .line 28
     .line 29

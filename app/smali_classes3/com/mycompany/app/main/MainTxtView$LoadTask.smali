@@ -1369,7 +1369,7 @@
 
     .line 260
     .line 261
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->out_of_memory:I
+    sget v1, Lnet/kaki87/soul2/R$string;->out_of_memory:I
 
     .line 262
     .line 263

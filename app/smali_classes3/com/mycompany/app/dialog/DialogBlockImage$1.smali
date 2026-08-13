@@ -378,7 +378,7 @@
     .line 183
     .line 184
     .line 185
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->refresh:I
+    sget v1, Lnet/kaki87/soul2/R$string;->refresh:I
 
     .line 186
     .line 187

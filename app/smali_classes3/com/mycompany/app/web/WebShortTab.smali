@@ -50,7 +50,7 @@
     move-result-object p1
 
     .line 15
-    const-string v0, "com.github.kaki87.soulbrowser.ACTION_TAB_SECRET"
+    const-string v0, "net.kaki87.soul2.ACTION_TAB_SECRET"
 
     .line 16
     .line 17

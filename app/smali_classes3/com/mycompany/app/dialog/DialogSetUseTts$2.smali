@@ -69,7 +69,7 @@
 
     .line 17
     .line 18
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_settings_dark_20:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_settings_dark_20:I
 
     .line 19
     .line 20
@@ -100,7 +100,7 @@
 
     .line 33
     .line 34
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_settings_black_20:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_settings_black_20:I
 
     .line 35
     .line 36
@@ -136,11 +136,11 @@
 
     .line 52
     .line 53
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->tts_on:I
+    sget v4, Lnet/kaki87/soul2/R$string;->tts_on:I
 
     .line 54
     .line 55
-    sget v5, Lcom/github/kaki87/soulbrowser/R$string;->tts_info_1:I
+    sget v5, Lnet/kaki87/soul2/R$string;->tts_info_1:I
 
     .line 56
     .line 57
@@ -171,7 +171,7 @@
 
     .line 69
     .line 70
-    sget v5, Lcom/github/kaki87/soulbrowser/R$string;->detail_setting:I
+    sget v5, Lnet/kaki87/soul2/R$string;->detail_setting:I
 
     .line 71
     .line 72

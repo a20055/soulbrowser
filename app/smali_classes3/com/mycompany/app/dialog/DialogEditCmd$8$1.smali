@@ -133,7 +133,7 @@
 
     .line 48
     .line 49
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->empty:I
+    sget v3, Lnet/kaki87/soul2/R$string;->empty:I
 
     .line 50
     .line 51

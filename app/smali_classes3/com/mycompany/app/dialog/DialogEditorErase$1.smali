@@ -415,7 +415,7 @@
     .line 202
     .line 203
     .line 204
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->apply:I
+    sget v2, Lnet/kaki87/soul2/R$string;->apply:I
 
     .line 205
     .line 206

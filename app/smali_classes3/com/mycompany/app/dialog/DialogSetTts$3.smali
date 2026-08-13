@@ -169,7 +169,7 @@
 
     .line 65
     .line 66
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->wait_retry:I
+    sget p2, Lnet/kaki87/soul2/R$string;->wait_retry:I
 
     .line 67
     .line 68
@@ -257,7 +257,7 @@
 
     .line 107
     .line 108
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->auto_detect:I
+    sget v1, Lnet/kaki87/soul2/R$string;->auto_detect:I
 
     .line 109
     .line 110

@@ -1460,7 +1460,7 @@
     move-result-object p2
 
     .line 66
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->baseline_search_youtube:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->baseline_search_youtube:I
 
     .line 67
     .line 68

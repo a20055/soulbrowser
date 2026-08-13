@@ -73,7 +73,7 @@
 
     .line 19
     .line 20
-    sget v1, Lcom/github/kaki87/soulbrowser/R$mipmap;->ic_launcher:I
+    sget v1, Lnet/kaki87/soul2/R$mipmap;->ic_launcher:I
 
     .line 21
     .line 22

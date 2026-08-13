@@ -179,7 +179,7 @@
 
     .line 52
     :cond_2
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->home_page:I
+    sget p2, Lnet/kaki87/soul2/R$string;->home_page:I
 
     .line 53
     .line 54
@@ -208,7 +208,7 @@
 
     .line 64
     :cond_4
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->last_page:I
+    sget p2, Lnet/kaki87/soul2/R$string;->last_page:I
 
     .line 65
     .line 66

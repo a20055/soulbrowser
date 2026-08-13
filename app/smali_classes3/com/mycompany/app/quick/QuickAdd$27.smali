@@ -379,7 +379,7 @@
     .line 142
     .line 143
     .line 144
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->input_url:I
+    sget p2, Lnet/kaki87/soul2/R$string;->input_url:I
 
     .line 145
     .line 146

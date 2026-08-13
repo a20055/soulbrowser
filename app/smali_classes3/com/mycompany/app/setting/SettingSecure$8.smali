@@ -189,7 +189,7 @@
 
     .line 51
     .line 52
-    sget v5, Lcom/github/kaki87/soulbrowser/R$string;->only_secret:I
+    sget v5, Lnet/kaki87/soul2/R$string;->only_secret:I
 
     .line 53
     .line 54

@@ -79,7 +79,7 @@
 
     .line 20
     .line 21
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->pdf:I
+    sget v3, Lnet/kaki87/soul2/R$string;->pdf:I
 
     .line 22
     .line 23
@@ -94,7 +94,7 @@
 
     .line 26
     .line 27
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->zip:I
+    sget v3, Lnet/kaki87/soul2/R$string;->zip:I
 
     .line 28
     .line 29
@@ -102,7 +102,7 @@
 
     .line 30
     :cond_3
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->album:I
+    sget v3, Lnet/kaki87/soul2/R$string;->album:I
 
     .line 31
     .line 32

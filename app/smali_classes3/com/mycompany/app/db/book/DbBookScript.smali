@@ -4596,7 +4596,7 @@
     iput v1, v0, Lcom/mycompany/app/main/MainItem$ChildItem;->v:I
 
     .line 135
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_extension_black_24:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->outline_extension_black_24:I
 
     iput v1, v0, Lcom/mycompany/app/main/MainItem$ChildItem;->w:I
 

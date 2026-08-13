@@ -154,7 +154,7 @@
     .line 59
     .line 60
     .line 61
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->tv_cast:I
+    sget p2, Lnet/kaki87/soul2/R$string;->tv_cast:I
 
     .line 62
     .line 63
@@ -180,7 +180,7 @@
     .line 73
     .line 74
     .line 75
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->active_function:I
+    sget p2, Lnet/kaki87/soul2/R$string;->active_function:I
 
     .line 76
     .line 77
@@ -209,7 +209,7 @@
     move-result-object p1
 
     .line 90
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->setting:I
+    sget v1, Lnet/kaki87/soul2/R$string;->setting:I
 
     .line 91
     .line 92
@@ -363,7 +363,7 @@
 
     .line 47
     .line 48
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->no_found:I
+    sget v0, Lnet/kaki87/soul2/R$string;->no_found:I
 
     .line 49
     .line 50
@@ -406,7 +406,7 @@
 
     .line 68
     .line 69
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->file_found:I
+    sget v4, Lnet/kaki87/soul2/R$string;->file_found:I
 
     .line 70
     .line 71

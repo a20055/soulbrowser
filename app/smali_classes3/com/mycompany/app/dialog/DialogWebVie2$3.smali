@@ -154,7 +154,7 @@
 
     .line 58
     .line 59
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->empty:I
+    sget v3, Lnet/kaki87/soul2/R$string;->empty:I
 
     .line 60
     .line 61

@@ -73,7 +73,7 @@
 
     .line 19
     .line 20
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->icon_color:I
+    sget v3, Lnet/kaki87/soul2/R$string;->icon_color:I
 
     .line 21
     .line 22

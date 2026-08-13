@@ -448,15 +448,15 @@
     .line 10
     .line 11
     .line 12
-    sget v2, Lcom/github/kaki87/soulbrowser/R$id;->list_icon_frame:I
+    sget v2, Lnet/kaki87/soul2/R$id;->list_icon_frame:I
 
     .line 13
     .line 14
-    sget v3, Lcom/github/kaki87/soulbrowser/R$id;->list_bottom_view:I
+    sget v3, Lnet/kaki87/soul2/R$id;->list_bottom_view:I
 
     .line 15
     .line 16
-    sget v4, Lcom/github/kaki87/soulbrowser/R$id;->list_cast_icon:I
+    sget v4, Lnet/kaki87/soul2/R$id;->list_cast_icon:I
 
     .line 17
     .line 18
@@ -638,7 +638,7 @@
     .line 112
     .line 113
     .line 114
-    sget v15, Lcom/github/kaki87/soulbrowser/R$drawable;->logo_gray:I
+    sget v15, Lnet/kaki87/soul2/R$drawable;->logo_gray:I
 
     .line 115
     .line 116
@@ -720,7 +720,7 @@
     .line 156
     .line 157
     .line 158
-    sget v13, Lcom/github/kaki87/soulbrowser/R$string;->memo_guide:I
+    sget v13, Lnet/kaki87/soul2/R$string;->memo_guide:I
 
     .line 159
     .line 160

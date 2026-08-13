@@ -457,7 +457,7 @@
 
     .line 198
     .line 199
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->pdf:I
+    sget v0, Lnet/kaki87/soul2/R$string;->pdf:I
 
     .line 200
     .line 201
@@ -472,7 +472,7 @@
 
     .line 204
     .line 205
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->zip:I
+    sget v0, Lnet/kaki87/soul2/R$string;->zip:I
 
     .line 206
     .line 207
@@ -480,7 +480,7 @@
 
     .line 208
     :cond_b
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->album:I
+    sget v0, Lnet/kaki87/soul2/R$string;->album:I
 
     .line 209
     .line 210

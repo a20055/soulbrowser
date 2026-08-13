@@ -130,7 +130,7 @@
 
     .line 48
     :catch_0
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->not_supported:I
+    sget v2, Lnet/kaki87/soul2/R$string;->not_supported:I
 
     .line 49
     .line 50
@@ -143,7 +143,7 @@
 
     .line 54
     :catch_1
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->apps_none:I
+    sget v2, Lnet/kaki87/soul2/R$string;->apps_none:I
 
     .line 55
     .line 56

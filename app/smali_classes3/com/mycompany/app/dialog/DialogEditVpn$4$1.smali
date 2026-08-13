@@ -458,7 +458,7 @@
 
     .line 191
     .line 192
-    sget v5, Lcom/github/kaki87/soulbrowser/R$string;->noti_invalid:I
+    sget v5, Lnet/kaki87/soul2/R$string;->noti_invalid:I
 
     .line 193
     .line 194
@@ -509,7 +509,7 @@
 
     .line 215
     .line 216
-    sget v5, Lcom/github/kaki87/soulbrowser/R$string;->empty:I
+    sget v5, Lnet/kaki87/soul2/R$string;->empty:I
 
     .line 217
     .line 218

@@ -126,7 +126,7 @@
 
     .line 50
     .line 51
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->cancel:I
+    sget v1, Lnet/kaki87/soul2/R$string;->cancel:I
 
     .line 52
     .line 53
@@ -766,7 +766,7 @@
 
     .line 21
     .line 22
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->cancelled:I
+    sget v2, Lnet/kaki87/soul2/R$string;->cancelled:I
 
     .line 23
     .line 24
@@ -842,7 +842,7 @@
 
     .line 25
     .line 26
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->cancelled:I
+    sget v2, Lnet/kaki87/soul2/R$string;->cancelled:I
 
     .line 27
     .line 28
@@ -909,7 +909,7 @@
 
     .line 56
     .line 57
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->fail:I
+    sget v3, Lnet/kaki87/soul2/R$string;->fail:I
 
     .line 58
     .line 59
@@ -968,7 +968,7 @@
 
     .line 87
     .line 88
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->retry:I
+    sget v3, Lnet/kaki87/soul2/R$string;->retry:I
 
     .line 89
     .line 90
@@ -994,7 +994,7 @@
 
     .line 100
     .line 101
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->success:I
+    sget v2, Lnet/kaki87/soul2/R$string;->success:I
 
     .line 102
     .line 103
@@ -1021,7 +1021,7 @@
 
     .line 113
     .line 114
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->no_password:I
+    sget v2, Lnet/kaki87/soul2/R$string;->no_password:I
 
     .line 115
     .line 116

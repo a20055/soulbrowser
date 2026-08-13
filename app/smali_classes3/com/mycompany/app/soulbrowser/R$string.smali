@@ -1,10 +1,10 @@
-.class public final Lcom/github/kaki87/soulbrowser/R$string;
+.class public final Lnet/kaki87/soul2/R$string;
 .super Ljava/lang/Object;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingClass;
-    value = Lcom/github/kaki87/soulbrowser/R;
+    value = Lnet/kaki87/soul2/R;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -319,6 +319,8 @@
 .field public static brightness:I = 0x7f1200bb
 
 .field public static button_title:I = 0x7f1200bc
+
+.field public static bug_tracker:I = 0x7f12059a
 
 .field public static cache:I = 0x7f1200bd
 
@@ -1801,6 +1803,10 @@
 .field public static sort_user:I = 0x7f1204ae
 
 .field public static soul_home:I = 0x7f1204af
+
+.field public static soul2_info_text:I = 0x7f12059c
+
+.field public static source_code:I = 0x7f12059b
 
 .field public static space_guide:I = 0x7f1204b0
 

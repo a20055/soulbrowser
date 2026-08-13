@@ -249,7 +249,7 @@
 
     .line 17
     .line 18
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->quick_home:I
+    sget v6, Lnet/kaki87/soul2/R$string;->quick_home:I
 
     .line 19
     .line 20
@@ -300,7 +300,7 @@
 
     .line 42
     .line 43
-    sget v7, Lcom/github/kaki87/soulbrowser/R$string;->big_icon:I
+    sget v7, Lnet/kaki87/soul2/R$string;->big_icon:I
 
     .line 44
     .line 45
@@ -338,7 +338,7 @@
 
     .line 60
     .line 61
-    sget v8, Lcom/github/kaki87/soulbrowser/R$string;->add_icon:I
+    sget v8, Lnet/kaki87/soul2/R$string;->add_icon:I
 
     .line 62
     .line 63
@@ -372,7 +372,7 @@
 
     .line 76
     .line 77
-    sget v9, Lcom/github/kaki87/soulbrowser/R$string;->column_count:I
+    sget v9, Lnet/kaki87/soul2/R$string;->column_count:I
 
     .line 78
     .line 79
@@ -603,7 +603,7 @@
 
     .line 23
     .line 24
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->quick_access:I
+    sget p1, Lnet/kaki87/soul2/R$string;->quick_access:I
 
     .line 25
     .line 26

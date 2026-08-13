@@ -54,15 +54,15 @@
     .line 10
     .line 11
     :cond_0
-    sget v3, Lcom/github/kaki87/soulbrowser/R$id;->list_icon_frame:I
+    sget v3, Lnet/kaki87/soul2/R$id;->list_icon_frame:I
 
     .line 12
     .line 13
-    sget v4, Lcom/github/kaki87/soulbrowser/R$id;->list_bottom_view:I
+    sget v4, Lnet/kaki87/soul2/R$id;->list_bottom_view:I
 
     .line 14
     .line 15
-    sget v5, Lcom/github/kaki87/soulbrowser/R$id;->list_cast_icon:I
+    sget v5, Lnet/kaki87/soul2/R$id;->list_cast_icon:I
 
     .line 16
     .line 17
@@ -297,7 +297,7 @@
     .line 140
     .line 141
     .line 142
-    sget v15, Lcom/github/kaki87/soulbrowser/R$drawable;->logo_gray:I
+    sget v15, Lnet/kaki87/soul2/R$drawable;->logo_gray:I
 
     .line 143
     .line 144

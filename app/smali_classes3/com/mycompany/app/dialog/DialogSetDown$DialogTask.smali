@@ -891,7 +891,7 @@
     .line 110
     .line 111
     .line 112
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->apps_none:I
+    sget v1, Lnet/kaki87/soul2/R$string;->apps_none:I
 
     .line 113
     .line 114

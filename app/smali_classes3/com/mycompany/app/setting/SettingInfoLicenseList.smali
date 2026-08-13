@@ -1295,7 +1295,7 @@
     .line 2
     .line 3
     .line 4
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->license:I
+    sget p1, Lnet/kaki87/soul2/R$string;->license:I
 
     .line 5
     .line 6

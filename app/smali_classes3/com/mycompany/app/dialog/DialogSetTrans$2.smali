@@ -83,7 +83,7 @@
 
     .line 25
     .line 26
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->trans_logo_regular_white:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->trans_logo_regular_white:I
 
     .line 27
     .line 28
@@ -96,7 +96,7 @@
 
     .line 32
     .line 33
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_settings_dark_20:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_settings_dark_20:I
 
     .line 34
     .line 35
@@ -123,7 +123,7 @@
 
     .line 47
     .line 48
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_list_back_dark:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->selector_list_back_dark:I
 
     .line 49
     .line 50
@@ -168,7 +168,7 @@
 
     .line 71
     .line 72
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->trans_logo_regular_color:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->trans_logo_regular_color:I
 
     .line 73
     .line 74
@@ -181,7 +181,7 @@
 
     .line 78
     .line 79
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_settings_black_20:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_settings_black_20:I
 
     .line 80
     .line 81
@@ -207,7 +207,7 @@
 
     .line 92
     .line 93
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_list_back:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->selector_list_back:I
 
     .line 94
     .line 95
@@ -235,7 +235,7 @@
 
     .line 107
     .line 108
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->translate:I
+    sget v2, Lnet/kaki87/soul2/R$string;->translate:I
 
     .line 109
     .line 110
@@ -426,7 +426,7 @@
 
     .line 197
     .line 198
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->trans_detect:I
+    sget v6, Lnet/kaki87/soul2/R$string;->trans_detect:I
 
     .line 199
     .line 200
@@ -450,7 +450,7 @@
 
     .line 209
     .line 210
-    sget v7, Lcom/github/kaki87/soulbrowser/R$string;->locale:I
+    sget v7, Lnet/kaki87/soul2/R$string;->locale:I
 
     .line 211
     .line 212
@@ -478,7 +478,7 @@
 
     .line 223
     .line 224
-    sget v8, Lcom/github/kaki87/soulbrowser/R$string;->trans_icon_always:I
+    sget v8, Lnet/kaki87/soul2/R$string;->trans_icon_always:I
 
     .line 225
     .line 226
@@ -529,7 +529,7 @@
 
     .line 248
     .line 249
-    sget v8, Lcom/github/kaki87/soulbrowser/R$string;->trans_block_site:I
+    sget v8, Lnet/kaki87/soul2/R$string;->trans_block_site:I
 
     .line 250
     .line 251
@@ -557,7 +557,7 @@
 
     .line 262
     .line 263
-    sget v9, Lcom/github/kaki87/soulbrowser/R$string;->trans_block_page:I
+    sget v9, Lnet/kaki87/soul2/R$string;->trans_block_page:I
 
     .line 264
     .line 265
@@ -591,7 +591,7 @@
 
     .line 278
     .line 279
-    sget v10, Lcom/github/kaki87/soulbrowser/R$string;->trans_except:I
+    sget v10, Lnet/kaki87/soul2/R$string;->trans_except:I
 
     .line 280
     .line 281

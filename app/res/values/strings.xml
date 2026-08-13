@@ -82,10 +82,11 @@ Please try again later."</string>
     <string name="app_exit">Exit app</string>
     <string name="app_keyboard">Keyboard activation on app startup</string>
     <string name="app_lock">App lock</string>
-    <string name="app_name">Soul Rebuild</string>
+    <string name="app_name">Soul2 Browser</string>
     <string name="app_restart">You need to restart the app.</string>
     <string name="app_site">Open in browser</string>
     <string name="app_ver">App version</string>
+    <string name="bug_tracker">Bug tracker</string>
     <string name="appbar_scrolling_view_behavior">com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior</string>
     <string name="apply">Apply</string>
     <string name="apply_pass_equal">Applied equally to others</string>
@@ -1136,6 +1137,7 @@ Please try again later."</string>
     <string name="setting">Settings</string>
     <string name="share">Share</string>
     <string name="share_app">Recommend to a friend</string>
+    <string name="source_code">Source code</string>
     <string name="share_image">Share image</string>
     <string name="share_img_url">Share image URL</string>
     <string name="share_limit">Up to 100 supported</string>

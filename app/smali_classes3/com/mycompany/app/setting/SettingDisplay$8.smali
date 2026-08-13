@@ -152,7 +152,7 @@
 
     .line 38
     .line 39
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->site_theme_info:I
+    sget v6, Lnet/kaki87/soul2/R$string;->site_theme_info:I
 
     .line 40
     .line 41
@@ -191,7 +191,7 @@
 
     .line 53
     .line 54
-    sget v9, Lcom/github/kaki87/soulbrowser/R$string;->header_title:I
+    sget v9, Lnet/kaki87/soul2/R$string;->header_title:I
 
     .line 55
     .line 56
@@ -232,7 +232,7 @@
 
     .line 74
     .line 75
-    sget v14, Lcom/github/kaki87/soulbrowser/R$string;->header_color:I
+    sget v14, Lnet/kaki87/soul2/R$string;->header_color:I
 
     .line 76
     .line 77

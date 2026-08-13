@@ -80,7 +80,7 @@
 
     .line 21
     .line 22
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->image:I
+    sget v2, Lnet/kaki87/soul2/R$string;->image:I
 
     .line 23
     .line 24
@@ -95,7 +95,7 @@
 
     .line 27
     .line 28
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->audio:I
+    sget v2, Lnet/kaki87/soul2/R$string;->audio:I
 
     .line 29
     .line 30
@@ -103,7 +103,7 @@
 
     .line 31
     :cond_3
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->video:I
+    sget v2, Lnet/kaki87/soul2/R$string;->video:I
 
     .line 32
     .line 33

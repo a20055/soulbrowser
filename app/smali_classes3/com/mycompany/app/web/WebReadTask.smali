@@ -1325,7 +1325,7 @@
 
     .line 512
     .line 513
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->reader_empty:I
+    sget v1, Lnet/kaki87/soul2/R$string;->reader_empty:I
 
     .line 514
     .line 515

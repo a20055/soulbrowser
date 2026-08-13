@@ -33,7 +33,7 @@
     .locals 3
 
     .line 1
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->invalid_file:I
+    sget v0, Lnet/kaki87/soul2/R$string;->invalid_file:I
 
     .line 2
     .line 3

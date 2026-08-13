@@ -106,7 +106,7 @@
     .line 36
     .line 37
     .line 38
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->round_guide_8:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->round_guide_8:I
 
     .line 39
     .line 40
@@ -292,7 +292,7 @@
 
     .line 137
     .line 138
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->sort_guide_1:I
+    sget v1, Lnet/kaki87/soul2/R$string;->sort_guide_1:I
 
     .line 139
     .line 140
@@ -301,7 +301,7 @@
     .line 141
     .line 142
     .line 143
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->sort_guide_2:I
+    sget v1, Lnet/kaki87/soul2/R$string;->sort_guide_2:I
 
     .line 144
     .line 145

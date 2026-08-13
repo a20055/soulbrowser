@@ -150,7 +150,7 @@
 
     .line 54
     .line 55
-    sget p3, Lcom/github/kaki87/soulbrowser/R$string;->order_ascend:I
+    sget p3, Lnet/kaki87/soul2/R$string;->order_ascend:I
 
     .line 56
     .line 57
@@ -175,7 +175,7 @@
 
     .line 67
     .line 68
-    sget p3, Lcom/github/kaki87/soulbrowser/R$string;->order_descend:I
+    sget p3, Lnet/kaki87/soul2/R$string;->order_descend:I
 
     .line 69
     .line 70

@@ -45,7 +45,7 @@
 
     .line 6
     .line 7
-    sget v2, Lcom/github/kaki87/soulbrowser/R$anim;->ic_rotate:I
+    sget v2, Lnet/kaki87/soul2/R$anim;->ic_rotate:I
 
     .line 8
     .line 9

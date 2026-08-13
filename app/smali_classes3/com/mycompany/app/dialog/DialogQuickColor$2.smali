@@ -156,7 +156,7 @@
 
     .line 60
     .line 61
-    sget v6, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_check_white_24:I
+    sget v6, Lnet/kaki87/soul2/R$drawable;->outline_check_white_24:I
 
     .line 62
     .line 63

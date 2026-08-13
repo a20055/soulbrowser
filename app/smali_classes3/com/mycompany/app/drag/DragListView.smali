@@ -397,7 +397,7 @@
 
     .line 127
     .line 128
-    sget v5, Lcom/github/kaki87/soulbrowser/R$id;->item_drag:I
+    sget v5, Lnet/kaki87/soul2/R$id;->item_drag:I
 
     .line 129
     .line 130

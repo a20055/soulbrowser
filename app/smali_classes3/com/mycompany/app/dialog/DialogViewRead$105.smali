@@ -75,7 +75,7 @@
 
     .line 14
     .line 15
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->wait_retry:I
+    sget v0, Lnet/kaki87/soul2/R$string;->wait_retry:I
 
     .line 16
     .line 17
@@ -112,7 +112,7 @@
 
     .line 32
     .line 33
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->play_error:I
+    sget v0, Lnet/kaki87/soul2/R$string;->play_error:I
 
     .line 34
     .line 35

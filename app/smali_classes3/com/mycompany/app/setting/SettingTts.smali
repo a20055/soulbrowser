@@ -367,7 +367,7 @@
     .line 6
     .line 7
     .line 8
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->stop_icon_info:I
+    sget v2, Lnet/kaki87/soul2/R$string;->stop_icon_info:I
 
     .line 9
     .line 10
@@ -393,7 +393,7 @@
     .line 20
     .line 21
     .line 22
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->drag_move_guide:I
+    sget v2, Lnet/kaki87/soul2/R$string;->drag_move_guide:I
 
     .line 23
     .line 24
@@ -467,11 +467,11 @@
 
     .line 59
     .line 60
-    sget v13, Lcom/github/kaki87/soulbrowser/R$string;->tts_on:I
+    sget v13, Lnet/kaki87/soul2/R$string;->tts_on:I
 
     .line 61
     .line 62
-    sget v14, Lcom/github/kaki87/soulbrowser/R$string;->tts_info_1:I
+    sget v14, Lnet/kaki87/soul2/R$string;->tts_info_1:I
 
     .line 63
     .line 64
@@ -503,7 +503,7 @@
 
     .line 77
     .line 78
-    sget v14, Lcom/github/kaki87/soulbrowser/R$string;->detail_setting:I
+    sget v14, Lnet/kaki87/soul2/R$string;->detail_setting:I
 
     .line 79
     .line 80
@@ -552,7 +552,7 @@
 
     .line 102
     .line 103
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->stop_icon:I
+    sget v4, Lnet/kaki87/soul2/R$string;->stop_icon:I
 
     .line 104
     .line 105
@@ -577,7 +577,7 @@
 
     .line 115
     .line 116
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->icon_color:I
+    sget v6, Lnet/kaki87/soul2/R$string;->icon_color:I
 
     .line 117
     .line 118
@@ -779,7 +779,7 @@
 
     .line 20
     .line 21
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->tts_mode:I
+    sget p1, Lnet/kaki87/soul2/R$string;->tts_mode:I
 
     .line 22
     .line 23

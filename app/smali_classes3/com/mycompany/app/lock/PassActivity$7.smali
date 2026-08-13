@@ -128,7 +128,7 @@
 
     .line 46
     .line 47
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->continue_input:I
+    sget v2, Lnet/kaki87/soul2/R$string;->continue_input:I
 
     .line 48
     .line 49

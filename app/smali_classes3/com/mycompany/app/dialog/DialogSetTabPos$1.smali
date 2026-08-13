@@ -54,11 +54,11 @@
     .line 10
     .line 11
     :cond_0
-    sget v3, Lcom/github/kaki87/soulbrowser/R$id;->item_frame_view:I
+    sget v3, Lnet/kaki87/soul2/R$id;->item_frame_view:I
 
     .line 12
     .line 13
-    sget v4, Lcom/github/kaki87/soulbrowser/R$id;->item_title_view:I
+    sget v4, Lnet/kaki87/soul2/R$id;->item_title_view:I
 
     .line 14
     .line 15
@@ -903,7 +903,7 @@
     move-result-object v10
 
     .line 462
-    sget v15, Lcom/github/kaki87/soulbrowser/R$string;->show_tab_bar:I
+    sget v15, Lnet/kaki87/soul2/R$string;->show_tab_bar:I
 
     .line 463
     .line 464
@@ -996,7 +996,7 @@
     .line 507
     .line 508
     .line 509
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->apply:I
+    sget v2, Lnet/kaki87/soul2/R$string;->apply:I
 
     .line 510
     .line 511

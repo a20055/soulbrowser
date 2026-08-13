@@ -822,7 +822,7 @@
 
     .line 309
     .line 310
-    sget v14, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_verified_user_black_24:I
+    sget v14, Lnet/kaki87/soul2/R$drawable;->outline_verified_user_black_24:I
 
     .line 311
     .line 312

@@ -89,7 +89,7 @@
 
     .line 27
     .line 28
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->share_limit:I
+    sget p1, Lnet/kaki87/soul2/R$string;->share_limit:I
 
     .line 29
     .line 30

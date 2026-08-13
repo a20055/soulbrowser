@@ -139,7 +139,7 @@
 
     .line 51
     .line 52
-    sget v10, Lcom/github/kaki87/soulbrowser/R$string;->reinput:I
+    sget v10, Lnet/kaki87/soul2/R$string;->reinput:I
 
     .line 53
     .line 54
@@ -197,7 +197,7 @@
 
     .line 78
     .line 79
-    sget v10, Lcom/github/kaki87/soulbrowser/R$string;->input:I
+    sget v10, Lnet/kaki87/soul2/R$string;->input:I
 
     .line 80
     .line 81

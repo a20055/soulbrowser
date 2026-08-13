@@ -77,7 +77,7 @@
 
     if-eqz v1, :cond_url
 
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->empty:I
+    sget p1, Lnet/kaki87/soul2/R$string;->empty:I
 
     invoke-static {p0, p1}, Lcom/mycompany/app/main/MainUtil;->e8(Landroid/content/Context;I)V
 
@@ -92,7 +92,7 @@
 
     invoke-virtual {p0}, Lcom/mycompany/app/web/WebViewActivity;->U4()V
 
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->set_homepage_confirm:I
+    sget v1, Lnet/kaki87/soul2/R$string;->set_homepage_confirm:I
 
     invoke-virtual {p0, v1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 

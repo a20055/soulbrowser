@@ -935,7 +935,7 @@
 
     .line 398
     .line 399
-    sget v13, Lcom/github/kaki87/soulbrowser/R$string;->folder_dir:I
+    sget v13, Lnet/kaki87/soul2/R$string;->folder_dir:I
 
     .line 400
     .line 401

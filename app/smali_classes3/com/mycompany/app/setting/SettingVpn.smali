@@ -113,7 +113,7 @@
     move-result-object p2
 
     .line 31
-    sget v1, Lcom/github/kaki87/soulbrowser/R$array;->names:I
+    sget v1, Lnet/kaki87/soul2/R$array;->names:I
 
     .line 32
     .line 33
@@ -362,11 +362,11 @@
 
     .line 25
     .line 26
-    sget v12, Lcom/github/kaki87/soulbrowser/R$string;->vpn:I
+    sget v12, Lnet/kaki87/soul2/R$string;->vpn:I
 
     .line 27
     .line 28
-    sget v13, Lcom/github/kaki87/soulbrowser/R$string;->not_support_locale:I
+    sget v13, Lnet/kaki87/soul2/R$string;->not_support_locale:I
 
     .line 29
     .line 30
@@ -415,7 +415,7 @@
 
     .line 52
     .line 53
-    sget v12, Lcom/github/kaki87/soulbrowser/R$string;->vpn_server:I
+    sget v12, Lnet/kaki87/soul2/R$string;->vpn_server:I
 
     .line 54
     .line 55
@@ -450,7 +450,7 @@
 
     .line 69
     .line 70
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->visit_site:I
+    sget v2, Lnet/kaki87/soul2/R$string;->visit_site:I
 
     .line 71
     .line 72
@@ -565,7 +565,7 @@
     move-result-object v0
 
     .line 37
-    sget v2, Lcom/github/kaki87/soulbrowser/R$array;->names:I
+    sget v2, Lnet/kaki87/soul2/R$array;->names:I
 
     .line 38
     .line 39
@@ -628,7 +628,7 @@
 
     .line 62
     .line 63
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->name0:I
+    sget v0, Lnet/kaki87/soul2/R$string;->name0:I
 
     .line 64
     .line 65
@@ -722,7 +722,7 @@
     move-result-object v0
 
     .line 35
-    sget v2, Lcom/github/kaki87/soulbrowser/R$array;->server_websites:I
+    sget v2, Lnet/kaki87/soul2/R$array;->server_websites:I
 
     .line 36
     .line 37
@@ -785,7 +785,7 @@
 
     .line 60
     .line 61
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->website0:I
+    sget v0, Lnet/kaki87/soul2/R$string;->website0:I
 
     .line 62
     .line 63
@@ -974,7 +974,7 @@
 
     .line 60
     .line 61
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->vpn_active:I
+    sget p1, Lnet/kaki87/soul2/R$string;->vpn_active:I
 
     .line 62
     .line 63
@@ -1336,7 +1336,7 @@
     .line 11
     .line 12
     .line 13
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->vpn:I
+    sget p1, Lnet/kaki87/soul2/R$string;->vpn:I
 
     .line 14
     .line 15

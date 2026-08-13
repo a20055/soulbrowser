@@ -106,7 +106,7 @@
 
     .line 36
     .line 37
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->exist_name:I
+    sget v2, Lnet/kaki87/soul2/R$string;->exist_name:I
 
     .line 38
     .line 39
@@ -173,7 +173,7 @@
 
     .line 69
     .line 70
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->check_format:I
+    sget v3, Lnet/kaki87/soul2/R$string;->check_format:I
 
     .line 71
     .line 72

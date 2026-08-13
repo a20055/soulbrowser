@@ -56,7 +56,7 @@
 
     .line 2
     .line 3
-    sget v0, Lcom/github/kaki87/soulbrowser/R$style;->DialogNoaniTheme:I
+    sget v0, Lnet/kaki87/soul2/R$style;->DialogNoaniTheme:I
 
     .line 4
     .line 5
@@ -245,7 +245,7 @@
 
     .line 15
     .line 16
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->ads_empty:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->ads_empty:I
 
     .line 17
     .line 18
@@ -258,7 +258,7 @@
 
     .line 22
     .line 23
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->ads_retry:I
+    sget v1, Lnet/kaki87/soul2/R$string;->ads_retry:I
 
     .line 24
     .line 25
@@ -368,7 +368,7 @@
 
     .line 17
     .line 18
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->waiting:I
+    sget v0, Lnet/kaki87/soul2/R$string;->waiting:I
 
     .line 19
     .line 20

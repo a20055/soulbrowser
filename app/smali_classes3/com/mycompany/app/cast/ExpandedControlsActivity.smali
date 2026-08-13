@@ -52,7 +52,7 @@
     move-result-object v0
 
     .line 8
-    sget v1, Lcom/github/kaki87/soulbrowser/R$menu;->expanded_controller:I
+    sget v1, Lnet/kaki87/soul2/R$menu;->expanded_controller:I
 
     .line 9
     .line 10
@@ -61,7 +61,7 @@
     .line 11
     .line 12
     .line 13
-    sget v0, Lcom/github/kaki87/soulbrowser/R$id;->media_route_menu_item:I
+    sget v0, Lnet/kaki87/soul2/R$id;->media_route_menu_item:I
 
     .line 14
     .line 15

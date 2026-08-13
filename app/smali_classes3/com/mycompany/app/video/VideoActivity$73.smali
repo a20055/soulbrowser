@@ -343,7 +343,7 @@
 
     .line 136
     :cond_8
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->locale:I
+    sget v3, Lnet/kaki87/soul2/R$string;->locale:I
 
     .line 137
     .line 138

@@ -339,7 +339,7 @@
 
     .line 151
     .line 152
-    sget v8, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_offline_pin_black_24:I
+    sget v8, Lnet/kaki87/soul2/R$drawable;->outline_offline_pin_black_24:I
 
     .line 153
     .line 154

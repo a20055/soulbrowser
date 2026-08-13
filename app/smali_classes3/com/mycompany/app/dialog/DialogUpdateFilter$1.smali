@@ -54,15 +54,15 @@
     .line 10
     .line 11
     :cond_0
-    sget v3, Lcom/github/kaki87/soulbrowser/R$id;->item_frame_view:I
+    sget v3, Lnet/kaki87/soul2/R$id;->item_frame_view:I
 
     .line 12
     .line 13
-    sget v4, Lcom/github/kaki87/soulbrowser/R$id;->item_info_view:I
+    sget v4, Lnet/kaki87/soul2/R$id;->item_info_view:I
 
     .line 14
     .line 15
-    sget v5, Lcom/github/kaki87/soulbrowser/R$id;->item_count_view:I
+    sget v5, Lnet/kaki87/soul2/R$id;->item_count_view:I
 
     .line 16
     .line 17
@@ -402,7 +402,7 @@
     move-result-object v10
 
     .line 195
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->size:I
+    sget v6, Lnet/kaki87/soul2/R$string;->size:I
 
     .line 196
     .line 197
@@ -705,7 +705,7 @@
     .line 352
     .line 353
     .line 354
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->skip:I
+    sget v6, Lnet/kaki87/soul2/R$string;->skip:I
 
     .line 355
     .line 356
@@ -787,7 +787,7 @@
     .line 394
     .line 395
     .line 396
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->cancel:I
+    sget v4, Lnet/kaki87/soul2/R$string;->cancel:I
 
     .line 397
     .line 398

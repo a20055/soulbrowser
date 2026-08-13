@@ -75,7 +75,7 @@
 
     .line 19
     .line 20
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->ok:I
+    sget v2, Lnet/kaki87/soul2/R$string;->ok:I
 
     .line 21
     .line 22

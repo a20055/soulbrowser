@@ -82,7 +82,7 @@
 
     .line 18
     .line 19
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->server_error:I
+    sget v1, Lnet/kaki87/soul2/R$string;->server_error:I
 
     .line 20
     .line 21
@@ -106,7 +106,7 @@
 
     .line 29
     .line 30
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->invalid_url:I
+    sget v1, Lnet/kaki87/soul2/R$string;->invalid_url:I
 
     .line 31
     .line 32
@@ -142,7 +142,7 @@
 
     .line 46
     .line 47
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->live_fail:I
+    sget v1, Lnet/kaki87/soul2/R$string;->live_fail:I
 
     .line 48
     .line 49
@@ -150,7 +150,7 @@
 
     .line 50
     :cond_3
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->server_error:I
+    sget v1, Lnet/kaki87/soul2/R$string;->server_error:I
 
     .line 51
     .line 52
@@ -164,7 +164,7 @@
 
     .line 56
     :cond_4
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->down_complete:I
+    sget v1, Lnet/kaki87/soul2/R$string;->down_complete:I
 
     .line 57
     .line 58

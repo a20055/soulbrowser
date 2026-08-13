@@ -109,7 +109,7 @@
 
     .line 30
     .line 31
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->time_s:I
+    sget p2, Lnet/kaki87/soul2/R$string;->time_s:I
 
     .line 32
     .line 33

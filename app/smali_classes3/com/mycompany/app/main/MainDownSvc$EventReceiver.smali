@@ -92,7 +92,7 @@
 
     .line 24
     :sswitch_0
-    const-string v0, "com.github.kaki87.soulbrowser.ACTION_DOWN_EXIT"
+    const-string v0, "net.kaki87.soul2.ACTION_DOWN_EXIT"
 
     .line 25
     .line 26
@@ -119,7 +119,7 @@
 
     .line 35
     :sswitch_1
-    const-string v0, "com.github.kaki87.soulbrowser.ACTION_DOWN_RETRY"
+    const-string v0, "net.kaki87.soul2.ACTION_DOWN_RETRY"
 
     .line 36
     .line 37
@@ -146,7 +146,7 @@
 
     .line 46
     :sswitch_2
-    const-string v0, "com.github.kaki87.soulbrowser.ACTION_DOWN_PAUSE"
+    const-string v0, "net.kaki87.soul2.ACTION_DOWN_PAUSE"
 
     .line 47
     .line 48
@@ -173,7 +173,7 @@
 
     .line 57
     :sswitch_3
-    const-string v0, "com.github.kaki87.soulbrowser.ACTION_IMAGE_CANCEL"
+    const-string v0, "net.kaki87.soul2.ACTION_IMAGE_CANCEL"
 
     .line 58
     .line 59
@@ -200,7 +200,7 @@
 
     .line 68
     :sswitch_4
-    const-string v0, "com.github.kaki87.soulbrowser.ACTION_DOWN_CANCEL"
+    const-string v0, "net.kaki87.soul2.ACTION_DOWN_CANCEL"
 
     .line 69
     .line 70
@@ -563,12 +563,12 @@
     :sswitch_data_0
     .sparse-switch
         -0x7ed8ea7f -> :sswitch_6
+        -0x7c712537 -> :sswitch_2
+        -0x7c532885 -> :sswitch_1
         -0x56ac2893 -> :sswitch_5
-        -0x317ae4a2 -> :sswitch_4
-        0x31a5c837 -> :sswitch_3
-        0x6a798872 -> :sswitch_2
-        0x6a978524 -> :sswitch_1
-        0x7f499302 -> :sswitch_0
+        -0x4e5ae635 -> :sswitch_0
+        -0x27e5ec19 -> :sswitch_4
+        0x5aafe0ce -> :sswitch_3
     .end sparse-switch
 
     .line 234

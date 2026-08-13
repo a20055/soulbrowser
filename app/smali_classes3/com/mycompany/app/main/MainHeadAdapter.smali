@@ -181,7 +181,7 @@
     .line 12
     .line 13
     .line 14
-    sget p1, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_check_white_24:I
+    sget p1, Lnet/kaki87/soul2/R$drawable;->outline_check_white_24:I
 
     .line 15
     .line 16

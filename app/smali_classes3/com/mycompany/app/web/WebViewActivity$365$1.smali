@@ -96,7 +96,7 @@
 
     .line 31
     :cond_0
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->down_complete:I
+    sget v0, Lnet/kaki87/soul2/R$string;->down_complete:I
 
     .line 32
     .line 33

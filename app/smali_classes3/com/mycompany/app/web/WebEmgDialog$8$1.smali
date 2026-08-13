@@ -153,7 +153,7 @@
 
     .line 58
     .line 59
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->wait_retry:I
+    sget v2, Lnet/kaki87/soul2/R$string;->wait_retry:I
 
     .line 60
     .line 61
@@ -486,7 +486,7 @@
 
     .line 215
     .line 216
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->invalid_path:I
+    sget v2, Lnet/kaki87/soul2/R$string;->invalid_path:I
 
     .line 217
     .line 218

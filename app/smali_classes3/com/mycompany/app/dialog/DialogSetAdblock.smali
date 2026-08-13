@@ -306,11 +306,11 @@
 
     .line 71
     .line 72
-    sget v16, Lcom/github/kaki87/soulbrowser/R$string;->ads_block:I
+    sget v16, Lnet/kaki87/soul2/R$string;->ads_block:I
 
     .line 73
     .line 74
-    sget v17, Lcom/github/kaki87/soulbrowser/R$string;->ads_block_info:I
+    sget v17, Lnet/kaki87/soul2/R$string;->ads_block_info:I
 
     .line 75
     .line 76
@@ -360,7 +360,7 @@
 
     .line 98
     .line 99
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->ads_allow_site:I
+    sget v4, Lnet/kaki87/soul2/R$string;->ads_allow_site:I
 
     .line 100
     .line 101
@@ -407,7 +407,7 @@
 
     .line 120
     .line 121
-    sget v10, Lcom/github/kaki87/soulbrowser/R$string;->ads_allow_page:I
+    sget v10, Lnet/kaki87/soul2/R$string;->ads_allow_page:I
 
     .line 122
     .line 123

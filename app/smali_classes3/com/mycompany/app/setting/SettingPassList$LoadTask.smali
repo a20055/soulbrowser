@@ -967,7 +967,7 @@
 
     .line 100
     .line 101
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->import_no_password:I
+    sget v1, Lnet/kaki87/soul2/R$string;->import_no_password:I
 
     .line 102
     .line 103

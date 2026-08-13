@@ -45,7 +45,7 @@
 
     .line 6
     .line 7
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->play_error:I
+    sget p1, Lnet/kaki87/soul2/R$string;->play_error:I
 
     .line 8
     .line 9

@@ -107,7 +107,7 @@
 
     .line 39
     .line 40
-    sget v6, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_normal_dark:I
+    sget v6, Lnet/kaki87/soul2/R$drawable;->selector_normal_dark:I
 
     .line 41
     .line 42
@@ -151,7 +151,7 @@
 
     .line 62
     .line 63
-    sget v6, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_normal:I
+    sget v6, Lnet/kaki87/soul2/R$drawable;->selector_normal:I
 
     .line 64
     .line 65
@@ -408,7 +408,7 @@
 
     .line 192
     .line 193
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->user_agent:I
+    sget v2, Lnet/kaki87/soul2/R$string;->user_agent:I
 
     .line 194
     .line 195

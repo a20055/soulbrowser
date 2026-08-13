@@ -212,7 +212,7 @@
 
     .line 16
     .line 17
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->invalid_path:I
+    sget p1, Lnet/kaki87/soul2/R$string;->invalid_path:I
 
     .line 18
     .line 19
@@ -484,7 +484,7 @@
 
     .line 20
     .line 21
-    sget v5, Lcom/github/kaki87/soulbrowser/R$string;->file_added:I
+    sget v5, Lnet/kaki87/soul2/R$string;->file_added:I
 
     .line 22
     .line 23
@@ -553,7 +553,7 @@
 
     .line 54
     .line 55
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->no_added:I
+    sget p1, Lnet/kaki87/soul2/R$string;->no_added:I
 
     .line 56
     .line 57

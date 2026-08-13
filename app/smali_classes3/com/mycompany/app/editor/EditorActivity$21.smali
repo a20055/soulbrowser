@@ -93,7 +93,7 @@
 
     .line 29
     .line 30
-    sget v2, Lcom/github/kaki87/soulbrowser/R$anim;->ic_slide_out:I
+    sget v2, Lnet/kaki87/soul2/R$anim;->ic_slide_out:I
 
     .line 31
     .line 32

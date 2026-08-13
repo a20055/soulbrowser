@@ -77,7 +77,7 @@
 
     .line 21
     .line 22
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->save_empty:I
+    sget v1, Lnet/kaki87/soul2/R$string;->save_empty:I
 
     .line 23
     .line 24

@@ -50,7 +50,7 @@
     .line 8
     .line 9
     :cond_0
-    sget v2, Lcom/github/kaki87/soulbrowser/R$id;->item_msg_view:I
+    sget v2, Lnet/kaki87/soul2/R$id;->item_msg_view:I
 
     .line 10
     .line 11

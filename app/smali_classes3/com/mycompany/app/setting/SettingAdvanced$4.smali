@@ -180,7 +180,7 @@
 
     .line 69
     .line 70
-    sget p3, Lcom/github/kaki87/soulbrowser/R$string;->js_black:I
+    sget p3, Lnet/kaki87/soul2/R$string;->js_black:I
 
     .line 71
     .line 72

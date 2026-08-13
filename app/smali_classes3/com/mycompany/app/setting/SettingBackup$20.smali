@@ -154,7 +154,7 @@
 
     .line 46
     .line 47
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->fail:I
+    sget p1, Lnet/kaki87/soul2/R$string;->fail:I
 
     .line 48
     .line 49

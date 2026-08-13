@@ -85,7 +85,7 @@
 
     .line 21
     :sswitch_0
-    const-string p2, "com.github.kaki87.soulbrowser.ACTION_VIDEO_PLAY"
+    const-string p2, "net.kaki87.soul2.ACTION_VIDEO_PLAY"
 
     .line 22
     .line 23
@@ -112,7 +112,7 @@
 
     .line 32
     :sswitch_1
-    const-string p2, "com.github.kaki87.soulbrowser.ACTION_VIDEO_FRWD"
+    const-string p2, "net.kaki87.soul2.ACTION_VIDEO_FRWD"
 
     .line 33
     .line 34
@@ -139,7 +139,7 @@
 
     .line 43
     :sswitch_2
-    const-string p2, "com.github.kaki87.soulbrowser.ACTION_VIDEO_FFWD"
+    const-string p2, "net.kaki87.soul2.ACTION_VIDEO_FFWD"
 
     .line 44
     .line 45
@@ -166,7 +166,7 @@
 
     .line 54
     :sswitch_3
-    const-string p2, "com.github.kaki87.soulbrowser.ACTION_MUSIC_PAUSE"
+    const-string p2, "net.kaki87.soul2.ACTION_MUSIC_PAUSE"
 
     .line 55
     .line 56
@@ -261,10 +261,10 @@
     .line 95
     :sswitch_data_0
     .sparse-switch
-        -0x2cc89e3d -> :sswitch_3
-        0x71c25d6a -> :sswitch_2
-        0x71c28a76 -> :sswitch_1
-        0x71c6fd11 -> :sswitch_0
+        -0x7528503f -> :sswitch_2
+        -0x75282333 -> :sswitch_1
+        -0x7523b098 -> :sswitch_0
+        -0x2333a5b4 -> :sswitch_3
     .end sparse-switch
 
     .line 96

@@ -144,7 +144,7 @@
 
     .line 32
     .line 33
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->tab_add_last:I
+    sget v0, Lnet/kaki87/soul2/R$string;->tab_add_last:I
 
     .line 34
     .line 35
@@ -152,7 +152,7 @@
 
     .line 36
     :cond_2
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->tab_add_next:I
+    sget v0, Lnet/kaki87/soul2/R$string;->tab_add_next:I
 
     .line 37
     .line 38

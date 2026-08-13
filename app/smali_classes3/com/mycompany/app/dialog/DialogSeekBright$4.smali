@@ -96,7 +96,7 @@
 
     .line 29
     .line 30
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->system_name:I
+    sget v1, Lnet/kaki87/soul2/R$string;->system_name:I
 
     .line 31
     .line 32
@@ -127,7 +127,7 @@
 
     .line 44
     .line 45
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->user_defined:I
+    sget v1, Lnet/kaki87/soul2/R$string;->user_defined:I
 
     .line 46
     .line 47

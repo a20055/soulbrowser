@@ -203,7 +203,7 @@
 
     .line 69
     .line 70
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->empty:I
+    sget v1, Lnet/kaki87/soul2/R$string;->empty:I
 
     .line 71
     .line 72
@@ -232,7 +232,7 @@
 
     .line 83
     .line 84
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->not_supported_page:I
+    sget v1, Lnet/kaki87/soul2/R$string;->not_supported_page:I
 
     .line 85
     .line 86
@@ -739,7 +739,7 @@
 
     .line 331
     .line 332
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->copied_clipboard:I
+    sget v3, Lnet/kaki87/soul2/R$string;->copied_clipboard:I
 
     .line 333
     .line 334

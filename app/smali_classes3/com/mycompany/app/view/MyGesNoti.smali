@@ -151,7 +151,7 @@
     move-result-object v0
 
     .line 60
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_subdirectory_arrow_right_white_24:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->outline_subdirectory_arrow_right_white_24:I
 
     .line 61
     .line 62

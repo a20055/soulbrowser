@@ -77,7 +77,7 @@
 
     .line 22
     .line 23
-    sget v10, Lcom/github/kaki87/soulbrowser/R$string;->vpn_server:I
+    sget v10, Lnet/kaki87/soul2/R$string;->vpn_server:I
 
     .line 24
     .line 25
@@ -116,7 +116,7 @@
 
     .line 41
     .line 42
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->visit_site:I
+    sget v4, Lnet/kaki87/soul2/R$string;->visit_site:I
 
     .line 43
     .line 44

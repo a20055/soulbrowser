@@ -89,11 +89,11 @@
     .line 26
     .line 27
     :cond_3
-    sget v4, Lcom/github/kaki87/soulbrowser/R$id;->down_icon_frame:I
+    sget v4, Lnet/kaki87/soul2/R$id;->down_icon_frame:I
 
     .line 28
     .line 29
-    sget v5, Lcom/github/kaki87/soulbrowser/R$id;->down_path_title:I
+    sget v5, Lnet/kaki87/soul2/R$id;->down_path_title:I
 
     .line 30
     .line 31
@@ -250,7 +250,7 @@
     move-result-object v4
 
     .line 110
-    sget v12, Lcom/github/kaki87/soulbrowser/R$string;->down_location:I
+    sget v12, Lnet/kaki87/soul2/R$string;->down_location:I
 
     .line 111
     .line 112
@@ -371,7 +371,7 @@
     move-result-object v1
 
     .line 175
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->download:I
+    sget v2, Lnet/kaki87/soul2/R$string;->download:I
 
     .line 176
     .line 177

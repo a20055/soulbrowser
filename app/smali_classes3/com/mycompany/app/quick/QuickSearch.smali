@@ -1058,7 +1058,7 @@
 
     .line 228
     .line 229
-    sget v10, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_arrow_drop_down_dark_24:I
+    sget v10, Lnet/kaki87/soul2/R$drawable;->outline_arrow_drop_down_dark_24:I
 
     .line 230
     .line 231
@@ -1089,7 +1089,7 @@
 
     .line 244
     .line 245
-    sget v6, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_arrow_drop_down_black_24:I
+    sget v6, Lnet/kaki87/soul2/R$drawable;->outline_arrow_drop_down_black_24:I
 
     .line 246
     .line 247

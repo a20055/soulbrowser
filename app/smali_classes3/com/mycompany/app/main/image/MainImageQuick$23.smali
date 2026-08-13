@@ -200,7 +200,7 @@
 
     .line 57
     .line 58
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->url:I
+    sget v2, Lnet/kaki87/soul2/R$string;->url:I
 
     .line 59
     .line 60

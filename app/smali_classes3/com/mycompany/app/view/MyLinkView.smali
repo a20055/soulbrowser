@@ -249,7 +249,7 @@
 
     .line 93
     .line 94
-    sget p1, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_normal_dark:I
+    sget p1, Lnet/kaki87/soul2/R$drawable;->selector_normal_dark:I
 
     .line 95
     .line 96
@@ -272,7 +272,7 @@
 
     .line 106
     :cond_4
-    sget p1, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_normal:I
+    sget p1, Lnet/kaki87/soul2/R$drawable;->selector_normal:I
 
     .line 107
     .line 108
@@ -361,7 +361,7 @@
 
     .line 9
     .line 10
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->shadow_list_up:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->shadow_list_up:I
 
     .line 11
     .line 12

@@ -1819,7 +1819,7 @@
     .line 89
     .line 90
     .line 91
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->play_error:I
+    sget v1, Lnet/kaki87/soul2/R$string;->play_error:I
 
     .line 92
     .line 93

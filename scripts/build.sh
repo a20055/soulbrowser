@@ -60,6 +60,79 @@ VERSION_NAME="$(grep 'versionName:' "${APP_DIR}/apktool.yml" | awk '{print $2}')
 VERSION_CODE="$(grep 'versionCode:' "${APP_DIR}/apktool.yml" | awk '{print $2}')"
 OUTPUT_NAME="soul-browser-${VERSION_NAME}-${VERSION_CODE}"
 
+detect_build_branch() {
+  if [[ -n "${GITHUB_REF_NAME:-}" ]]; then
+    echo "${GITHUB_REF_NAME}"
+  elif [[ -n "${GITHUB_REF:-}" && "${GITHUB_REF}" == refs/heads/* ]]; then
+    echo "${GITHUB_REF#refs/heads/}"
+  else
+    git -C "${ROOT_DIR}" rev-parse --abbrev-ref HEAD 2>/dev/null || true
+  fi
+}
+
+detect_package_id() {
+  if [[ -n "${SOUL_PACKAGE_ID:-}" ]]; then
+    echo "${SOUL_PACKAGE_ID}"
+    return 0
+  fi
+
+  if [[ "$(detect_build_branch)" == "main" ]]; then
+    echo "net.kaki87.soul2"
+  else
+    echo "net.kaki87.soul2.testing"
+  fi
+}
+
+detect_app_name() {
+  if [[ -n "${SOUL_APP_NAME:-}" ]]; then
+    echo "${SOUL_APP_NAME}"
+    return 0
+  fi
+
+  if [[ "$(detect_build_branch)" == "main" ]]; then
+    echo "Soul2 Browser"
+  else
+    echo "Soul2⁺ Browser"
+  fi
+}
+
+set_app_name() {
+  local name="$1"
+  local strings_xml="${APP_DIR}/res/values/strings.xml"
+  python3 - "$strings_xml" "$name" <<'PY'
+import re
+import sys
+from pathlib import Path
+
+path = Path(sys.argv[1])
+name = sys.argv[2]
+text = path.read_text(encoding="utf-8")
+updated, n = re.subn(
+    r'(<string name="app_name">)(.*?)(</string>)',
+    lambda m: f"{m.group(1)}{name}{m.group(3)}",
+    text,
+    count=1,
+)
+if n != 1:
+    raise SystemExit(f"error: could not update app_name in {path}")
+if updated != text:
+    path.write_text(updated, encoding="utf-8")
+    print(f"Set app_name to {name}")
+else:
+    print(f"app_name already {name}")
+PY
+}
+
+PACKAGE_ID="$(detect_package_id)"
+APP_NAME="$(detect_app_name)"
+echo "Setting application ID to ${PACKAGE_ID}..."
+python3 "${ROOT_DIR}/scripts/set-package-id.py" --to "${PACKAGE_ID}"
+echo "Setting app name to ${APP_NAME}..."
+set_app_name "${APP_NAME}"
+
+echo "Extracting Information text from README.md..."
+python3 "${ROOT_DIR}/scripts/prepare-info-string.py"
+
 echo "Preparing resources..."
 "${ROOT_DIR}/scripts/merge-split-resources.sh"
 python3 "${ROOT_DIR}/scripts/sync-public-xml.py"

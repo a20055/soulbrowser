@@ -357,7 +357,7 @@
 
     .line 19
     .line 20
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->invalid_path:I
+    sget p1, Lnet/kaki87/soul2/R$string;->invalid_path:I
 
     .line 21
     .line 22
@@ -390,7 +390,7 @@
 
     .line 35
     .line 36
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->invalid_path:I
+    sget p1, Lnet/kaki87/soul2/R$string;->invalid_path:I
 
     .line 37
     .line 38
@@ -615,7 +615,7 @@
     .line 146
     .line 147
     :cond_7
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->dir_scanning:I
+    sget p1, Lnet/kaki87/soul2/R$string;->dir_scanning:I
 
     .line 148
     .line 149
@@ -915,19 +915,19 @@
     .line 34
     .line 35
     .line 36
-    sget v2, Lcom/github/kaki87/soulbrowser/R$id;->list_title_text:I
+    sget v2, Lnet/kaki87/soul2/R$id;->list_title_text:I
 
     .line 37
     .line 38
-    sget v4, Lcom/github/kaki87/soulbrowser/R$id;->list_icon_frame:I
+    sget v4, Lnet/kaki87/soul2/R$id;->list_icon_frame:I
 
     .line 39
     .line 40
-    sget v5, Lcom/github/kaki87/soulbrowser/R$id;->list_bottom_view:I
+    sget v5, Lnet/kaki87/soul2/R$id;->list_bottom_view:I
 
     .line 41
     .line 42
-    sget v6, Lcom/github/kaki87/soulbrowser/R$id;->list_cast_icon:I
+    sget v6, Lnet/kaki87/soul2/R$id;->list_cast_icon:I
 
     .line 43
     .line 44
@@ -1137,7 +1137,7 @@
     .line 154
     .line 155
     .line 156
-    sget v10, Lcom/github/kaki87/soulbrowser/R$drawable;->logo_gray:I
+    sget v10, Lnet/kaki87/soul2/R$drawable;->logo_gray:I
 
     .line 157
     .line 158
@@ -1228,7 +1228,7 @@
     .line 203
     .line 204
     .line 205
-    sget v12, Lcom/github/kaki87/soulbrowser/R$string;->select_dir:I
+    sget v12, Lnet/kaki87/soul2/R$string;->select_dir:I
 
     .line 206
     .line 207
@@ -1555,7 +1555,7 @@
     .line 378
     .line 379
     .line 380
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->down_list:I
+    sget v1, Lnet/kaki87/soul2/R$string;->down_list:I
 
     .line 381
     .line 382

@@ -54,7 +54,7 @@
     .line 10
     .line 11
     :cond_0
-    sget v3, Lcom/github/kaki87/soulbrowser/R$id;->item_count_view:I
+    sget v3, Lnet/kaki87/soul2/R$id;->item_count_view:I
 
     .line 12
     .line 13
@@ -428,7 +428,7 @@
     .line 211
     .line 212
     .line 213
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->add:I
+    sget v2, Lnet/kaki87/soul2/R$string;->add:I
 
     .line 214
     .line 215

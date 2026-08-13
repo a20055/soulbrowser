@@ -85,7 +85,7 @@
 
     .line 23
     .line 24
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->already_added:I
+    sget v2, Lnet/kaki87/soul2/R$string;->already_added:I
 
     .line 25
     .line 26

@@ -53,7 +53,7 @@
 
     .line 9
     .line 10
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->server_delay:I
+    sget v1, Lnet/kaki87/soul2/R$string;->server_delay:I
 
     .line 11
     .line 12

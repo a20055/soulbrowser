@@ -262,7 +262,7 @@
 
     .line 109
     .line 110
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->direct_select:I
+    sget v3, Lnet/kaki87/soul2/R$string;->direct_select:I
 
     .line 111
     .line 112

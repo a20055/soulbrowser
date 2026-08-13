@@ -46,11 +46,11 @@
     .locals 8
 
     .line 1
-    sget v0, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_check_black_24:I
+    sget v0, Lnet/kaki87/soul2/R$drawable;->outline_check_black_24:I
 
     .line 2
     .line 3
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_check_white_24:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->outline_check_white_24:I
 
     .line 4
     .line 5
@@ -214,7 +214,7 @@
     .line 8
     .line 9
     :cond_0
-    sget v2, Lcom/github/kaki87/soulbrowser/R$id;->item_color_view:I
+    sget v2, Lnet/kaki87/soul2/R$id;->item_color_view:I
 
     .line 10
     .line 11
@@ -350,7 +350,7 @@
 
     .line 78
     .line 79
-    sget v9, Lcom/github/kaki87/soulbrowser/R$drawable;->edit_cursor:I
+    sget v9, Lnet/kaki87/soul2/R$drawable;->edit_cursor:I
 
     .line 80
     .line 81
@@ -369,7 +369,7 @@
     .line 87
     .line 88
     .line 89
-    sget v9, Lcom/github/kaki87/soulbrowser/R$drawable;->text_border:I
+    sget v9, Lnet/kaki87/soul2/R$drawable;->text_border:I
 
     .line 90
     .line 91
@@ -956,7 +956,7 @@
     .line 394
     .line 395
     .line 396
-    sget v12, Lcom/github/kaki87/soulbrowser/R$string;->apply:I
+    sget v12, Lnet/kaki87/soul2/R$string;->apply:I
 
     .line 397
     .line 398
@@ -965,7 +965,7 @@
     .line 399
     .line 400
     .line 401
-    sget v12, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_view:I
+    sget v12, Lnet/kaki87/soul2/R$drawable;->selector_view:I
 
     .line 402
     .line 403

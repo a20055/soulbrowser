@@ -54,19 +54,19 @@
     .line 10
     .line 11
     :cond_0
-    sget v3, Lcom/github/kaki87/soulbrowser/R$id;->area_view_1:I
+    sget v3, Lnet/kaki87/soul2/R$id;->area_view_1:I
 
     .line 12
     .line 13
-    sget v4, Lcom/github/kaki87/soulbrowser/R$id;->area_view_2:I
+    sget v4, Lnet/kaki87/soul2/R$id;->area_view_2:I
 
     .line 14
     .line 15
-    sget v5, Lcom/github/kaki87/soulbrowser/R$id;->area_view_3:I
+    sget v5, Lnet/kaki87/soul2/R$id;->area_view_3:I
 
     .line 16
     .line 17
-    sget v6, Lcom/github/kaki87/soulbrowser/R$id;->area_view_4:I
+    sget v6, Lnet/kaki87/soul2/R$id;->area_view_4:I
 
     .line 18
     .line 19
@@ -155,7 +155,7 @@
     .line 60
     .line 61
     .line 62
-    sget v15, Lcom/github/kaki87/soulbrowser/R$string;->loading:I
+    sget v15, Lnet/kaki87/soul2/R$string;->loading:I
 
     .line 63
     .line 64
@@ -259,7 +259,7 @@
     .line 116
     .line 117
     .line 118
-    sget v10, Lcom/github/kaki87/soulbrowser/R$string;->exist_url:I
+    sget v10, Lnet/kaki87/soul2/R$string;->exist_url:I
 
     .line 119
     .line 120
@@ -374,7 +374,7 @@
     .line 175
     .line 176
     .line 177
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->change_before:I
+    sget v0, Lnet/kaki87/soul2/R$string;->change_before:I
 
     .line 178
     .line 179
@@ -752,7 +752,7 @@
     .line 373
     .line 374
     .line 375
-    sget v7, Lcom/github/kaki87/soulbrowser/R$string;->change_after:I
+    sget v7, Lnet/kaki87/soul2/R$string;->change_after:I
 
     .line 376
     .line 377
@@ -1082,7 +1082,7 @@
     move-result-object v13
 
     .line 551
-    sget v9, Lcom/github/kaki87/soulbrowser/R$string;->apply_url_equal:I
+    sget v9, Lnet/kaki87/soul2/R$string;->apply_url_equal:I
 
     .line 552
     .line 553
@@ -1245,7 +1245,7 @@
     .line 634
     .line 635
     .line 636
-    sget v9, Lcom/github/kaki87/soulbrowser/R$string;->skip:I
+    sget v9, Lnet/kaki87/soul2/R$string;->skip:I
 
     .line 637
     .line 638
@@ -1327,7 +1327,7 @@
     .line 676
     .line 677
     .line 678
-    sget v9, Lcom/github/kaki87/soulbrowser/R$string;->cancel:I
+    sget v9, Lnet/kaki87/soul2/R$string;->cancel:I
 
     .line 679
     .line 680

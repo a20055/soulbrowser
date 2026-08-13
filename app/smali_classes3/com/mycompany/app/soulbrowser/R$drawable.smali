@@ -1,10 +1,10 @@
-.class public final Lcom/github/kaki87/soulbrowser/R$drawable;
+.class public final Lnet/kaki87/soul2/R$drawable;
 .super Ljava/lang/Object;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingClass;
-    value = Lcom/github/kaki87/soulbrowser/R;
+    value = Lnet/kaki87/soul2/R;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

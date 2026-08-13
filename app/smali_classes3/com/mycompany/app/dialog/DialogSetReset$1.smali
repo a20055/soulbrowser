@@ -220,7 +220,7 @@
     .line 94
     .line 95
     .line 96
-    sget v15, Lcom/github/kaki87/soulbrowser/R$string;->reset_setting:I
+    sget v15, Lnet/kaki87/soul2/R$string;->reset_setting:I
 
     .line 97
     .line 98
@@ -272,7 +272,7 @@
     .line 122
     .line 123
     .line 124
-    sget v11, Lcom/github/kaki87/soulbrowser/R$string;->set_reset_guide:I
+    sget v11, Lnet/kaki87/soul2/R$string;->set_reset_guide:I
 
     .line 125
     .line 126
@@ -455,7 +455,7 @@
     .line 216
     .line 217
     .line 218
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->locale:I
+    sget v6, Lnet/kaki87/soul2/R$string;->locale:I
 
     .line 219
     .line 220
@@ -613,7 +613,7 @@
     .line 299
     .line 300
     .line 301
-    sget v12, Lcom/github/kaki87/soulbrowser/R$string;->storage:I
+    sget v12, Lnet/kaki87/soul2/R$string;->storage:I
 
     .line 302
     .line 303
@@ -772,7 +772,7 @@
     .line 383
     .line 384
     .line 385
-    sget v12, Lcom/github/kaki87/soulbrowser/R$string;->tv_cast:I
+    sget v12, Lnet/kaki87/soul2/R$string;->tv_cast:I
 
     .line 386
     .line 387
@@ -931,7 +931,7 @@
     .line 467
     .line 468
     .line 469
-    sget v12, Lcom/github/kaki87/soulbrowser/R$string;->lock_type:I
+    sget v12, Lnet/kaki87/soul2/R$string;->lock_type:I
 
     .line 470
     .line 471
@@ -1089,7 +1089,7 @@
     .line 550
     .line 551
     .line 552
-    sget v9, Lcom/github/kaki87/soulbrowser/R$string;->vpn:I
+    sget v9, Lnet/kaki87/soul2/R$string;->vpn:I
 
     .line 553
     .line 554
@@ -1154,7 +1154,7 @@
     move-result-object v2
 
     .line 582
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->reset:I
+    sget v3, Lnet/kaki87/soul2/R$string;->reset:I
 
     .line 583
     .line 584

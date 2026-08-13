@@ -79,11 +79,11 @@
 
     .line 21
     .line 22
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->recent_delete:I
+    sget v4, Lnet/kaki87/soul2/R$string;->recent_delete:I
 
     .line 23
     .line 24
-    sget v5, Lcom/github/kaki87/soulbrowser/R$string;->delete:I
+    sget v5, Lnet/kaki87/soul2/R$string;->delete:I
 
     .line 25
     .line 26

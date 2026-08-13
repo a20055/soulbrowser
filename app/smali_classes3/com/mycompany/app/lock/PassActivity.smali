@@ -241,7 +241,7 @@
 
     .line 81
     .line 82
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->reinput:I
+    sget v2, Lnet/kaki87/soul2/R$string;->reinput:I
 
     .line 83
     .line 84
@@ -258,7 +258,7 @@
 
     .line 90
     .line 91
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->apply:I
+    sget v2, Lnet/kaki87/soul2/R$string;->apply:I
 
     .line 92
     .line 93
@@ -330,7 +330,7 @@
 
     .line 126
     .line 127
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->wrong_input:I
+    sget v2, Lnet/kaki87/soul2/R$string;->wrong_input:I
 
     .line 128
     .line 129
@@ -576,7 +576,7 @@
 
     .line 243
     .line 244
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->wrong_input:I
+    sget v0, Lnet/kaki87/soul2/R$string;->wrong_input:I
 
     .line 245
     .line 246
@@ -944,7 +944,7 @@
     .line 74
     .line 75
     :cond_0
-    sget v1, Lcom/github/kaki87/soulbrowser/R$id;->lock_button_view:I
+    sget v1, Lnet/kaki87/soul2/R$id;->lock_button_view:I
 
     .line 76
     .line 77
@@ -1360,7 +1360,7 @@
 
     .line 296
     .line 297
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->edit_cursor:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->edit_cursor:I
 
     .line 298
     .line 299
@@ -1559,7 +1559,7 @@
     .line 404
     .line 405
     .line 406
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->retry:I
+    sget v4, Lnet/kaki87/soul2/R$string;->retry:I
 
     .line 407
     .line 408

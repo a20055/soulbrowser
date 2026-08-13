@@ -197,7 +197,7 @@
     .line 82
     .line 83
     .line 84
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->reset:I
+    sget v1, Lnet/kaki87/soul2/R$string;->reset:I
 
     .line 85
     .line 86

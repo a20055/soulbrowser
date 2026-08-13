@@ -755,7 +755,7 @@
 
     .line 60
     .line 61
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->deleted:I
+    sget v1, Lnet/kaki87/soul2/R$string;->deleted:I
 
     .line 62
     .line 63
@@ -989,7 +989,7 @@
 
     .line 180
     .line 181
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->ok:I
+    sget v3, Lnet/kaki87/soul2/R$string;->ok:I
 
     .line 182
     .line 183

@@ -1141,7 +1141,7 @@
 
     .line 534
     .line 535
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->img_bright:I
+    sget p2, Lnet/kaki87/soul2/R$string;->img_bright:I
 
     .line 536
     .line 537
@@ -1280,7 +1280,7 @@
 
     .line 601
     .line 602
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->web_page:I
+    sget v3, Lnet/kaki87/soul2/R$string;->web_page:I
 
     invoke-virtual {v1, v3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -1296,7 +1296,7 @@
 
     move-result-object v6
 
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->web_page_dark_info:I
+    sget p1, Lnet/kaki87/soul2/R$string;->web_page_dark_info:I
 
     invoke-virtual {v1, p1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 

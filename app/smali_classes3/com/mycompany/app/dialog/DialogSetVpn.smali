@@ -182,7 +182,7 @@
     move-result-object p2
 
     .line 39
-    sget v1, Lcom/github/kaki87/soulbrowser/R$array;->names:I
+    sget v1, Lnet/kaki87/soul2/R$array;->names:I
 
     .line 40
     .line 41
@@ -481,7 +481,7 @@
     move-result-object v0
 
     .line 45
-    sget v3, Lcom/github/kaki87/soulbrowser/R$array;->names:I
+    sget v3, Lnet/kaki87/soul2/R$array;->names:I
 
     .line 46
     .line 47
@@ -545,7 +545,7 @@
 
     .line 71
     .line 72
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->name0:I
+    sget v1, Lnet/kaki87/soul2/R$string;->name0:I
 
     .line 73
     .line 74
@@ -658,7 +658,7 @@
     move-result-object v0
 
     .line 43
-    sget v3, Lcom/github/kaki87/soulbrowser/R$array;->server_websites:I
+    sget v3, Lnet/kaki87/soul2/R$array;->server_websites:I
 
     .line 44
     .line 45
@@ -722,7 +722,7 @@
 
     .line 69
     .line 70
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->website0:I
+    sget v1, Lnet/kaki87/soul2/R$string;->website0:I
 
     .line 71
     .line 72
@@ -915,7 +915,7 @@
 
     .line 62
     .line 63
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->vpn_active:I
+    sget p2, Lnet/kaki87/soul2/R$string;->vpn_active:I
 
     .line 64
     .line 65

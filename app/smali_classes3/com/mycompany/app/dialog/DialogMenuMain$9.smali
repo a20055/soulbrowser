@@ -49,7 +49,7 @@
 
     .line 8
     :cond_0
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_verified_user_red_20:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_verified_user_red_20:I
 
     .line 9
     .line 10

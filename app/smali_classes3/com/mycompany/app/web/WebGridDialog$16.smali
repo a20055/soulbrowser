@@ -301,7 +301,7 @@
 
     .line 86
     .line 87
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->no_title:I
+    sget p1, Lnet/kaki87/soul2/R$string;->no_title:I
 
     .line 88
     .line 89
@@ -364,7 +364,7 @@
 
     .line 115
     .line 116
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->server_error:I
+    sget p2, Lnet/kaki87/soul2/R$string;->server_error:I
 
     .line 117
     .line 118
@@ -389,7 +389,7 @@
 
     .line 127
     .line 128
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->check_network:I
+    sget p2, Lnet/kaki87/soul2/R$string;->check_network:I
 
     .line 129
     .line 130

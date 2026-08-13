@@ -181,7 +181,7 @@
     .line 76
     .line 77
     .line 78
-    sget v13, Lcom/github/kaki87/soulbrowser/R$string;->tip:I
+    sget v13, Lnet/kaki87/soul2/R$string;->tip:I
 
     .line 79
     .line 80
@@ -526,7 +526,7 @@
     .line 259
     .line 260
     .line 261
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->ok:I
+    sget v2, Lnet/kaki87/soul2/R$string;->ok:I
 
     .line 262
     .line 263

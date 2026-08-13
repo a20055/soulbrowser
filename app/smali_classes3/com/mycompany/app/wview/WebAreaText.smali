@@ -1823,7 +1823,7 @@
 
     .line 11
     .line 12
-    sget v0, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_list_back_dark:I
+    sget v0, Lnet/kaki87/soul2/R$drawable;->selector_list_back_dark:I
 
     .line 13
     .line 14
@@ -1846,7 +1846,7 @@
 
     .line 24
     :cond_1
-    sget v0, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_list_back:I
+    sget v0, Lnet/kaki87/soul2/R$drawable;->selector_list_back:I
 
     .line 25
     .line 26

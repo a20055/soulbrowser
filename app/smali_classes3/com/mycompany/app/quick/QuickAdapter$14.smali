@@ -97,7 +97,7 @@
 
     .line 29
     .line 30
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->empty:I
+    sget v0, Lnet/kaki87/soul2/R$string;->empty:I
 
     .line 31
     .line 32

@@ -77,7 +77,7 @@
     .line 10
     .line 11
     .line 12
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_image_black_24:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_image_black_24:I
 
     .line 13
     .line 14

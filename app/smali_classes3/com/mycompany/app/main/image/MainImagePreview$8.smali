@@ -93,7 +93,7 @@
 
     .line 28
     .line 29
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->soul_home:I
+    sget v3, Lnet/kaki87/soul2/R$string;->soul_home:I
 
     .line 30
     .line 31
@@ -114,7 +114,7 @@
     const/4 v2, 0x1
 
     .line 40
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->phone_home:I
+    sget v3, Lnet/kaki87/soul2/R$string;->phone_home:I
 
     .line 41
     .line 42

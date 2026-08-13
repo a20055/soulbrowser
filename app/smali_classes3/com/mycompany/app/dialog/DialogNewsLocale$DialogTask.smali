@@ -220,7 +220,7 @@
     move-result-object v2
 
     .line 62
-    sget v3, Lcom/github/kaki87/soulbrowser/R$array;->news_lang:I
+    sget v3, Lnet/kaki87/soul2/R$array;->news_lang:I
 
     .line 63
     .line 64

@@ -91,7 +91,7 @@
 
     .line 29
     :cond_2
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->cancelled:I
+    sget p1, Lnet/kaki87/soul2/R$string;->cancelled:I
 
     .line 30
     .line 31

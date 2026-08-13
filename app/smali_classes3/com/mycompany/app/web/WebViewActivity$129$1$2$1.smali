@@ -66,7 +66,7 @@
 
     .line 17
     .line 18
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->deleted:I
+    sget v1, Lnet/kaki87/soul2/R$string;->deleted:I
 
     .line 19
     .line 20

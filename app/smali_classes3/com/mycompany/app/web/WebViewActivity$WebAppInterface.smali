@@ -3961,7 +3961,7 @@
 
     .line 18
     .line 19
-    sget p3, Lcom/github/kaki87/soulbrowser/R$string;->copied_clipboard:I
+    sget p3, Lnet/kaki87/soul2/R$string;->copied_clipboard:I
 
     .line 20
     .line 21

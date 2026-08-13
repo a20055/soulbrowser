@@ -780,7 +780,7 @@
 
     .line 291
     .line 292
-    sget v13, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_public_black_24:I
+    sget v13, Lnet/kaki87/soul2/R$drawable;->outline_public_black_24:I
 
     .line 293
     .line 294

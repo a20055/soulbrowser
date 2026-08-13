@@ -68,7 +68,7 @@
 
     .line 17
     .line 18
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->image_fail:I
+    sget v1, Lnet/kaki87/soul2/R$string;->image_fail:I
 
     .line 19
     .line 20

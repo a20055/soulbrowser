@@ -326,7 +326,7 @@
 
     .line 20
     .line 21
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->group_title:I
+    sget v2, Lnet/kaki87/soul2/R$string;->group_title:I
 
     .line 22
     .line 23

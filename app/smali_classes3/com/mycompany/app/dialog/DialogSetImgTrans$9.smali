@@ -104,7 +104,7 @@
 
     .line 32
     .line 33
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->locale:I
+    sget v2, Lnet/kaki87/soul2/R$string;->locale:I
 
     .line 34
     .line 35
@@ -142,7 +142,7 @@
 
     .line 50
     .line 51
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->refresh:I
+    sget v2, Lnet/kaki87/soul2/R$string;->refresh:I
 
     .line 52
     .line 53
@@ -171,7 +171,7 @@
 
     .line 65
     .line 66
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->translate:I
+    sget v2, Lnet/kaki87/soul2/R$string;->translate:I
 
     .line 67
     .line 68
@@ -200,7 +200,7 @@
 
     .line 80
     .line 81
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->background:I
+    sget v2, Lnet/kaki87/soul2/R$string;->background:I
 
     .line 82
     .line 83
@@ -229,7 +229,7 @@
 
     .line 95
     .line 96
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->zoom_title:I
+    sget v2, Lnet/kaki87/soul2/R$string;->zoom_title:I
 
     .line 97
     .line 98

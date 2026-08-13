@@ -268,7 +268,7 @@
 
     .line 112
     .line 113
-    const-string p2, "com.github.kaki87.soulbrowser.ACTION_BACK_STOP"
+    const-string p2, "net.kaki87.soul2.ACTION_BACK_STOP"
 
     .line 114
     .line 115

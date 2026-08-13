@@ -127,7 +127,7 @@
 
     .line 49
     .line 50
-    sget v3, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_normal_dark:I
+    sget v3, Lnet/kaki87/soul2/R$drawable;->selector_normal_dark:I
 
     .line 51
     .line 52
@@ -194,7 +194,7 @@
 
     .line 85
     .line 86
-    sget v3, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_normal:I
+    sget v3, Lnet/kaki87/soul2/R$drawable;->selector_normal:I
 
     .line 87
     .line 88
@@ -282,7 +282,7 @@
 
     .line 128
     .line 129
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_picture_as_pdf_dark_24:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->outline_picture_as_pdf_dark_24:I
 
     .line 130
     .line 131
@@ -299,7 +299,7 @@
 
     .line 136
     .line 137
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_picture_as_pdf_black_24:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->outline_picture_as_pdf_black_24:I
 
     .line 138
     .line 139

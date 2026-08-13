@@ -681,7 +681,7 @@
     .line 170
     .line 171
     .line 172
-    sget p3, Lcom/github/kaki87/soulbrowser/R$id;->item_drag:I
+    sget p3, Lnet/kaki87/soul2/R$id;->item_drag:I
 
     .line 173
     .line 174
@@ -962,7 +962,7 @@
 
     .line 309
     .line 310
-    sget p1, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_list_back_dark:I
+    sget p1, Lnet/kaki87/soul2/R$drawable;->selector_list_back_dark:I
 
     .line 311
     .line 312
@@ -989,7 +989,7 @@
 
     .line 324
     .line 325
-    sget p3, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_height_dark_24:I
+    sget p3, Lnet/kaki87/soul2/R$drawable;->outline_height_dark_24:I
 
     .line 326
     .line 327
@@ -1002,7 +1002,7 @@
 
     .line 331
     :cond_8
-    sget p1, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_list_back:I
+    sget p1, Lnet/kaki87/soul2/R$drawable;->selector_list_back:I
 
     .line 332
     .line 333
@@ -1028,7 +1028,7 @@
 
     .line 344
     .line 345
-    sget p3, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_height_black_24:I
+    sget p3, Lnet/kaki87/soul2/R$drawable;->outline_height_black_24:I
 
     .line 346
     .line 347

@@ -222,7 +222,7 @@
 
     .line 94
     .line 95
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_normal_dark:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->selector_normal_dark:I
 
     .line 96
     .line 97
@@ -244,7 +244,7 @@
 
     .line 106
     .line 107
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_normal_dark:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->selector_normal_dark:I
 
     .line 108
     .line 109
@@ -257,7 +257,7 @@
 
     .line 113
     :cond_3
-    sget v5, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_normal_gray:I
+    sget v5, Lnet/kaki87/soul2/R$drawable;->selector_normal_gray:I
 
     .line 114
     .line 115
@@ -279,7 +279,7 @@
 
     .line 124
     .line 125
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_normal_gray:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->selector_normal_gray:I
 
     .line 126
     .line 127
@@ -431,7 +431,7 @@
 
     .line 199
     .line 200
-    sget v3, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_normal_dark:I
+    sget v3, Lnet/kaki87/soul2/R$drawable;->selector_normal_dark:I
 
     .line 201
     .line 202
@@ -453,7 +453,7 @@
 
     .line 210
     .line 211
-    sget v3, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_normal_gray:I
+    sget v3, Lnet/kaki87/soul2/R$drawable;->selector_normal_gray:I
 
     .line 212
     .line 213

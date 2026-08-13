@@ -216,7 +216,7 @@
 
     .line 88
     .line 89
-    sget p1, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_error_dark_web_24:I
+    sget p1, Lnet/kaki87/soul2/R$drawable;->outline_error_dark_web_24:I
 
     .line 90
     .line 91
@@ -323,7 +323,7 @@
 
     .line 41
     :cond_4
-    sget p1, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_error_dark_web_24:I
+    sget p1, Lnet/kaki87/soul2/R$drawable;->outline_error_dark_web_24:I
 
     .line 42
     .line 43

@@ -165,7 +165,7 @@
 
     .line 61
     .line 62
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->trans_except:I
+    sget p2, Lnet/kaki87/soul2/R$string;->trans_except:I
 
     .line 63
     .line 64

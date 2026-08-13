@@ -81,7 +81,7 @@
 
     .line 15
     .line 16
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->wait_retry:I
+    sget v1, Lnet/kaki87/soul2/R$string;->wait_retry:I
 
     .line 17
     .line 18
@@ -182,7 +182,7 @@
 
     .line 15
     .line 16
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->wait_retry:I
+    sget v0, Lnet/kaki87/soul2/R$string;->wait_retry:I
 
     .line 17
     .line 18
@@ -347,7 +347,7 @@
 
     .line 27
     .line 28
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->ocr_guide_1:I
+    sget v3, Lnet/kaki87/soul2/R$string;->ocr_guide_1:I
 
     .line 29
     .line 30
@@ -364,7 +364,7 @@
 
     .line 36
     .line 37
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->ocr_guide_2:I
+    sget v3, Lnet/kaki87/soul2/R$string;->ocr_guide_2:I
 
     .line 38
     .line 39
@@ -381,7 +381,7 @@
 
     .line 45
     .line 46
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->ocr_guide_3:I
+    sget v3, Lnet/kaki87/soul2/R$string;->ocr_guide_3:I
 
     .line 47
     .line 48

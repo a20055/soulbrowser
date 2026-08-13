@@ -299,7 +299,7 @@
 
     .line 59
     .line 60
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_draft_black_24:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->outline_draft_black_24:I
 
     .line 61
     .line 62
@@ -507,7 +507,7 @@
 
     .line 163
     .line 164
-    sget v0, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_list_back_dark:I
+    sget v0, Lnet/kaki87/soul2/R$drawable;->selector_list_back_dark:I
 
     .line 165
     .line 166
@@ -524,7 +524,7 @@
 
     .line 171
     .line 172
-    sget v0, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_list_back:I
+    sget v0, Lnet/kaki87/soul2/R$drawable;->selector_list_back:I
 
     .line 173
     .line 174

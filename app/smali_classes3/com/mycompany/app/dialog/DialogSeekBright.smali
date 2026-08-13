@@ -910,7 +910,7 @@
 
     .line 9
     .line 10
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->user_defined:I
+    sget v1, Lnet/kaki87/soul2/R$string;->user_defined:I
 
     .line 11
     .line 12
@@ -923,7 +923,7 @@
 
     .line 16
     .line 17
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->bright_info:I
+    sget v1, Lnet/kaki87/soul2/R$string;->bright_info:I
 
     .line 18
     .line 19
@@ -949,7 +949,7 @@
 
     .line 30
     :cond_1
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->system_name:I
+    sget v1, Lnet/kaki87/soul2/R$string;->system_name:I
 
     .line 31
     .line 32
@@ -962,7 +962,7 @@
 
     .line 36
     .line 37
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->screen_info_system:I
+    sget v1, Lnet/kaki87/soul2/R$string;->screen_info_system:I
 
     .line 38
     .line 39

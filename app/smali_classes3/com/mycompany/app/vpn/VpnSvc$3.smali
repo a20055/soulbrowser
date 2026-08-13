@@ -53,7 +53,7 @@
     move-result-object v0
 
     .line 11
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->vpn_deactive:I
+    sget v1, Lnet/kaki87/soul2/R$string;->vpn_deactive:I
 
     .line 12
     .line 13

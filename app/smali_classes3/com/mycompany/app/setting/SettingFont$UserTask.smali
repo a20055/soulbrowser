@@ -837,7 +837,7 @@
 
     .line 65
     .line 66
-    sget v5, Lcom/github/kaki87/soulbrowser/R$string;->file_found:I
+    sget v5, Lnet/kaki87/soul2/R$string;->file_found:I
 
     .line 67
     .line 68
@@ -908,7 +908,7 @@
 
     .line 100
     .line 101
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->no_found:I
+    sget v1, Lnet/kaki87/soul2/R$string;->no_found:I
 
     .line 102
     .line 103

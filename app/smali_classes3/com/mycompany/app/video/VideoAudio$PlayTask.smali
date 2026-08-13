@@ -335,7 +335,7 @@
 
     .line 49
     .line 50
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->audio_error:I
+    sget v1, Lnet/kaki87/soul2/R$string;->audio_error:I
 
     .line 51
     .line 52
@@ -357,7 +357,7 @@
 
     .line 59
     .line 60
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->audio_error:I
+    sget v1, Lnet/kaki87/soul2/R$string;->audio_error:I
 
     .line 61
     .line 62

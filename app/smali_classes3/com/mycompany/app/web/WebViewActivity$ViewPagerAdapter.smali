@@ -87,7 +87,7 @@
 
     .line 5
     .line 6
-    sget p2, Lcom/github/kaki87/soulbrowser/R$drawable;->splash_intro_1:I
+    sget p2, Lnet/kaki87/soul2/R$drawable;->splash_intro_1:I
 
     .line 7
     .line 8
@@ -99,7 +99,7 @@
 
     .line 10
     .line 11
-    sget p2, Lcom/github/kaki87/soulbrowser/R$drawable;->splash_intro_2:I
+    sget p2, Lnet/kaki87/soul2/R$drawable;->splash_intro_2:I
 
     .line 12
     .line 13
@@ -114,7 +114,7 @@
 
     .line 16
     .line 17
-    sget p2, Lcom/github/kaki87/soulbrowser/R$drawable;->splash_intro_3:I
+    sget p2, Lnet/kaki87/soul2/R$drawable;->splash_intro_3:I
 
     .line 18
     .line 19
@@ -122,7 +122,7 @@
 
     .line 20
     :cond_2
-    sget p2, Lcom/github/kaki87/soulbrowser/R$drawable;->splash_intro_4:I
+    sget p2, Lnet/kaki87/soul2/R$drawable;->splash_intro_4:I
 
     .line 21
     .line 22

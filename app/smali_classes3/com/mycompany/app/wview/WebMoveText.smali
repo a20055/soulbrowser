@@ -204,7 +204,7 @@
 
     .line 63
     .line 64
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->move_free:I
+    sget p1, Lnet/kaki87/soul2/R$string;->move_free:I
 
     .line 65
     .line 66
@@ -212,7 +212,7 @@
 
     .line 67
     :cond_0
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->move_long:I
+    sget p1, Lnet/kaki87/soul2/R$string;->move_long:I
 
     .line 68
     .line 69
@@ -1844,7 +1844,7 @@
 
     .line 11
     .line 12
-    sget v0, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_list_back_dark:I
+    sget v0, Lnet/kaki87/soul2/R$drawable;->selector_list_back_dark:I
 
     .line 13
     .line 14
@@ -1867,7 +1867,7 @@
 
     .line 24
     :cond_1
-    sget v0, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_list_back:I
+    sget v0, Lnet/kaki87/soul2/R$drawable;->selector_list_back:I
 
     .line 25
     .line 26

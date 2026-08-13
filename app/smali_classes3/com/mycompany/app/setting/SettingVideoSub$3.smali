@@ -67,7 +67,7 @@
     .line 16
     .line 17
     :cond_1
-    sget v4, Lcom/github/kaki87/soulbrowser/R$id;->set_cast_ctrl:I
+    sget v4, Lnet/kaki87/soul2/R$id;->set_cast_ctrl:I
 
     .line 18
     .line 19
@@ -245,7 +245,7 @@
     .line 109
     .line 110
     .line 111
-    sget v15, Lcom/github/kaki87/soulbrowser/R$string;->background:I
+    sget v15, Lnet/kaki87/soul2/R$string;->background:I
 
     .line 112
     .line 113
@@ -315,7 +315,7 @@
     .line 147
     .line 148
     .line 149
-    sget v12, Lcom/github/kaki87/soulbrowser/R$string;->color_alpha:I
+    sget v12, Lnet/kaki87/soul2/R$string;->color_alpha:I
 
     .line 150
     .line 151

@@ -65,7 +65,7 @@
 
     .line 15
     .line 16
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_chevron_left_dark_24:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_chevron_left_dark_24:I
 
     .line 17
     .line 18
@@ -124,7 +124,7 @@
 
     .line 47
     .line 48
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_chevron_left_black_24:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_chevron_left_black_24:I
 
     .line 49
     .line 50

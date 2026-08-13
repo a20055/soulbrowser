@@ -2043,7 +2043,7 @@
 
     .line 895
     .line 896
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->history:I
+    sget v2, Lnet/kaki87/soul2/R$string;->history:I
 
     .line 897
     .line 898
@@ -2077,7 +2077,7 @@
 
     .line 912
     .line 913
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->bookmark:I
+    sget v2, Lnet/kaki87/soul2/R$string;->bookmark:I
 
     .line 914
     .line 915
@@ -2111,7 +2111,7 @@
 
     .line 929
     .line 930
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->quick_access:I
+    sget v2, Lnet/kaki87/soul2/R$string;->quick_access:I
 
     .line 931
     .line 932

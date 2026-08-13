@@ -135,11 +135,11 @@
 
     .line 4
     .line 5
-    sget v0, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_sd_card_dark_24:I
+    sget v0, Lnet/kaki87/soul2/R$drawable;->outline_sd_card_dark_24:I
 
     .line 6
     .line 7
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_drive_dark_24:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->outline_drive_dark_24:I
 
     .line 8
     .line 9
@@ -151,11 +151,11 @@
 
     .line 11
     :cond_0
-    sget v0, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_sd_card_black_24:I
+    sget v0, Lnet/kaki87/soul2/R$drawable;->outline_sd_card_black_24:I
 
     .line 12
     .line 13
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_drive_black_24:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->outline_drive_black_24:I
 
     .line 14
     .line 15
@@ -200,7 +200,7 @@
 
     .line 34
     .line 35
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->storage:I
+    sget v4, Lnet/kaki87/soul2/R$string;->storage:I
 
     .line 36
     .line 37
@@ -224,7 +224,7 @@
 
     .line 46
     .line 47
-    sget v11, Lcom/github/kaki87/soulbrowser/R$string;->backup_import:I
+    sget v11, Lnet/kaki87/soul2/R$string;->backup_import:I
 
     .line 48
     .line 49
@@ -254,7 +254,7 @@
 
     .line 60
     .line 61
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->backup_export:I
+    sget v4, Lnet/kaki87/soul2/R$string;->backup_export:I
 
     .line 62
     .line 63
@@ -578,7 +578,7 @@
     .line 84
     .line 85
     .line 86
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->fail:I
+    sget p1, Lnet/kaki87/soul2/R$string;->fail:I
 
     .line 87
     .line 88
@@ -641,7 +641,7 @@
 
     .line 116
     .line 117
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->fail:I
+    sget p1, Lnet/kaki87/soul2/R$string;->fail:I
 
     .line 118
     .line 119
@@ -1111,7 +1111,7 @@
 
     .line 26
     .line 27
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->invalid_path:I
+    sget p2, Lnet/kaki87/soul2/R$string;->invalid_path:I
 
     .line 28
     .line 29
@@ -1148,7 +1148,7 @@
 
     .line 44
     .line 45
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->invalid_path:I
+    sget p2, Lnet/kaki87/soul2/R$string;->invalid_path:I
 
     .line 46
     .line 47
@@ -1211,7 +1211,7 @@
 
     .line 74
     .line 75
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->invalid_file:I
+    sget p1, Lnet/kaki87/soul2/R$string;->invalid_file:I
 
     .line 76
     .line 77
@@ -1244,7 +1244,7 @@
 
     .line 90
     .line 91
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->invalid_file:I
+    sget p1, Lnet/kaki87/soul2/R$string;->invalid_file:I
 
     .line 92
     .line 93
@@ -1293,7 +1293,7 @@
 
     .line 114
     .line 115
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->invalid_file:I
+    sget p1, Lnet/kaki87/soul2/R$string;->invalid_file:I
 
     .line 116
     .line 117
@@ -1384,7 +1384,7 @@
     .line 13
     .line 14
     .line 15
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->backup_title:I
+    sget p1, Lnet/kaki87/soul2/R$string;->backup_title:I
 
     .line 16
     .line 17

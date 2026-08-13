@@ -62,7 +62,7 @@
 
     .line 16
     .line 17
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->invalid_path:I
+    sget p1, Lnet/kaki87/soul2/R$string;->invalid_path:I
 
     .line 18
     .line 19

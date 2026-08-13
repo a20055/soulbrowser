@@ -110,7 +110,7 @@
 
     .line 37
     .line 38
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_list_back_black:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->selector_list_back_black:I
 
     .line 39
     .line 40
@@ -152,7 +152,7 @@
 
     .line 59
     .line 60
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->close:I
+    sget v3, Lnet/kaki87/soul2/R$string;->close:I
 
     .line 61
     .line 62

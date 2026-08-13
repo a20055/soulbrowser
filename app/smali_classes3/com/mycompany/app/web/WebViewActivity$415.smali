@@ -164,7 +164,7 @@
 
     .line 54
     .line 55
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->wait_retry:I
+    sget p2, Lnet/kaki87/soul2/R$string;->wait_retry:I
 
     .line 56
     .line 57

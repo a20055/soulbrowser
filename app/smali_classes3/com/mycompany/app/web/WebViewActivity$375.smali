@@ -70,7 +70,7 @@
 
     .line 18
     .line 19
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->normal_mode:I
+    sget v3, Lnet/kaki87/soul2/R$string;->normal_mode:I
 
     .line 20
     .line 21
@@ -94,7 +94,7 @@
 
     .line 30
     .line 31
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->scroll_mode:I
+    sget v3, Lnet/kaki87/soul2/R$string;->scroll_mode:I
 
     .line 32
     .line 33

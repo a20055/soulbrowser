@@ -95,7 +95,7 @@
 
     .line 31
     .line 32
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->cancel:I
+    sget v4, Lnet/kaki87/soul2/R$string;->cancel:I
 
     .line 33
     .line 34

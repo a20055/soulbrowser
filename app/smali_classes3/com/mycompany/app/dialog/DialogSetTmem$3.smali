@@ -150,7 +150,7 @@
 
     .line 54
     .line 55
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->mem_block_list:I
+    sget p2, Lnet/kaki87/soul2/R$string;->mem_block_list:I
 
     .line 56
     .line 57
@@ -373,7 +373,7 @@
     const/4 p3, 0x0
 
     .line 163
-    sget p4, Lcom/github/kaki87/soulbrowser/R$string;->history_none:I
+    sget p4, Lnet/kaki87/soul2/R$string;->history_none:I
 
     .line 164
     .line 165
@@ -391,7 +391,7 @@
 
     .line 172
     .line 173
-    sget p3, Lcom/github/kaki87/soulbrowser/R$string;->setting:I
+    sget p3, Lnet/kaki87/soul2/R$string;->setting:I
 
     .line 174
     .line 175

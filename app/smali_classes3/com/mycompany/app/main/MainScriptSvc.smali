@@ -165,7 +165,7 @@
 
     .line 31
     .line 32
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->user_script_title:I
+    sget v4, Lnet/kaki87/soul2/R$string;->user_script_title:I
 
     .line 33
     .line 34
@@ -195,7 +195,7 @@
 
     .line 47
     .line 48
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->update:I
+    sget v4, Lnet/kaki87/soul2/R$string;->update:I
 
     .line 49
     .line 50
@@ -225,7 +225,7 @@
     .line 62
     .line 63
     .line 64
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_extension_dark_24:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->outline_extension_dark_24:I
 
     .line 65
     .line 66
@@ -271,7 +271,7 @@
 
     .line 85
     .line 86
-    const-string v2, "com.github.kaki87.soulbrowser.NOTI_GROUP_SCRIPT"
+    const-string v2, "net.kaki87.soul2.NOTI_GROUP_SCRIPT"
 
     .line 87
     .line 88
@@ -327,7 +327,7 @@
 
     .line 113
     .line 114
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->ads_block:I
+    sget v4, Lnet/kaki87/soul2/R$string;->ads_block:I
 
     .line 115
     .line 116

@@ -357,7 +357,7 @@
     .line 51
     .line 52
     .line 53
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->play_error:I
+    sget v1, Lnet/kaki87/soul2/R$string;->play_error:I
 
     .line 54
     .line 55
@@ -380,7 +380,7 @@
     .line 62
     .line 63
     .line 64
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->play_error:I
+    sget v1, Lnet/kaki87/soul2/R$string;->play_error:I
 
     .line 65
     .line 66

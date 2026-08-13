@@ -489,7 +489,7 @@
 
     .line 165
     .line 166
-    sget v12, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_public_black_24:I
+    sget v12, Lnet/kaki87/soul2/R$drawable;->outline_public_black_24:I
 
     .line 167
     .line 168

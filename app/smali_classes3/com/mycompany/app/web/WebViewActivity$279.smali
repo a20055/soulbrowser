@@ -479,7 +479,7 @@
     .line 200
     :cond_c
     :goto_1
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->copied_clipboard:I
+    sget v1, Lnet/kaki87/soul2/R$string;->copied_clipboard:I
 
     .line 201
     .line 202

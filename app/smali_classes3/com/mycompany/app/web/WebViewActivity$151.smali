@@ -353,7 +353,7 @@
 
     .line 150
     .line 151
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->last_page_noti:I
+    sget v1, Lnet/kaki87/soul2/R$string;->last_page_noti:I
 
     .line 152
     .line 153
@@ -584,7 +584,7 @@
 
     .line 259
     .line 260
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->last_page_noti:I
+    sget v1, Lnet/kaki87/soul2/R$string;->last_page_noti:I
 
     .line 261
     .line 262

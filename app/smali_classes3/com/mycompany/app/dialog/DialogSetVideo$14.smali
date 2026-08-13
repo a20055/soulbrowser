@@ -262,7 +262,7 @@
     const/4 v0, 0x4
 
     .line 92
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->default_title:I
+    sget v1, Lnet/kaki87/soul2/R$string;->default_title:I
 
     .line 93
     .line 94

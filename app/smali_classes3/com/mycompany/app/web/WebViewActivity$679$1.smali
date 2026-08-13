@@ -102,7 +102,7 @@
 
     .line 28
     :cond_1
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->fail:I
+    sget v0, Lnet/kaki87/soul2/R$string;->fail:I
 
     .line 29
     .line 30

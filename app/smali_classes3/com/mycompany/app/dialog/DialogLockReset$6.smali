@@ -41,7 +41,7 @@
 
     .line 4
     .line 5
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->reset_noti:I
+    sget v2, Lnet/kaki87/soul2/R$string;->reset_noti:I
 
     .line 6
     .line 7

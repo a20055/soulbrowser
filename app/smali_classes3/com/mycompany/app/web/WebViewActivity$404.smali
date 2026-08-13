@@ -189,7 +189,7 @@
     .line 70
     .line 71
     .line 72
-    sget v1, Lcom/github/kaki87/soulbrowser/R$id;->web_bot_view:I
+    sget v1, Lnet/kaki87/soul2/R$id;->web_bot_view:I
 
     .line 73
     .line 74
@@ -238,7 +238,7 @@
 
     .line 95
     .line 96
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->trans_logo_short_back_white:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->trans_logo_short_back_white:I
 
     .line 97
     .line 98
@@ -251,7 +251,7 @@
 
     .line 102
     :cond_4
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->trans_logo_short_back_color:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->trans_logo_short_back_color:I
 
     .line 103
     .line 104

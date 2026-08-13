@@ -1201,7 +1201,7 @@
     move-result-object v1
 
     .line 188
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->delete_tab:I
+    sget v2, Lnet/kaki87/soul2/R$string;->delete_tab:I
 
     .line 189
     .line 190

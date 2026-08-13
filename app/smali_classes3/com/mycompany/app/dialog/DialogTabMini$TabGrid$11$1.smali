@@ -132,7 +132,7 @@
 
     .line 48
     .line 49
-    sget v9, Lcom/github/kaki87/soulbrowser/R$string;->undelete:I
+    sget v9, Lnet/kaki87/soul2/R$string;->undelete:I
 
     .line 50
     .line 51

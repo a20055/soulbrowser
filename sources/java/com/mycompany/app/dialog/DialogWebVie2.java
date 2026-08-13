@@ -115,6 +115,7 @@ public class DialogWebVie2 extends MyDialogBottom {
     public WebTransControl p1;
     public MyDialogRelative q0;
     public FrameLayout r0;
+    public MyButtonImage r1;
     public AppCompatTextView s0;
     public MyButtonImage t0;
     public MyButtonImage u0;
@@ -955,12 +956,18 @@ public class DialogWebVie2 extends MyDialogBottom {
                     appCompatTextView.setEllipsize(TextUtils.TruncateAt.END);
                     appCompatTextView.setTextSize(1, 16.0f);
                     FrameLayout.LayoutParams layoutParams5 = new FrameLayout.LayoutParams(-1, MainApp.b1);
-                    layoutParams5.setMarginStart(MainApp.E1);
+                    layoutParams5.setMarginStart(MainApp.g1);
                     layoutParams5.setMarginEnd(i2);
                     frameLayout.addView(appCompatTextView, layoutParams5);
+                    MyButtonImage myButtonImageBack = new MyButtonImage(context);
+                    myButtonImageBack.setPadding(G, G, G, G);
+                    ImageView.ScaleType scaleType = ImageView.ScaleType.CENTER_INSIDE;
+                    myButtonImageBack.setScaleType(scaleType);
+                    FrameLayout.LayoutParams layoutParamsBack = new FrameLayout.LayoutParams(MainApp.g1, MainApp.b1);
+                    layoutParamsBack.gravity = 8388611;
+                    frameLayout.addView(myButtonImageBack, layoutParamsBack);
                     MyButtonImage myButtonImage3 = new MyButtonImage(context);
                     myButtonImage3.setPadding(G, G, G, G);
-                    ImageView.ScaleType scaleType = ImageView.ScaleType.CENTER_INSIDE;
                     myButtonImage3.setScaleType(scaleType);
                     FrameLayout.LayoutParams layoutParams6 = new FrameLayout.LayoutParams(MainApp.g1, MainApp.b1);
                     layoutParams6.gravity = 8388613;
@@ -1023,6 +1030,7 @@ public class DialogWebVie2 extends MyDialogBottom {
                     dialogWebVie2.q0 = myDialogRelative;
                     dialogWebVie2.r0 = frameLayout;
                     dialogWebVie2.s0 = appCompatTextView;
+                    dialogWebVie2.r1 = myButtonImageBack;
                     dialogWebVie2.t0 = myButtonImage3;
                     dialogWebVie2.u0 = myButtonImage4;
                     dialogWebVie2.v0 = myButtonImage2;
@@ -1053,8 +1061,10 @@ public class DialogWebVie2 extends MyDialogBottom {
                                     dialogWebVie22.s0.setTextColor(-328966);
                                     dialogWebVie22.t0.setImageResource(R.drawable.outline_refresh_dark_24);
                                     dialogWebVie22.u0.setImageResource(R.drawable.outline_close_dark_24);
+                                    dialogWebVie22.r1.setImageResource(R.drawable.outline_chevron_left_dark_24);
                                     dialogWebVie22.t0.setBgPreColor(-12632257);
                                     dialogWebVie22.u0.setBgPreColor(-12632257);
+                                    dialogWebVie22.r1.setBgPreColor(-12632257);
                                     dialogWebVie22.z0.g(-922746881, -16777216);
                                 } else {
                                     myDialogRelative2.setBackgroundColor(-1);
@@ -1062,8 +1072,10 @@ public class DialogWebVie2 extends MyDialogBottom {
                                     dialogWebVie22.s0.setTextColor(-16777216);
                                     dialogWebVie22.t0.setImageResource(R.drawable.outline_refresh_black_24);
                                     dialogWebVie22.u0.setImageResource(R.drawable.outline_close_black_24);
+                                    dialogWebVie22.r1.setImageResource(R.drawable.outline_chevron_left_black_24);
                                     dialogWebVie22.t0.setBgPreColor(-2039584);
                                     dialogWebVie22.u0.setBgPreColor(-2039584);
+                                    dialogWebVie22.r1.setBgPreColor(-2039584);
                                     dialogWebVie22.z0.g(-13022805, -460552);
                                 }
                                 if (dialogWebVie22.h0) {
@@ -1110,6 +1122,12 @@ public class DialogWebVie2 extends MyDialogBottom {
                                         }
                                         dialogWebVie23.J(webNestView.getProgress());
                                         dialogWebVie23.y0.stopLoading();
+                                    }
+                                });
+                                dialogWebVie22.r1.setOnClickListener(new View.OnClickListener() { // from class: com.mycompany.app.dialog.DialogWebVie2.31
+                                    @Override // android.view.View.OnClickListener
+                                    public final void onClick(View view3) {
+                                        DialogWebVie2.this.dismiss();
                                     }
                                 });
                                 MyButtonImage myButtonImage5 = dialogWebVie22.v0;

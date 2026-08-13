@@ -237,7 +237,7 @@
 
     .line 76
     .line 77
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->auto_detect:I
+    sget v0, Lnet/kaki87/soul2/R$string;->auto_detect:I
 
     .line 78
     .line 79
@@ -246,7 +246,7 @@
     .line 80
     .line 81
     .line 82
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->not_support_site:I
+    sget p2, Lnet/kaki87/soul2/R$string;->not_support_site:I
 
     .line 83
     .line 84

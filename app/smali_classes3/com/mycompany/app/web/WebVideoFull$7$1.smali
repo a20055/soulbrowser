@@ -65,7 +65,7 @@
 
     .line 15
     .line 16
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->not_support_video:I
+    sget v2, Lnet/kaki87/soul2/R$string;->not_support_video:I
 
     .line 17
     .line 18

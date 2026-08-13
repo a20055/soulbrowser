@@ -205,7 +205,7 @@
 
     .line 74
     .line 75
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->time_day:I
+    sget v0, Lnet/kaki87/soul2/R$string;->time_day:I
 
     .line 76
     .line 77
@@ -269,7 +269,7 @@
 
     .line 7
     .line 8
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->auto_update:I
+    sget v3, Lnet/kaki87/soul2/R$string;->auto_update:I
 
     .line 9
     .line 10
@@ -303,7 +303,7 @@
 
     .line 23
     .line 24
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->update_time:I
+    sget v2, Lnet/kaki87/soul2/R$string;->update_time:I
 
     .line 25
     .line 26

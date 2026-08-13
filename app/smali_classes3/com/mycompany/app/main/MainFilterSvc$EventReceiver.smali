@@ -62,7 +62,7 @@
     .line 9
     .line 10
     .line 11
-    const-string p2, "com.github.kaki87.soulbrowser.ACTION_FILTER_CANCEL"
+    const-string p2, "net.kaki87.soul2.ACTION_FILTER_CANCEL"
 
     .line 12
     .line 13
@@ -130,7 +130,7 @@
 
     .line 40
     .line 41
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->cancelled:I
+    sget v0, Lnet/kaki87/soul2/R$string;->cancelled:I
 
     .line 42
     .line 43

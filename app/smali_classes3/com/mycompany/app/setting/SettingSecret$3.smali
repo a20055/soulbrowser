@@ -75,7 +75,7 @@
 
     .line 19
     .line 20
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->secret_data_info:I
+    sget v1, Lnet/kaki87/soul2/R$string;->secret_data_info:I
 
     .line 21
     .line 22

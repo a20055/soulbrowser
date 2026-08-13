@@ -127,7 +127,7 @@
 
     .line 46
     .line 47
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->not_loaded:I
+    sget v4, Lnet/kaki87/soul2/R$string;->not_loaded:I
 
     .line 48
     .line 49

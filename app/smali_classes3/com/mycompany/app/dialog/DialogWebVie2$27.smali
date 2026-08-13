@@ -56,7 +56,7 @@
 
     .line 8
     .line 9
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->wait_retry:I
+    sget v1, Lnet/kaki87/soul2/R$string;->wait_retry:I
 
     .line 10
     .line 11
@@ -81,7 +81,7 @@
 
     .line 20
     .line 21
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->http_warning:I
+    sget v1, Lnet/kaki87/soul2/R$string;->http_warning:I
 
     .line 22
     .line 23
@@ -109,7 +109,7 @@
 
     .line 33
     .line 34
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->wait_retry:I
+    sget v1, Lnet/kaki87/soul2/R$string;->wait_retry:I
 
     .line 35
     .line 36
@@ -230,7 +230,7 @@
 
     .line 34
     .line 35
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->wait_retry:I
+    sget v0, Lnet/kaki87/soul2/R$string;->wait_retry:I
 
     .line 36
     .line 37
@@ -309,7 +309,7 @@
 
     .line 8
     .line 9
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->wait_retry:I
+    sget v1, Lnet/kaki87/soul2/R$string;->wait_retry:I
 
     .line 10
     .line 11
@@ -334,7 +334,7 @@
 
     .line 20
     .line 21
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->http_warning:I
+    sget v1, Lnet/kaki87/soul2/R$string;->http_warning:I
 
     .line 22
     .line 23
@@ -362,7 +362,7 @@
 
     .line 33
     .line 34
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->wait_retry:I
+    sget v1, Lnet/kaki87/soul2/R$string;->wait_retry:I
 
     .line 35
     .line 36
@@ -437,7 +437,7 @@
 
     .line 70
     .line 71
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->select_lang:I
+    sget v1, Lnet/kaki87/soul2/R$string;->select_lang:I
 
     .line 72
     .line 73

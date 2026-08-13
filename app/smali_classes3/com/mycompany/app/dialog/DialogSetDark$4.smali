@@ -221,7 +221,7 @@
 
     .line 86
     .line 87
-    sget p3, Lcom/github/kaki87/soulbrowser/R$string;->img_bright:I
+    sget p3, Lnet/kaki87/soul2/R$string;->img_bright:I
 
     .line 88
     .line 89
@@ -351,7 +351,7 @@
 
     .line 147
     .line 148
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->web_page:I
+    sget v2, Lnet/kaki87/soul2/R$string;->web_page:I
 
     .line 149
     .line 150

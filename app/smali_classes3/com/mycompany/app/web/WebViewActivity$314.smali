@@ -408,7 +408,7 @@
     .line 154
     .line 155
     :goto_3
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->copied_clipboard:I
+    sget p2, Lnet/kaki87/soul2/R$string;->copied_clipboard:I
 
     .line 156
     .line 157

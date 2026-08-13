@@ -216,7 +216,7 @@
     .line 86
     .line 87
     .line 88
-    sget v7, Lcom/github/kaki87/soulbrowser/R$string;->page_move:I
+    sget v7, Lnet/kaki87/soul2/R$string;->page_move:I
 
     .line 89
     .line 90
@@ -286,7 +286,7 @@
     .line 120
     .line 121
     .line 122
-    sget v8, Lcom/github/kaki87/soulbrowser/R$string;->not_used:I
+    sget v8, Lnet/kaki87/soul2/R$string;->not_used:I
 
     .line 123
     .line 124

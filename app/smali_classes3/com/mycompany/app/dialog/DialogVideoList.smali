@@ -3449,7 +3449,7 @@
 
     .line 35
     .line 36
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->no_down_video:I
+    sget v1, Lnet/kaki87/soul2/R$string;->no_down_video:I
 
     .line 37
     .line 38
@@ -3466,7 +3466,7 @@
 
     .line 43
     .line 44
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->video_link_1:I
+    sget v1, Lnet/kaki87/soul2/R$string;->video_link_1:I
 
     .line 45
     .line 46

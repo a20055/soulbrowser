@@ -151,95 +151,95 @@
 
     .line 52
     .line 53
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->effect_original:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->effect_original:I
 
     .line 54
     .line 55
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->effect_auto_fix:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->effect_auto_fix:I
 
     .line 56
     .line 57
-    sget v3, Lcom/github/kaki87/soulbrowser/R$drawable;->effect_brightness:I
+    sget v3, Lnet/kaki87/soul2/R$drawable;->effect_brightness:I
 
     .line 58
     .line 59
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->effect_contrast:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->effect_contrast:I
 
     .line 60
     .line 61
-    sget v5, Lcom/github/kaki87/soulbrowser/R$drawable;->effect_cross_process:I
+    sget v5, Lnet/kaki87/soul2/R$drawable;->effect_cross_process:I
 
     .line 62
     .line 63
-    sget v6, Lcom/github/kaki87/soulbrowser/R$drawable;->effect_documentary:I
+    sget v6, Lnet/kaki87/soul2/R$drawable;->effect_documentary:I
 
     .line 64
     .line 65
-    sget v7, Lcom/github/kaki87/soulbrowser/R$drawable;->effect_duo_tone:I
+    sget v7, Lnet/kaki87/soul2/R$drawable;->effect_duo_tone:I
 
     .line 66
     .line 67
-    sget v8, Lcom/github/kaki87/soulbrowser/R$drawable;->effect_fill_light:I
+    sget v8, Lnet/kaki87/soul2/R$drawable;->effect_fill_light:I
 
     .line 68
     .line 69
-    sget v9, Lcom/github/kaki87/soulbrowser/R$drawable;->effect_fish_eye:I
+    sget v9, Lnet/kaki87/soul2/R$drawable;->effect_fish_eye:I
 
     .line 70
     .line 71
-    sget v10, Lcom/github/kaki87/soulbrowser/R$drawable;->effect_grain:I
+    sget v10, Lnet/kaki87/soul2/R$drawable;->effect_grain:I
 
     .line 72
     .line 73
-    sget v11, Lcom/github/kaki87/soulbrowser/R$drawable;->effect_gray_scale:I
+    sget v11, Lnet/kaki87/soul2/R$drawable;->effect_gray_scale:I
 
     .line 74
     .line 75
-    sget v12, Lcom/github/kaki87/soulbrowser/R$drawable;->effect_lomoish:I
+    sget v12, Lnet/kaki87/soul2/R$drawable;->effect_lomoish:I
 
     .line 76
     .line 77
-    sget v13, Lcom/github/kaki87/soulbrowser/R$drawable;->effect_negative:I
+    sget v13, Lnet/kaki87/soul2/R$drawable;->effect_negative:I
 
     .line 78
     .line 79
-    sget v14, Lcom/github/kaki87/soulbrowser/R$drawable;->effect_posterize:I
+    sget v14, Lnet/kaki87/soul2/R$drawable;->effect_posterize:I
 
     .line 80
     .line 81
-    sget v15, Lcom/github/kaki87/soulbrowser/R$drawable;->effect_saturate:I
+    sget v15, Lnet/kaki87/soul2/R$drawable;->effect_saturate:I
 
     .line 82
     .line 83
-    sget v16, Lcom/github/kaki87/soulbrowser/R$drawable;->effect_sepia:I
+    sget v16, Lnet/kaki87/soul2/R$drawable;->effect_sepia:I
 
     .line 84
     .line 85
-    sget v17, Lcom/github/kaki87/soulbrowser/R$drawable;->effect_sharpen:I
+    sget v17, Lnet/kaki87/soul2/R$drawable;->effect_sharpen:I
 
     .line 86
     .line 87
-    sget v18, Lcom/github/kaki87/soulbrowser/R$drawable;->effect_temperature:I
+    sget v18, Lnet/kaki87/soul2/R$drawable;->effect_temperature:I
 
     .line 88
     .line 89
-    sget v19, Lcom/github/kaki87/soulbrowser/R$drawable;->effect_tint:I
+    sget v19, Lnet/kaki87/soul2/R$drawable;->effect_tint:I
 
     .line 90
     .line 91
-    sget v20, Lcom/github/kaki87/soulbrowser/R$drawable;->effect_vignette:I
+    sget v20, Lnet/kaki87/soul2/R$drawable;->effect_vignette:I
 
     .line 92
     .line 93
-    sget v21, Lcom/github/kaki87/soulbrowser/R$drawable;->effect_flip_horizontal:I
+    sget v21, Lnet/kaki87/soul2/R$drawable;->effect_flip_horizontal:I
 
     .line 94
     .line 95
-    sget v22, Lcom/github/kaki87/soulbrowser/R$drawable;->effect_flip_vertical:I
+    sget v22, Lnet/kaki87/soul2/R$drawable;->effect_flip_vertical:I
 
     .line 96
     .line 97
-    sget v23, Lcom/github/kaki87/soulbrowser/R$drawable;->effect_rotate:I
+    sget v23, Lnet/kaki87/soul2/R$drawable;->effect_rotate:I
 
     .line 98
     .line 99

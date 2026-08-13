@@ -158,7 +158,7 @@
 
     .line 54
     :cond_5
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->download:I
+    sget p1, Lnet/kaki87/soul2/R$string;->download:I
 
     .line 55
     .line 56

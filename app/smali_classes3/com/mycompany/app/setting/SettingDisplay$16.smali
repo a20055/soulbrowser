@@ -62,7 +62,7 @@
 
     .line 14
     .line 15
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->header_color:I
+    sget v3, Lnet/kaki87/soul2/R$string;->header_color:I
 
     .line 16
     .line 17

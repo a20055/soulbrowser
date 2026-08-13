@@ -1080,9 +1080,9 @@
     .line 83
     :sswitch_data_0
     .sparse-switch
-        -0x7bdeeb30 -> :sswitch_2
-        -0x11a64b39 -> :sswitch_1
-        0x66d36ffa -> :sswitch_0
+        -0x4ec53386 -> :sswitch_2
+        -0x361a2f35 -> :sswitch_1
+        0x759d29f7 -> :sswitch_0
     .end sparse-switch
 
     .line 84
@@ -4642,6 +4642,8 @@
     .sparse-switch
         -0x620c002b -> :sswitch_e
         -0x4ec53386 -> :sswitch_d
+        -0x4ec53386 -> :sswitch_2
+        -0x361a2f35 -> :sswitch_1
         -0x3600cb04 -> :sswitch_c
         -0x25eb9b01 -> :sswitch_b
         0xe70 -> :sswitch_a
@@ -4652,9 +4654,7 @@
         0x3107ab -> :sswitch_5
         0x6903bce -> :sswitch_4
         0x690e016 -> :sswitch_3
-        0x692b2e2 -> :sswitch_2
-        0x6937454 -> :sswitch_1
-        0x20ef99e6 -> :sswitch_0
+        0x759d29f7 -> :sswitch_0
     .end sparse-switch
 
     .line 392

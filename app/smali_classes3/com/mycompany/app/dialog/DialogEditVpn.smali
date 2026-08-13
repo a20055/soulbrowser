@@ -904,7 +904,7 @@
 
     .line 117
     .line 118
-    sget v10, Lcom/github/kaki87/soulbrowser/R$drawable;->edit_cursor:I
+    sget v10, Lnet/kaki87/soul2/R$drawable;->edit_cursor:I
 
     .line 119
     .line 120
@@ -1122,7 +1122,7 @@
 
     .line 236
     .line 237
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->edit_cursor:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->edit_cursor:I
 
     .line 238
     .line 239
@@ -1313,7 +1313,7 @@
 
     .line 336
     .line 337
-    sget v8, Lcom/github/kaki87/soulbrowser/R$drawable;->edit_cursor:I
+    sget v8, Lnet/kaki87/soul2/R$drawable;->edit_cursor:I
 
     .line 338
     .line 339
@@ -1496,7 +1496,7 @@
 
     .line 432
     .line 433
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->edit_cursor:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->edit_cursor:I
 
     .line 434
     .line 435
@@ -1659,7 +1659,7 @@
 
     .line 518
     .line 519
-    sget v5, Lcom/github/kaki87/soulbrowser/R$drawable;->edit_cursor:I
+    sget v5, Lnet/kaki87/soul2/R$drawable;->edit_cursor:I
 
     .line 520
     .line 521
@@ -1765,7 +1765,7 @@
     .line 574
     .line 575
     .line 576
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->apply:I
+    sget v1, Lnet/kaki87/soul2/R$string;->apply:I
 
     .line 577
     .line 578
@@ -1998,7 +1998,7 @@
 
     .line 36
     .line 37
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->input_url:I
+    sget v2, Lnet/kaki87/soul2/R$string;->input_url:I
 
     .line 38
     .line 39
@@ -2072,7 +2072,7 @@
 
     .line 72
     .line 73
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->invalid_url:I
+    sget v2, Lnet/kaki87/soul2/R$string;->invalid_url:I
 
     .line 74
     .line 75
@@ -2099,7 +2099,7 @@
 
     .line 84
     .line 85
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->invalid_url:I
+    sget v2, Lnet/kaki87/soul2/R$string;->invalid_url:I
 
     .line 86
     .line 87
@@ -2365,7 +2365,7 @@
 
     .line 101
     .line 102
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->vpn_ip_guide_1:I
+    sget v0, Lnet/kaki87/soul2/R$string;->vpn_ip_guide_1:I
 
     .line 103
     .line 104
@@ -2382,7 +2382,7 @@
 
     .line 110
     .line 111
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->vpn_ip_guide_2:I
+    sget v0, Lnet/kaki87/soul2/R$string;->vpn_ip_guide_2:I
 
     .line 112
     .line 113

@@ -783,7 +783,7 @@
     .line 347
     .line 348
     .line 349
-    sget v9, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_download_done_white_24:I
+    sget v9, Lnet/kaki87/soul2/R$drawable;->outline_download_done_white_24:I
 
     .line 350
     .line 351
@@ -807,7 +807,7 @@
 
     .line 360
     .line 361
-    sget v5, Lcom/github/kaki87/soulbrowser/R$string;->down_complete:I
+    sget v5, Lnet/kaki87/soul2/R$string;->down_complete:I
 
     .line 362
     .line 363
@@ -844,7 +844,7 @@
 
     .line 379
     .line 380
-    const-string v5, "com.github.kaki87.soulbrowser.NOTI_GROUP_DOWN"
+    const-string v5, "net.kaki87.soul2.NOTI_GROUP_DOWN"
 
     .line 381
     .line 382
@@ -852,7 +852,7 @@
 
     .line 383
     .line 384
-    sget v5, Lcom/github/kaki87/soulbrowser/R$drawable;->baseline_offline_pin_gray_20:I
+    sget v5, Lnet/kaki87/soul2/R$drawable;->baseline_offline_pin_gray_20:I
 
     .line 385
     .line 386

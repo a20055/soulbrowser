@@ -75,7 +75,7 @@
 
     .line 21
     .line 22
-    sget v3, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_lock_dark_84:I
+    sget v3, Lnet/kaki87/soul2/R$drawable;->outline_lock_dark_84:I
 
     .line 23
     .line 24
@@ -134,7 +134,7 @@
 
     .line 53
     .line 54
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_normal_dark:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->selector_normal_dark:I
 
     .line 55
     .line 56
@@ -152,7 +152,7 @@
 
     .line 62
     .line 63
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_normal_dark:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->selector_normal_dark:I
 
     .line 64
     .line 65
@@ -169,7 +169,7 @@
 
     .line 70
     .line 71
-    sget v3, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_lock_black_84:I
+    sget v3, Lnet/kaki87/soul2/R$drawable;->outline_lock_black_84:I
 
     .line 72
     .line 73
@@ -228,7 +228,7 @@
 
     .line 102
     .line 103
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_normal_gray:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->selector_normal_gray:I
 
     .line 104
     .line 105
@@ -246,7 +246,7 @@
 
     .line 111
     .line 112
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_normal_gray:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->selector_normal_gray:I
 
     .line 113
     .line 114
@@ -393,7 +393,7 @@
 
     .line 183
     .line 184
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->secret_reset:I
+    sget v2, Lnet/kaki87/soul2/R$string;->secret_reset:I
 
     .line 185
     .line 186
@@ -456,7 +456,7 @@
 
     .line 214
     .line 215
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->cancel:I
+    sget v2, Lnet/kaki87/soul2/R$string;->cancel:I
 
     .line 216
     .line 217
@@ -522,7 +522,7 @@
 
     .line 246
     .line 247
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->normal_start:I
+    sget v2, Lnet/kaki87/soul2/R$string;->normal_start:I
 
     .line 248
     .line 249
@@ -539,7 +539,7 @@
 
     .line 254
     .line 255
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->secret_reset:I
+    sget v2, Lnet/kaki87/soul2/R$string;->secret_reset:I
 
     .line 256
     .line 257

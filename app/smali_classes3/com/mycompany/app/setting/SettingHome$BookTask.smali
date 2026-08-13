@@ -1105,7 +1105,7 @@
 
     .line 82
     .line 83
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->import_no_book:I
+    sget v1, Lnet/kaki87/soul2/R$string;->import_no_book:I
 
     .line 84
     .line 85

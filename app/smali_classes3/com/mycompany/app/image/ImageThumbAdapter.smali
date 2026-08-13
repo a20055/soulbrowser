@@ -323,7 +323,7 @@
 
     .line 110
     .line 111
-    sget p2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_error_dark_web_24:I
+    sget p2, Lnet/kaki87/soul2/R$drawable;->outline_error_dark_web_24:I
 
     .line 112
     .line 113
@@ -932,7 +932,7 @@
 
     .line 32
     .line 33
-    sget p2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_error_dark_web_24:I
+    sget p2, Lnet/kaki87/soul2/R$drawable;->outline_error_dark_web_24:I
 
     .line 34
     .line 35

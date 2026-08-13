@@ -90,7 +90,7 @@
 
     .line 4
     :cond_0
-    sget v0, Lcom/github/kaki87/soulbrowser/R$style;->DialogExpandTheme:I
+    sget v0, Lnet/kaki87/soul2/R$style;->DialogExpandTheme:I
 
     :goto_0
     invoke-direct {p0, p1, v0}, Lcom/mycompany/app/view/MyDialogBottom;-><init>(Landroid/content/Context;I)V
@@ -119,7 +119,7 @@
 
     .line 1
     :cond_0
-    sget v1, Lcom/github/kaki87/soulbrowser/R$style;->DialogExpandTheme:I
+    sget v1, Lnet/kaki87/soul2/R$style;->DialogExpandTheme:I
 
     :goto_0
     invoke-direct {p0, p1, v1}, Lcom/mycompany/app/view/MyDialogBottom;-><init>(Landroid/content/Context;I)V
@@ -452,7 +452,7 @@
 
     .line 96
     :cond_8
-    const-string v5, "com.github.kaki87.soulbrowser"
+    const-string v5, "net.kaki87.soul2"
 
     .line 97
     .line 98

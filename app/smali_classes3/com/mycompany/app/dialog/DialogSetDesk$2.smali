@@ -70,7 +70,7 @@
 
     .line 18
     .line 19
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_settings_dark_20:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_settings_dark_20:I
 
     .line 20
     .line 21
@@ -101,7 +101,7 @@
 
     .line 34
     .line 35
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_settings_black_20:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_settings_black_20:I
 
     .line 36
     .line 37
@@ -227,7 +227,7 @@
 
     .line 90
     .line 91
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->mobile_mode:I
+    sget v6, Lnet/kaki87/soul2/R$string;->mobile_mode:I
 
     .line 92
     .line 93
@@ -245,7 +245,7 @@
 
     .line 100
     .line 101
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->desk_one:I
+    sget v2, Lnet/kaki87/soul2/R$string;->desk_one:I
 
     .line 102
     .line 103
@@ -263,7 +263,7 @@
 
     .line 110
     .line 111
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->desk_all:I
+    sget v2, Lnet/kaki87/soul2/R$string;->desk_all:I
 
     .line 112
     .line 113

@@ -439,11 +439,9 @@ public class SettingMain extends SettingActivity {
         arrayList.addAll(arrayList23);
         ArrayList arrayList24 = new ArrayList();
         arrayList24.add(new SettingListAdapter.SettingItem(context, 33, 1, R.string.app_ver, 0, (String) null));
-        arrayList24.add(new SettingListAdapter.SettingItem(context, 33, 3, R.string.notice_tos, 0, (String) null));
-        arrayList24.add(new SettingListAdapter.SettingItem(context, 33, 4, R.string.notice_privacy, 0, (String) null));
-        arrayList24.add(new SettingListAdapter.SettingItem(context, 33, 5, R.string.license, 0, (String) null));
-        arrayList24.add(new SettingListAdapter.SettingItem(context, 33, 7, R.string.freq_asked, 0, (String) null));
-        arrayList24.add(new SettingListAdapter.SettingItem(context, 33, 8, R.string.blog_title, 0, (String) null));
+        arrayList24.add(new SettingListAdapter.SettingItem(context, 33, 2, R.string.source_code, 0, (String) null));
+        arrayList24.add(new SettingListAdapter.SettingItem(context, 33, 3, R.string.bug_tracker, 0, (String) null));
+        arrayList24.add(new SettingListAdapter.SettingItem(context, 33, 4, R.string.license, 0, (String) null));
         arrayList.addAll(arrayList24);
         return arrayList;
     }
@@ -691,10 +689,7 @@ public class SettingMain extends SettingActivity {
             arrayList.add(new SettingListAdapter.SettingItem(27, R.string.clear_data, R.drawable.outline_delete_sweep_dark_24, 0));
             arrayList.add(new SettingListAdapter.SettingItem(28, R.string.vpn, R.drawable.outline_vpn_key_dark_24, 2));
             arrayList.add(new SettingListAdapter.SettingItem(29, false));
-            arrayList.add(new SettingListAdapter.SettingItem(30, R.string.rate_app, R.drawable.outline_thumb_up_dark_24, 1));
-            arrayList.add(new SettingListAdapter.SettingItem(31, R.string.share_app, R.drawable.outline_favorite_dark_24, 0));
-            arrayList.add(new SettingListAdapter.SettingItem(32, R.string.feedback, R.drawable.outline_mail_dark_24, 0));
-            arrayList.add(new SettingListAdapter.SettingItem(33, R.string.info, R.drawable.outline_info_dark_24, 2));
+            arrayList.add(new SettingListAdapter.SettingItem(33, R.string.info, R.drawable.outline_info_dark_24, 3));
         } else {
             arrayList.add(new SettingListAdapter.SettingItem(1, R.string.general, R.drawable.outline_settings_black_24, 1));
             arrayList.add(new SettingListAdapter.SettingItem(2, R.string.advanced, R.drawable.outline_settings_suggest_black_24, 0));
@@ -725,10 +720,7 @@ public class SettingMain extends SettingActivity {
             arrayList.add(new SettingListAdapter.SettingItem(27, R.string.clear_data, R.drawable.outline_delete_sweep_black_24, 0));
             arrayList.add(new SettingListAdapter.SettingItem(28, R.string.vpn, R.drawable.outline_vpn_key_black_24, 2));
             arrayList.add(new SettingListAdapter.SettingItem(29, false));
-            arrayList.add(new SettingListAdapter.SettingItem(30, R.string.rate_app, R.drawable.outline_thumb_up_black_24, 1));
-            arrayList.add(new SettingListAdapter.SettingItem(31, R.string.share_app, R.drawable.outline_favorite_black_24, 0));
-            arrayList.add(new SettingListAdapter.SettingItem(32, R.string.feedback, R.drawable.outline_mail_black_24, 0));
-            arrayList.add(new SettingListAdapter.SettingItem(33, R.string.info, R.drawable.outline_info_black_24, 2));
+            arrayList.add(new SettingListAdapter.SettingItem(33, R.string.info, R.drawable.outline_info_black_24, 3));
         }
         arrayList.add(new SettingListAdapter.SettingItem(34, false));
         this.o2 = arrayList;

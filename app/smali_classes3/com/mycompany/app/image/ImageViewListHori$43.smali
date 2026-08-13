@@ -69,7 +69,7 @@
 
     .line 18
     .line 19
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->invalid_path:I
+    sget p2, Lnet/kaki87/soul2/R$string;->invalid_path:I
 
     .line 20
     .line 21
@@ -176,7 +176,7 @@
 
     .line 67
     .line 68
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->invalid_path:I
+    sget p2, Lnet/kaki87/soul2/R$string;->invalid_path:I
 
     .line 69
     .line 70
@@ -194,7 +194,7 @@
 
     .line 75
     .line 76
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->no_image:I
+    sget p2, Lnet/kaki87/soul2/R$string;->no_image:I
 
     .line 77
     .line 78
@@ -527,7 +527,7 @@
 
     .line 36
     .line 37
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->no_image:I
+    sget v1, Lnet/kaki87/soul2/R$string;->no_image:I
 
     .line 38
     .line 39

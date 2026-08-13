@@ -41,7 +41,7 @@
 
     .line 4
     .line 5
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->pay_fail:I
+    sget v1, Lnet/kaki87/soul2/R$string;->pay_fail:I
 
     .line 6
     .line 7

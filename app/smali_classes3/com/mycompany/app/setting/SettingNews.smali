@@ -48,31 +48,31 @@
     .locals 7
 
     .line 1
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->reader_mode:I
+    sget v0, Lnet/kaki87/soul2/R$string;->reader_mode:I
 
     .line 2
     .line 3
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->preview:I
+    sget v1, Lnet/kaki87/soul2/R$string;->preview:I
 
     .line 4
     .line 5
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->open_url:I
+    sget v2, Lnet/kaki87/soul2/R$string;->open_url:I
 
     .line 6
     .line 7
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->new_url:I
+    sget v3, Lnet/kaki87/soul2/R$string;->new_url:I
 
     .line 8
     .line 9
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->group_url:I
+    sget v4, Lnet/kaki87/soul2/R$string;->group_url:I
 
     .line 10
     .line 11
-    sget v5, Lcom/github/kaki87/soulbrowser/R$string;->back_url:I
+    sget v5, Lnet/kaki87/soul2/R$string;->back_url:I
 
     .line 12
     .line 13
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->secret_tab:I
+    sget v6, Lnet/kaki87/soul2/R$string;->secret_tab:I
 
     .line 14
     .line 15
@@ -737,11 +737,11 @@
 
     .line 28
     .line 29
-    sget v9, Lcom/github/kaki87/soulbrowser/R$string;->news_show:I
+    sget v9, Lnet/kaki87/soul2/R$string;->news_show:I
 
     .line 30
     .line 31
-    sget v10, Lcom/github/kaki87/soulbrowser/R$string;->not_support_locale:I
+    sget v10, Lnet/kaki87/soul2/R$string;->not_support_locale:I
 
     .line 32
     .line 33
@@ -772,7 +772,7 @@
 
     .line 45
     .line 46
-    sget v10, Lcom/github/kaki87/soulbrowser/R$string;->news_info_1:I
+    sget v10, Lnet/kaki87/soul2/R$string;->news_info_1:I
 
     .line 47
     .line 48
@@ -803,7 +803,7 @@
 
     .line 60
     .line 61
-    sget v11, Lcom/github/kaki87/soulbrowser/R$string;->open_with:I
+    sget v11, Lnet/kaki87/soul2/R$string;->open_with:I
 
     .line 62
     .line 63
@@ -878,11 +878,11 @@
 
     .line 98
     .line 99
-    sget v13, Lcom/github/kaki87/soulbrowser/R$string;->news_show:I
+    sget v13, Lnet/kaki87/soul2/R$string;->news_show:I
 
     .line 100
     .line 101
-    sget v14, Lcom/github/kaki87/soulbrowser/R$string;->not_support_locale:I
+    sget v14, Lnet/kaki87/soul2/R$string;->not_support_locale:I
 
     .line 102
     .line 103
@@ -914,11 +914,11 @@
 
     .line 116
     .line 117
-    sget v14, Lcom/github/kaki87/soulbrowser/R$string;->news_info_1:I
+    sget v14, Lnet/kaki87/soul2/R$string;->news_info_1:I
 
     .line 118
     .line 119
-    sget v15, Lcom/github/kaki87/soulbrowser/R$string;->news_info_2:I
+    sget v15, Lnet/kaki87/soul2/R$string;->news_info_2:I
 
     .line 120
     .line 121
@@ -947,7 +947,7 @@
 
     .line 133
     .line 134
-    sget v15, Lcom/github/kaki87/soulbrowser/R$string;->open_with:I
+    sget v15, Lnet/kaki87/soul2/R$string;->open_with:I
 
     .line 135
     .line 136
@@ -994,7 +994,7 @@
 
     .line 158
     .line 159
-    sget v13, Lcom/github/kaki87/soulbrowser/R$string;->news_locale:I
+    sget v13, Lnet/kaki87/soul2/R$string;->news_locale:I
 
     .line 160
     .line 161
@@ -1030,7 +1030,7 @@
 
     .line 176
     .line 177
-    sget v14, Lcom/github/kaki87/soulbrowser/R$string;->recent_lang:I
+    sget v14, Lnet/kaki87/soul2/R$string;->recent_lang:I
 
     .line 178
     .line 179
@@ -1088,7 +1088,7 @@
 
     .line 206
     .line 207
-    sget v13, Lcom/github/kaki87/soulbrowser/R$string;->news_trans:I
+    sget v13, Lnet/kaki87/soul2/R$string;->news_trans:I
 
     .line 208
     .line 209
@@ -1125,7 +1125,7 @@
 
     .line 225
     .line 226
-    sget v14, Lcom/github/kaki87/soulbrowser/R$string;->recent_lang:I
+    sget v14, Lnet/kaki87/soul2/R$string;->recent_lang:I
 
     .line 227
     .line 228
@@ -1181,11 +1181,11 @@
 
     .line 255
     .line 256
-    sget v13, Lcom/github/kaki87/soulbrowser/R$string;->search_icon:I
+    sget v13, Lnet/kaki87/soul2/R$string;->search_icon:I
 
     .line 257
     .line 258
-    sget v14, Lcom/github/kaki87/soulbrowser/R$string;->drag_move_guide:I
+    sget v14, Lnet/kaki87/soul2/R$string;->drag_move_guide:I
 
     .line 259
     .line 260
@@ -1218,7 +1218,7 @@
 
     .line 274
     .line 275
-    sget v9, Lcom/github/kaki87/soulbrowser/R$string;->icon_color:I
+    sget v9, Lnet/kaki87/soul2/R$string;->icon_color:I
 
     .line 276
     .line 277
@@ -1257,7 +1257,7 @@
 
     .line 2
     .line 3
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->history_none:I
+    sget p1, Lnet/kaki87/soul2/R$string;->history_none:I
 
     .line 4
     .line 5
@@ -1277,7 +1277,7 @@
 
     .line 11
     .line 12
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->history_zero:I
+    sget p1, Lnet/kaki87/soul2/R$string;->history_zero:I
 
     .line 13
     .line 14
@@ -1373,7 +1373,7 @@
 
     .line 8
     :cond_0
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->not_used:I
+    sget v0, Lnet/kaki87/soul2/R$string;->not_used:I
 
     .line 9
     .line 10
@@ -1648,7 +1648,7 @@
     const/4 v0, 0x0
 
     .line 45
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->history_zero:I
+    sget v1, Lnet/kaki87/soul2/R$string;->history_zero:I
 
     .line 46
     .line 47
@@ -1669,7 +1669,7 @@
     const/4 v0, 0x1
 
     .line 56
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->history_none:I
+    sget v1, Lnet/kaki87/soul2/R$string;->history_none:I
 
     .line 57
     .line 58
@@ -1690,7 +1690,7 @@
     const/4 v0, 0x2
 
     .line 67
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->setting:I
+    sget v1, Lnet/kaki87/soul2/R$string;->setting:I
 
     .line 68
     .line 69
@@ -1766,7 +1766,7 @@
     move-result-object p1
 
     .line 8
-    sget v0, Lcom/github/kaki87/soulbrowser/R$array;->news_lang:I
+    sget v0, Lnet/kaki87/soul2/R$array;->news_lang:I
 
     .line 9
     .line 10
@@ -1790,7 +1790,7 @@
     move-result-object p1
 
     .line 20
-    sget v0, Lcom/github/kaki87/soulbrowser/R$array;->news_code:I
+    sget v0, Lnet/kaki87/soul2/R$array;->news_code:I
 
     .line 21
     .line 22
@@ -1830,7 +1830,7 @@
 
     .line 39
     .line 40
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->news_title:I
+    sget p1, Lnet/kaki87/soul2/R$string;->news_title:I
 
     .line 41
     .line 42

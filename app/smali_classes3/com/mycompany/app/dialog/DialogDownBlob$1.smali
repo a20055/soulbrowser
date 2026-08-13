@@ -310,7 +310,7 @@
     move-result-object v9
 
     .line 147
-    sget v12, Lcom/github/kaki87/soulbrowser/R$string;->total:I
+    sget v12, Lnet/kaki87/soul2/R$string;->total:I
 
     .line 148
     .line 149
@@ -424,7 +424,7 @@
     .line 207
     .line 208
     .line 209
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->delete:I
+    sget v1, Lnet/kaki87/soul2/R$string;->delete:I
 
     .line 210
     .line 211

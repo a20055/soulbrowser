@@ -83,7 +83,7 @@
 
     .line 24
     .line 25
-    sget v3, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_backspace_dark_24:I
+    sget v3, Lnet/kaki87/soul2/R$drawable;->outline_backspace_dark_24:I
 
     .line 26
     .line 27
@@ -105,7 +105,7 @@
 
     .line 36
     :cond_2
-    sget v3, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_backspace_black_24:I
+    sget v3, Lnet/kaki87/soul2/R$drawable;->outline_backspace_black_24:I
 
     .line 37
     .line 38

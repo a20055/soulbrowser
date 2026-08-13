@@ -49,7 +49,7 @@
 
     .line 8
     .line 9
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->show_tab_bar:I
+    sget v3, Lnet/kaki87/soul2/R$string;->show_tab_bar:I
 
     .line 10
     .line 11

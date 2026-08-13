@@ -282,7 +282,7 @@
 
     .line 99
     .line 100
-    sget v10, Lcom/github/kaki87/soulbrowser/R$drawable;->edit_cursor:I
+    sget v10, Lnet/kaki87/soul2/R$drawable;->edit_cursor:I
 
     .line 101
     .line 102
@@ -334,7 +334,7 @@
     .line 127
     .line 128
     .line 129
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->ok:I
+    sget v0, Lnet/kaki87/soul2/R$string;->ok:I
 
     .line 130
     .line 131

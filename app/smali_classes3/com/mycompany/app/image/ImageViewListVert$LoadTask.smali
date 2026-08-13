@@ -905,7 +905,7 @@
 
     .line 69
     .line 70
-    sget v5, Lcom/github/kaki87/soulbrowser/R$string;->password:I
+    sget v5, Lnet/kaki87/soul2/R$string;->password:I
 
     .line 71
     .line 72

@@ -936,7 +936,7 @@
 
     .line 360
     .line 361
-    sget v5, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_text_snippet_black_24:I
+    sget v5, Lnet/kaki87/soul2/R$drawable;->outline_text_snippet_black_24:I
 
     .line 362
     .line 363
@@ -948,7 +948,7 @@
 
     .line 366
     :cond_10
-    sget v5, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_kid_star_black_24:I
+    sget v5, Lnet/kaki87/soul2/R$drawable;->outline_kid_star_black_24:I
 
     .line 367
     .line 368

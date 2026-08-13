@@ -52,7 +52,7 @@
 
     .line 4
     .line 5
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->no_down_video:I
+    sget v1, Lnet/kaki87/soul2/R$string;->no_down_video:I
 
     .line 6
     .line 7

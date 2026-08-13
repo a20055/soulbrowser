@@ -324,7 +324,7 @@
 
     .line 34
     .line 35
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->type:I
+    sget v6, Lnet/kaki87/soul2/R$string;->type:I
 
     .line 36
     .line 37
@@ -376,7 +376,7 @@
 
     .line 58
     .line 59
-    sget v7, Lcom/github/kaki87/soulbrowser/R$string;->size:I
+    sget v7, Lnet/kaki87/soul2/R$string;->size:I
 
     .line 60
     .line 61
@@ -416,11 +416,11 @@
 
     .line 78
     .line 79
-    sget v8, Lcom/github/kaki87/soulbrowser/R$string;->page_split:I
+    sget v8, Lnet/kaki87/soul2/R$string;->page_split:I
 
     .line 80
     .line 81
-    sget v9, Lcom/github/kaki87/soulbrowser/R$string;->split_info:I
+    sget v9, Lnet/kaki87/soul2/R$string;->split_info:I
 
     .line 82
     .line 83
@@ -471,7 +471,7 @@
 
     .line 102
     .line 103
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->margin:I
+    sget v4, Lnet/kaki87/soul2/R$string;->margin:I
 
     .line 104
     .line 105

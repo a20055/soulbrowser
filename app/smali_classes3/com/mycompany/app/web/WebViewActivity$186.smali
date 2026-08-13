@@ -121,7 +121,7 @@
 
     .line 42
     .line 43
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->no_down_video:I
+    sget v1, Lnet/kaki87/soul2/R$string;->no_down_video:I
 
     .line 44
     .line 45
@@ -135,7 +135,7 @@
     .line 49
     .line 50
     :cond_2
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->not_support_video:I
+    sget v1, Lnet/kaki87/soul2/R$string;->not_support_video:I
 
     .line 51
     .line 52

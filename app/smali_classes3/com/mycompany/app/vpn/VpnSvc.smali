@@ -492,7 +492,7 @@
     .line 99
     .line 100
     .line 101
-    sget p1, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_vpn_key_white_24:I
+    sget p1, Lnet/kaki87/soul2/R$drawable;->outline_vpn_key_white_24:I
 
     .line 102
     .line 103
@@ -512,7 +512,7 @@
     move-result-object p1
 
     .line 111
-    sget v8, Lcom/github/kaki87/soulbrowser/R$string;->vpn_active:I
+    sget v8, Lnet/kaki87/soul2/R$string;->vpn_active:I
 
     .line 112
     .line 113
@@ -551,7 +551,7 @@
 
     .line 129
     .line 130
-    const-string p1, "com.github.kaki87.soulbrowser.NOTI_GROUP_VPN"
+    const-string p1, "net.kaki87.soul2.NOTI_GROUP_VPN"
 
     .line 131
     .line 132
@@ -575,7 +575,7 @@
 
     .line 141
     .line 142
-    sget v5, Lcom/github/kaki87/soulbrowser/R$string;->vpn:I
+    sget v5, Lnet/kaki87/soul2/R$string;->vpn:I
 
     .line 143
     .line 144

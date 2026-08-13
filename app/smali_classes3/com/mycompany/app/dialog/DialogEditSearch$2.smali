@@ -80,7 +80,7 @@
 
     .line 24
     .line 25
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_overlay_dark:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->selector_overlay_dark:I
 
     .line 26
     .line 27
@@ -125,7 +125,7 @@
 
     .line 49
     .line 50
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_normal_dark:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->selector_normal_dark:I
 
     .line 51
     .line 52
@@ -151,7 +151,7 @@
 
     .line 62
     .line 63
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_overlay:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->selector_overlay:I
 
     .line 64
     .line 65
@@ -200,7 +200,7 @@
 
     .line 89
     .line 90
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_normal:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->selector_normal:I
 
     .line 91
     .line 92

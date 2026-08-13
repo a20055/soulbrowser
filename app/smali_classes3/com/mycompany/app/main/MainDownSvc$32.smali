@@ -386,7 +386,7 @@
     .line 157
     .line 158
     .line 159
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->down_image:I
+    sget v3, Lnet/kaki87/soul2/R$string;->down_image:I
 
     .line 160
     .line 161
@@ -412,7 +412,7 @@
     .line 171
     .line 172
     .line 173
-    sget v5, Lcom/github/kaki87/soulbrowser/R$string;->success:I
+    sget v5, Lnet/kaki87/soul2/R$string;->success:I
 
     .line 174
     .line 175
@@ -459,7 +459,7 @@
     .line 196
     .line 197
     .line 198
-    sget v5, Lcom/github/kaki87/soulbrowser/R$string;->fail:I
+    sget v5, Lnet/kaki87/soul2/R$string;->fail:I
 
     .line 199
     .line 200

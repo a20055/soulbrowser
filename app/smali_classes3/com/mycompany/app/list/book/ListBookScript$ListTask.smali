@@ -1432,7 +1432,7 @@
 
     .line 594
     .line 595
-    sget v3, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_extension_black_24:I
+    sget v3, Lnet/kaki87/soul2/R$drawable;->outline_extension_black_24:I
 
     .line 596
     .line 597

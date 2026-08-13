@@ -204,7 +204,7 @@
 
     .line 23
     .line 24
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->invalid_password:I
+    sget v2, Lnet/kaki87/soul2/R$string;->invalid_password:I
 
     .line 25
     .line 26
@@ -272,7 +272,7 @@
 
     .line 59
     .line 60
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->apply:I
+    sget v2, Lnet/kaki87/soul2/R$string;->apply:I
 
     .line 61
     .line 62

@@ -306,7 +306,7 @@
 
     .line 128
     .line 129
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->password_lock_1:I
+    sget p2, Lnet/kaki87/soul2/R$string;->password_lock_1:I
 
     .line 130
     .line 131

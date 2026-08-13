@@ -68,7 +68,7 @@
 
     .line 15
     .line 16
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->screen_info_system:I
+    sget v1, Lnet/kaki87/soul2/R$string;->screen_info_system:I
 
     .line 17
     .line 18
@@ -229,7 +229,7 @@
 
     .line 16
     .line 17
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->screen_info_system:I
+    sget v2, Lnet/kaki87/soul2/R$string;->screen_info_system:I
 
     .line 18
     .line 19
@@ -271,7 +271,7 @@
     .line 30
     .line 31
     .line 32
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->lang_res:I
+    sget v2, Lnet/kaki87/soul2/R$string;->lang_res:I
 
     .line 33
     .line 34
@@ -350,7 +350,7 @@
 
     .line 72
     .line 73
-    sget v14, Lcom/github/kaki87/soulbrowser/R$string;->default_browser:I
+    sget v14, Lnet/kaki87/soul2/R$string;->default_browser:I
 
     .line 74
     .line 75
@@ -382,7 +382,7 @@
 
     .line 88
     .line 89
-    sget v15, Lcom/github/kaki87/soulbrowser/R$string;->notification:I
+    sget v15, Lnet/kaki87/soul2/R$string;->notification:I
 
     .line 90
     .line 91
@@ -423,7 +423,7 @@
 
     .line 108
     .line 109
-    sget v14, Lcom/github/kaki87/soulbrowser/R$string;->default_browser:I
+    sget v14, Lnet/kaki87/soul2/R$string;->default_browser:I
 
     .line 110
     .line 111
@@ -457,7 +457,7 @@
 
     .line 124
     .line 125
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->locale:I
+    sget v6, Lnet/kaki87/soul2/R$string;->locale:I
 
     .line 126
     .line 127
@@ -524,7 +524,7 @@
 
     .line 157
     .line 158
-    sget v7, Lcom/github/kaki87/soulbrowser/R$string;->app_keyboard:I
+    sget v7, Lnet/kaki87/soul2/R$string;->app_keyboard:I
 
     .line 159
     .line 160
@@ -558,7 +558,7 @@
 
     .line 173
     .line 174
-    sget v8, Lcom/github/kaki87/soulbrowser/R$string;->double_back:I
+    sget v8, Lnet/kaki87/soul2/R$string;->double_back:I
 
     .line 175
     .line 176
@@ -611,11 +611,11 @@
 
     .line 200
     .line 201
-    sget v7, Lcom/github/kaki87/soulbrowser/R$string;->album_shortcut:I
+    sget v7, Lnet/kaki87/soul2/R$string;->album_shortcut:I
 
     .line 202
     .line 203
-    sget v9, Lcom/github/kaki87/soulbrowser/R$string;->album_short_info:I
+    sget v9, Lnet/kaki87/soul2/R$string;->album_short_info:I
 
     .line 204
     .line 205
@@ -643,11 +643,11 @@
 
     .line 216
     .line 217
-    sget v8, Lcom/github/kaki87/soulbrowser/R$string;->cast_shortcut:I
+    sget v8, Lnet/kaki87/soul2/R$string;->cast_shortcut:I
 
     .line 218
     .line 219
-    sget v10, Lcom/github/kaki87/soulbrowser/R$string;->cast_short_info:I
+    sget v10, Lnet/kaki87/soul2/R$string;->cast_short_info:I
 
     .line 220
     .line 221
@@ -712,7 +712,7 @@
 
     .line 14
     :cond_0
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->system_name:I
+    sget p1, Lnet/kaki87/soul2/R$string;->system_name:I
 
     .line 15
     .line 16
@@ -780,7 +780,7 @@
 
     .line 21
     .line 22
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->pdf:I
+    sget v0, Lnet/kaki87/soul2/R$string;->pdf:I
 
     .line 23
     .line 24
@@ -788,7 +788,7 @@
 
     .line 25
     :cond_3
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->tv_cast:I
+    sget v0, Lnet/kaki87/soul2/R$string;->tv_cast:I
 
     .line 26
     .line 27
@@ -901,7 +901,7 @@
     .line 16
     .line 17
     .line 18
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->general:I
+    sget p1, Lnet/kaki87/soul2/R$string;->general:I
 
     .line 19
     .line 20

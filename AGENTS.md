@@ -27,8 +27,10 @@ adb wait-for-device
 adb shell 'while [[ -z $(getprop sys.boot_completed) ]]; do sleep 2; done'
 adb install -r -g dist/soul-browser-*.apk
 adb shell am start -a android.intent.action.VIEW -d 'https://example.com/' \
-  -n com.github.kaki87.soulbrowser/com.mycompany.app.web.WebLauncher
+  -n net.kaki87.soul2/com.mycompany.app.web.WebLauncher
 # First launch shows onboarding; tap Start (id/splash_apply_view, center ~360,1014 on 720x1280)
 ```
+
+For non-`main` builds the application ID is `net.kaki87.soul2.testing`.
 
 System UI may ANR under TCG; dismiss Wait/Close and retry. Prefer build + `apksigner verify` when on-device UI is not required.

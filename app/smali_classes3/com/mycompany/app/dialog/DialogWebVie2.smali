@@ -138,6 +138,8 @@
 
 .field public r0:Landroid/widget/FrameLayout;
 
+.field public r1:Lcom/mycompany/app/view/MyButtonImage;
+
 .field public s0:Landroidx/appcompat/widget/AppCompatTextView;
 
 .field public t0:Lcom/mycompany/app/view/MyButtonImage;

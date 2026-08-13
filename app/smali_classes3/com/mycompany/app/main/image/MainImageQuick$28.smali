@@ -70,11 +70,11 @@
 
     .line 18
     .line 19
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->original_size:I
+    sget v4, Lnet/kaki87/soul2/R$string;->original_size:I
 
     .line 20
     .line 21
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->memory_warning_1:I
+    sget v6, Lnet/kaki87/soul2/R$string;->memory_warning_1:I
 
     .line 22
     .line 23
@@ -101,7 +101,7 @@
 
     .line 33
     .line 34
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->reduced_size:I
+    sget v3, Lnet/kaki87/soul2/R$string;->reduced_size:I
 
     .line 35
     .line 36

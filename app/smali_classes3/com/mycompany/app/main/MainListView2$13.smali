@@ -132,7 +132,7 @@
 
     .line 48
     .line 49
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->delete:I
+    sget v3, Lnet/kaki87/soul2/R$string;->delete:I
 
     .line 50
     .line 51
@@ -145,7 +145,7 @@
 
     .line 55
     .line 56
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->move:I
+    sget v3, Lnet/kaki87/soul2/R$string;->move:I
 
     .line 57
     .line 58
@@ -158,7 +158,7 @@
 
     .line 62
     .line 63
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->share:I
+    sget v3, Lnet/kaki87/soul2/R$string;->share:I
 
     .line 64
     .line 65

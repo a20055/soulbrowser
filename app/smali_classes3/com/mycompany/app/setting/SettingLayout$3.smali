@@ -92,7 +92,7 @@
 
     .line 27
     .line 28
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->layout_title:I
+    sget v2, Lnet/kaki87/soul2/R$string;->layout_title:I
 
     .line 29
     .line 30
@@ -135,7 +135,7 @@
 
     .line 46
     .line 47
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->long_press:I
+    sget v2, Lnet/kaki87/soul2/R$string;->long_press:I
 
     .line 48
     .line 49
@@ -172,7 +172,7 @@
 
     .line 63
     .line 64
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->swipe_up:I
+    sget v2, Lnet/kaki87/soul2/R$string;->swipe_up:I
 
     .line 65
     .line 66

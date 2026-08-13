@@ -54,7 +54,7 @@
     .line 10
     .line 11
     :cond_0
-    sget v2, Lcom/github/kaki87/soulbrowser/R$id;->item_seek_text:I
+    sget v2, Lnet/kaki87/soul2/R$id;->item_seek_text:I
 
     .line 12
     .line 13

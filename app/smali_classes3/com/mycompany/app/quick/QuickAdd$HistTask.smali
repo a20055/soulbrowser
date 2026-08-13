@@ -719,7 +719,7 @@
 
     .line 78
     .line 79
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->import_no_history:I
+    sget v1, Lnet/kaki87/soul2/R$string;->import_no_history:I
 
     .line 80
     .line 81

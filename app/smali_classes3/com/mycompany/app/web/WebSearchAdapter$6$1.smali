@@ -108,7 +108,7 @@
 
     .line 32
     .line 33
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->copied_clipboard:I
+    sget v4, Lnet/kaki87/soul2/R$string;->copied_clipboard:I
 
     .line 34
     .line 35

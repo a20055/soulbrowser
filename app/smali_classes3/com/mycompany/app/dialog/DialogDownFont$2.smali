@@ -115,7 +115,7 @@
 
     .line 41
     .line 42
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_download_dark_24:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_download_dark_24:I
 
     .line 43
     .line 44
@@ -146,7 +146,7 @@
 
     .line 57
     .line 58
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_download_black_24:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_download_black_24:I
 
     .line 59
     .line 60
@@ -173,7 +173,7 @@
 
     .line 71
     .line 72
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->download:I
+    sget v2, Lnet/kaki87/soul2/R$string;->download:I
 
     .line 73
     .line 74

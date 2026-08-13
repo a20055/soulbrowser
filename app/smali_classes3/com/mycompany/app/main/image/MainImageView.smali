@@ -2399,7 +2399,7 @@
     .line 23
     .line 24
     .line 25
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_error_dark_web_48:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_error_dark_web_48:I
 
     .line 26
     .line 27

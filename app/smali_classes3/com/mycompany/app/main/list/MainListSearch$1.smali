@@ -58,7 +58,7 @@
 
     .line 12
     .line 13
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->search_engine:I
+    sget v2, Lnet/kaki87/soul2/R$string;->search_engine:I
 
     .line 14
     .line 15

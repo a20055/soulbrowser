@@ -99,7 +99,7 @@
 
     .line 30
     .line 31
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->image_fail:I
+    sget v0, Lnet/kaki87/soul2/R$string;->image_fail:I
 
     .line 32
     .line 33

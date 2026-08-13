@@ -114,7 +114,7 @@
 
     .line 42
     .line 43
-    sget p4, Lcom/github/kaki87/soulbrowser/R$string;->cancel:I
+    sget p4, Lnet/kaki87/soul2/R$string;->cancel:I
 
     .line 44
     .line 45
@@ -633,7 +633,7 @@
 
     .line 51
     .line 52
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->apply:I
+    sget v3, Lnet/kaki87/soul2/R$string;->apply:I
 
     .line 53
     .line 54
@@ -687,7 +687,7 @@
 
     .line 79
     .line 80
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->update_fail:I
+    sget v1, Lnet/kaki87/soul2/R$string;->update_fail:I
 
     .line 81
     .line 82

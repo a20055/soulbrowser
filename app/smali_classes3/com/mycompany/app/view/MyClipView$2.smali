@@ -171,7 +171,7 @@
 
     .line 66
     .line 67
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->copied_text:I
+    sget v0, Lnet/kaki87/soul2/R$string;->copied_text:I
 
     .line 68
     .line 69

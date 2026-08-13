@@ -493,7 +493,7 @@
 
     .line 29
     .line 30
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->save_fail:I
+    sget v1, Lnet/kaki87/soul2/R$string;->save_fail:I
 
     .line 31
     .line 32

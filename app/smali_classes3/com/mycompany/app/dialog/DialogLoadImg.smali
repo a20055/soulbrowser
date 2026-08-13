@@ -251,7 +251,7 @@
 
     .line 33
     .line 34
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->no_image:I
+    sget p2, Lnet/kaki87/soul2/R$string;->no_image:I
 
     .line 35
     .line 36
@@ -276,7 +276,7 @@
 
     .line 46
     .line 47
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->close:I
+    sget p2, Lnet/kaki87/soul2/R$string;->close:I
 
     .line 48
     .line 49
@@ -323,7 +323,7 @@
 
     .line 68
     .line 69
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->server_error:I
+    sget p2, Lnet/kaki87/soul2/R$string;->server_error:I
 
     .line 70
     .line 71
@@ -344,7 +344,7 @@
 
     .line 78
     .line 79
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->check_network:I
+    sget p2, Lnet/kaki87/soul2/R$string;->check_network:I
 
     .line 80
     .line 81
@@ -361,7 +361,7 @@
 
     .line 86
     .line 87
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->no_image:I
+    sget p2, Lnet/kaki87/soul2/R$string;->no_image:I
 
     .line 88
     .line 89
@@ -384,7 +384,7 @@
 
     .line 98
     .line 99
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->retry:I
+    sget p2, Lnet/kaki87/soul2/R$string;->retry:I
 
     .line 100
     .line 101
@@ -621,7 +621,7 @@
 
     .line 75
     .line 76
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->server_delay:I
+    sget v0, Lnet/kaki87/soul2/R$string;->server_delay:I
 
     .line 77
     .line 78
@@ -783,7 +783,7 @@
 
     .line 150
     .line 151
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->loading:I
+    sget v0, Lnet/kaki87/soul2/R$string;->loading:I
 
     .line 152
     .line 153
@@ -819,7 +819,7 @@
 
     .line 169
     .line 170
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->cancel:I
+    sget v1, Lnet/kaki87/soul2/R$string;->cancel:I
 
     .line 171
     .line 172

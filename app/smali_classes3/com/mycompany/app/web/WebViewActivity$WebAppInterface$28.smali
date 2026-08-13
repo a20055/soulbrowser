@@ -117,7 +117,7 @@
 
     .line 36
     .line 37
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->invalid_url:I
+    sget v0, Lnet/kaki87/soul2/R$string;->invalid_url:I
 
     .line 38
     .line 39

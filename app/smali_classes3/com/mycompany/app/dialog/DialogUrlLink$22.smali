@@ -140,7 +140,7 @@
     .line 40
     .line 41
     .line 42
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_image_black_24:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_image_black_24:I
 
     .line 43
     .line 44

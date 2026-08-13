@@ -510,7 +510,7 @@
 
     .line 178
     .line 179
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_home_black_24:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->outline_home_black_24:I
 
     .line 180
     .line 181
@@ -522,7 +522,7 @@
 
     .line 184
     :cond_4
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_public_black_24:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->outline_public_black_24:I
 
     .line 185
     .line 186

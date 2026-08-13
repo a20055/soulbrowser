@@ -130,15 +130,15 @@
 
     .line 43
     .line 44
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->exist_name:I
+    sget v6, Lnet/kaki87/soul2/R$string;->exist_name:I
 
     .line 45
     .line 46
-    sget v7, Lcom/github/kaki87/soulbrowser/R$string;->overwrite:I
+    sget v7, Lnet/kaki87/soul2/R$string;->overwrite:I
 
     .line 47
     .line 48
-    sget v8, Lcom/github/kaki87/soulbrowser/R$string;->cancel:I
+    sget v8, Lnet/kaki87/soul2/R$string;->cancel:I
 
     .line 49
     .line 50

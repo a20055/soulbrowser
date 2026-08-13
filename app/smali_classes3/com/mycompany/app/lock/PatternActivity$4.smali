@@ -208,7 +208,7 @@
 
     .line 78
     .line 79
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->wrong_input:I
+    sget v0, Lnet/kaki87/soul2/R$string;->wrong_input:I
 
     .line 80
     .line 81

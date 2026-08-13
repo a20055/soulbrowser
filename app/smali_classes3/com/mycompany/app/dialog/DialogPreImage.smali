@@ -435,7 +435,7 @@
 
     .line 12
     .line 13
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_error_dark_web_48:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->outline_error_dark_web_48:I
 
     .line 14
     .line 15

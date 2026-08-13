@@ -160,7 +160,7 @@
     move-result-object p1
 
     .line 54
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->already_added:I
+    sget v0, Lnet/kaki87/soul2/R$string;->already_added:I
 
     .line 55
     .line 56

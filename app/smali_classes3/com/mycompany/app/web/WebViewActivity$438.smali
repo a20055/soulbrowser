@@ -141,7 +141,7 @@
 
     .line 50
     .line 51
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->move_free:I
+    sget v6, Lnet/kaki87/soul2/R$string;->move_free:I
 
     .line 52
     .line 53
@@ -149,7 +149,7 @@
 
     .line 54
     :cond_4
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->move_long:I
+    sget v6, Lnet/kaki87/soul2/R$string;->move_long:I
 
     .line 55
     .line 56

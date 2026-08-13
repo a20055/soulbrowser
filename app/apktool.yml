@@ -1,5 +1,5 @@
 version: 2.10.0
-apkFileName: com.github.kaki87.soulbrowser.apk
+apkFileName: net.kaki87.soul2.apk
 isFrameworkApk: false
 usesFramework:
   ids:

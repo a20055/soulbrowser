@@ -170,7 +170,7 @@
 
     .line 35
     .line 36
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->insta_down:I
+    sget v1, Lnet/kaki87/soul2/R$string;->insta_down:I
 
     .line 37
     .line 38
@@ -331,7 +331,7 @@
 
     .line 72
     .line 73
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->retry:I
+    sget v1, Lnet/kaki87/soul2/R$string;->retry:I
 
     .line 74
     .line 75
@@ -345,7 +345,7 @@
 
     .line 79
     .line 80
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->list:I
+    sget v1, Lnet/kaki87/soul2/R$string;->list:I
 
     .line 81
     .line 82
@@ -376,7 +376,7 @@
 
     .line 94
     .line 95
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->retry:I
+    sget v1, Lnet/kaki87/soul2/R$string;->retry:I
 
     .line 96
     .line 97

@@ -54,7 +54,7 @@
     .line 10
     .line 11
     :cond_0
-    sget v3, Lcom/github/kaki87/soulbrowser/R$id;->item_count_view:I
+    sget v3, Lnet/kaki87/soul2/R$id;->item_count_view:I
 
     .line 12
     .line 13
@@ -223,7 +223,7 @@
     .line 98
     .line 99
     .line 100
-    sget v13, Lcom/github/kaki87/soulbrowser/R$string;->image_type:I
+    sget v13, Lnet/kaki87/soul2/R$string;->image_type:I
 
     .line 101
     .line 102
@@ -1182,7 +1182,7 @@
     .line 607
     .line 608
     .line 609
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->apply:I
+    sget v2, Lnet/kaki87/soul2/R$string;->apply:I
 
     .line 610
     .line 611

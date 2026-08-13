@@ -83,7 +83,7 @@
 
     .line 25
     .line 26
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_settings_dark_20:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_settings_dark_20:I
 
     .line 27
     .line 28
@@ -128,7 +128,7 @@
 
     .line 49
     .line 50
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_settings_black_20:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_settings_black_20:I
 
     .line 51
     .line 52
@@ -298,7 +298,7 @@
 
     .line 129
     .line 130
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->pop_block:I
+    sget v4, Lnet/kaki87/soul2/R$string;->pop_block:I
 
     .line 131
     .line 132
@@ -362,7 +362,7 @@
 
     .line 161
     .line 162
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->pop_allow_site:I
+    sget v6, Lnet/kaki87/soul2/R$string;->pop_allow_site:I
 
     .line 163
     .line 164
@@ -396,7 +396,7 @@
 
     .line 177
     .line 178
-    sget v7, Lcom/github/kaki87/soulbrowser/R$string;->pop_allow_page:I
+    sget v7, Lnet/kaki87/soul2/R$string;->pop_allow_page:I
 
     .line 179
     .line 180
@@ -430,7 +430,7 @@
 
     .line 193
     .line 194
-    sget v8, Lcom/github/kaki87/soulbrowser/R$string;->pop_white:I
+    sget v8, Lnet/kaki87/soul2/R$string;->pop_white:I
 
     .line 195
     .line 196

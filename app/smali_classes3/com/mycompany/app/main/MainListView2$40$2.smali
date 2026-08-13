@@ -361,7 +361,7 @@
     .line 142
     .line 143
     :cond_d
-    sget v13, Lcom/github/kaki87/soulbrowser/R$string;->new_folder:I
+    sget v13, Lnet/kaki87/soul2/R$string;->new_folder:I
 
     .line 144
     .line 145

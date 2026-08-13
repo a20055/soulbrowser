@@ -97,7 +97,7 @@
 
     .line 25
     .line 26
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->image_fail:I
+    sget p1, Lnet/kaki87/soul2/R$string;->image_fail:I
 
     .line 27
     .line 28
@@ -352,7 +352,7 @@
     .line 10
     .line 11
     :cond_0
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->image_fail:I
+    sget v1, Lnet/kaki87/soul2/R$string;->image_fail:I
 
     .line 12
     .line 13

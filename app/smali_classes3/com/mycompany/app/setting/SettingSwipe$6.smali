@@ -223,7 +223,7 @@
     .line 88
     .line 89
     .line 90
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->not_used:I
+    sget v6, Lnet/kaki87/soul2/R$string;->not_used:I
 
     .line 91
     .line 92
@@ -270,7 +270,7 @@
     .line 110
     .line 111
     .line 112
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->system_name:I
+    sget v6, Lnet/kaki87/soul2/R$string;->system_name:I
 
     .line 113
     .line 114
@@ -325,7 +325,7 @@
     .line 138
     .line 139
     .line 140
-    sget v9, Lcom/github/kaki87/soulbrowser/R$string;->page_move:I
+    sget v9, Lnet/kaki87/soul2/R$string;->page_move:I
 
     .line 141
     .line 142
@@ -395,7 +395,7 @@
     .line 172
     .line 173
     .line 174
-    sget v10, Lcom/github/kaki87/soulbrowser/R$string;->tab_move:I
+    sget v10, Lnet/kaki87/soul2/R$string;->tab_move:I
 
     .line 175
     .line 176

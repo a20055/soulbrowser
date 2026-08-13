@@ -86,7 +86,7 @@
 
     .line 22
     :sswitch_0
-    const-string v0, "com.github.kaki87.soulbrowser.ACTION_PIP_PLAY"
+    const-string v0, "net.kaki87.soul2.ACTION_PIP_PLAY"
 
     .line 23
     .line 24
@@ -113,7 +113,7 @@
 
     .line 33
     :sswitch_1
-    const-string v0, "com.github.kaki87.soulbrowser.ACTION_PIP_FRWD"
+    const-string v0, "net.kaki87.soul2.ACTION_PIP_FRWD"
 
     .line 34
     .line 35
@@ -140,7 +140,7 @@
 
     .line 44
     :sswitch_2
-    const-string v0, "com.github.kaki87.soulbrowser.ACTION_PIP_FFWD"
+    const-string v0, "net.kaki87.soul2.ACTION_PIP_FFWD"
 
     .line 45
     .line 46
@@ -167,7 +167,7 @@
 
     .line 55
     :sswitch_3
-    const-string v0, "com.github.kaki87.soulbrowser.ACTION_DOWN_COMPLETE"
+    const-string v0, "net.kaki87.soul2.ACTION_DOWN_COMPLETE"
 
     .line 56
     .line 57
@@ -194,7 +194,7 @@
 
     .line 66
     :sswitch_4
-    const-string v0, "com.github.kaki87.soulbrowser.ACTION_DOWN_DELETE"
+    const-string v0, "net.kaki87.soul2.ACTION_DOWN_DELETE"
 
     .line 67
     .line 68
@@ -221,7 +221,7 @@
 
     .line 77
     :sswitch_5
-    const-string v0, "com.github.kaki87.soulbrowser.ACTION_SECRET_EXIT"
+    const-string v0, "net.kaki87.soul2.ACTION_SECRET_EXIT"
 
     .line 78
     .line 79
@@ -248,7 +248,7 @@
 
     .line 88
     :sswitch_6
-    const-string v0, "com.github.kaki87.soulbrowser.ACTION_BACK_STOP"
+    const-string v0, "net.kaki87.soul2.ACTION_BACK_STOP"
 
     .line 89
     .line 90
@@ -672,13 +672,13 @@
     .line 283
     :sswitch_data_0
     .sparse-switch
-        -0x7ea49b3f -> :sswitch_6
-        -0x3983780c -> :sswitch_5
-        -0x2f8e8d71 -> :sswitch_4
-        0x2548711d -> :sswitch_3
-        0x371d600e -> :sswitch_2
-        0x371d8d1a -> :sswitch_1
-        0x3721ffb5 -> :sswitch_0
+        -0x4c491476 -> :sswitch_6
+        -0x2fee7f83 -> :sswitch_5
+        -0x25f994e8 -> :sswitch_4
+        0x1d816b66 -> :sswitch_3
+        0x49415c25 -> :sswitch_2
+        0x49418931 -> :sswitch_1
+        0x4945fbcc -> :sswitch_0
     .end sparse-switch
 
     .line 284

@@ -195,7 +195,7 @@
 
     .line 58
     .line 59
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->http_warning:I
+    sget p2, Lnet/kaki87/soul2/R$string;->http_warning:I
 
     .line 60
     .line 61
@@ -279,7 +279,7 @@
 
     .line 99
     .line 100
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->select_lang:I
+    sget p2, Lnet/kaki87/soul2/R$string;->select_lang:I
 
     .line 101
     .line 102

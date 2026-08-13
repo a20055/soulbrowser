@@ -116,7 +116,7 @@
 
     .line 42
     .line 43
-    sget p4, Lcom/github/kaki87/soulbrowser/R$string;->cancel:I
+    sget p4, Lnet/kaki87/soul2/R$string;->cancel:I
 
     .line 44
     .line 45
@@ -1158,7 +1158,7 @@
 
     .line 455
     .line 456
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_public_black_24:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->outline_public_black_24:I
 
     .line 457
     .line 458

@@ -149,7 +149,7 @@
 
     .line 34
     :cond_1
-    sget p3, Lcom/github/kaki87/soulbrowser/R$string;->no_title:I
+    sget p3, Lnet/kaki87/soul2/R$string;->no_title:I
 
     .line 35
     .line 36

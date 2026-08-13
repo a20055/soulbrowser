@@ -123,7 +123,7 @@
     .line 41
     .line 42
     :try_start_0
-    sget v0, Lcom/github/kaki87/soulbrowser/R$id;->list_view:I
+    sget v0, Lnet/kaki87/soul2/R$id;->list_view:I
 
     .line 43
     .line 44

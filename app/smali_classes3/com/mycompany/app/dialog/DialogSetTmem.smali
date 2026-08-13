@@ -187,7 +187,7 @@
 
     .line 25
     .line 26
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->mem_limit:I
+    sget v2, Lnet/kaki87/soul2/R$string;->mem_limit:I
 
     .line 27
     .line 28
@@ -275,7 +275,7 @@
 
     .line 14
     .line 15
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->limit_info_2:I
+    sget v1, Lnet/kaki87/soul2/R$string;->limit_info_2:I
 
     .line 16
     .line 17
@@ -289,7 +289,7 @@
     .line 21
     .line 22
     :cond_1
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->tab_tip:I
+    sget v1, Lnet/kaki87/soul2/R$string;->tab_tip:I
 
     .line 23
     .line 24
@@ -332,7 +332,7 @@
 
     .line 9
     .line 10
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->history_none:I
+    sget p1, Lnet/kaki87/soul2/R$string;->history_none:I
 
     .line 11
     .line 12
@@ -525,7 +525,7 @@
 
     .line 71
     .line 72
-    sget v16, Lcom/github/kaki87/soulbrowser/R$string;->mem_limit:I
+    sget v16, Lnet/kaki87/soul2/R$string;->mem_limit:I
 
     .line 73
     .line 74
@@ -595,7 +595,7 @@
 
     .line 106
     .line 107
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->mem_block_site:I
+    sget v4, Lnet/kaki87/soul2/R$string;->mem_block_site:I
 
     .line 108
     .line 109
@@ -642,7 +642,7 @@
 
     .line 128
     .line 129
-    sget v10, Lcom/github/kaki87/soulbrowser/R$string;->mem_block_page:I
+    sget v10, Lnet/kaki87/soul2/R$string;->mem_block_page:I
 
     .line 130
     .line 131

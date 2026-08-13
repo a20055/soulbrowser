@@ -123,7 +123,7 @@
 
     .line 21
     .line 22
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->order_descend:I
+    sget p2, Lnet/kaki87/soul2/R$string;->order_descend:I
 
     .line 23
     .line 24
@@ -131,7 +131,7 @@
 
     .line 25
     :cond_2
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->order_ascend:I
+    sget p2, Lnet/kaki87/soul2/R$string;->order_ascend:I
 
     .line 26
     .line 27

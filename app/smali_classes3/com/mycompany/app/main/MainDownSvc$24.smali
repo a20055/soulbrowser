@@ -79,7 +79,7 @@
 
     .line 19
     .line 20
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->down_complete:I
+    sget v3, Lnet/kaki87/soul2/R$string;->down_complete:I
 
     .line 21
     .line 22

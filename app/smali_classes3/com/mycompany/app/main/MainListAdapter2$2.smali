@@ -382,7 +382,7 @@
 
     .line 155
     .line 156
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->copied_clipboard:I
+    sget v0, Lnet/kaki87/soul2/R$string;->copied_clipboard:I
 
     .line 157
     .line 158
@@ -415,7 +415,7 @@
 
     .line 171
     .line 172
-    sget p1, Lcom/github/kaki87/soulbrowser/R$string;->invalid_path:I
+    sget p1, Lnet/kaki87/soul2/R$string;->invalid_path:I
 
     .line 173
     .line 174

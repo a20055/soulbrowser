@@ -310,7 +310,7 @@
 
     .line 45
     .line 46
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->success:I
+    sget v1, Lnet/kaki87/soul2/R$string;->success:I
 
     .line 47
     .line 48
@@ -791,7 +791,7 @@
 
     .line 15
     .line 16
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->canceling:I
+    sget v2, Lnet/kaki87/soul2/R$string;->canceling:I
 
     .line 17
     .line 18

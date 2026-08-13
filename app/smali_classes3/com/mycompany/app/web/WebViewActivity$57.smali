@@ -121,7 +121,7 @@
 
     .line 41
     .line 42
-    const-string v3, "com.github.kaki87.soulbrowser.ACTION_SRCHGET_UPDATE"
+    const-string v3, "net.kaki87.soul2.ACTION_SRCHGET_UPDATE"
 
     .line 43
     .line 44

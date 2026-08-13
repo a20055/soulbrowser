@@ -391,7 +391,7 @@
 
     .line 103
     .line 104
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->no_info:I
+    sget v2, Lnet/kaki87/soul2/R$string;->no_info:I
 
     .line 105
     .line 106

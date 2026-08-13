@@ -467,7 +467,7 @@
 
     .line 209
     :cond_c
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->no_permission:I
+    sget v1, Lnet/kaki87/soul2/R$string;->no_permission:I
 
     .line 210
     .line 211

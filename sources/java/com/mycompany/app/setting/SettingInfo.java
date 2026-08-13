@@ -8,7 +8,6 @@ import android.view.View;
 import com.mycompany.app.dialog.DialogGreeting;
 import com.mycompany.app.dialog.DialogWebVie2;
 import com.mycompany.app.dialog.DialogWebView;
-import com.mycompany.app.dialog.a;
 import com.mycompany.app.main.MainApp;
 import com.mycompany.app.main.MainUtil;
 import com.mycompany.app.pref.PrefWeb;
@@ -28,15 +27,17 @@ public class SettingInfo extends SettingActivity {
     public final List D0() {
         ArrayList arrayList = new ArrayList();
         arrayList.add(new SettingListAdapter.SettingItem(0, true));
-        arrayList.add(new SettingListAdapter.SettingItem(1, R.string.app_ver, MainUtil.c4(this.f1), 3));
-        arrayList.add(new SettingListAdapter.SettingItem(2, false));
-        arrayList.add(new SettingListAdapter.SettingItem(3, R.string.notice_tos, 0, 0, 1));
-        arrayList.add(new SettingListAdapter.SettingItem(4, R.string.notice_privacy, 0, 0, 0));
-        arrayList.add(new SettingListAdapter.SettingItem(5, R.string.license, 0, 0, 2));
-        arrayList.add(new SettingListAdapter.SettingItem(6, false));
-        arrayList.add(new SettingListAdapter.SettingItem(7, R.string.freq_asked, 0, 0, 1));
-        a.u(arrayList, new SettingListAdapter.SettingItem(8, R.string.blog_title, 0, 0, 2), 9, false);
+        arrayList.add(new SettingListAdapter.SettingItem(1, R.string.app_ver, MainUtil.c4(this.f1), 1));
+        arrayList.add(new SettingListAdapter.SettingItem(2, R.string.source_code, 0, 0, 0));
+        arrayList.add(new SettingListAdapter.SettingItem(3, R.string.bug_tracker, 0, 0, 0));
+        arrayList.add(new SettingListAdapter.SettingItem(4, R.string.license, 0, 0, 2));
+        arrayList.add(new SettingListAdapter.SettingItem(5, false));
+        arrayList.add(new SettingListAdapter.SettingItem(6, 0, getString(R.string.soul2_info_text), false, 3));
         return arrayList;
+    }
+
+    public final void Q0(String str) {
+        MainUtil.I4(this, str);
     }
 
     public final void O0(boolean z) {
@@ -150,7 +151,7 @@ public class SettingInfo extends SettingActivity {
     @Override // com.mycompany.app.setting.SettingActivity, com.mycompany.app.setting.CastActivity, com.mycompany.app.main.MainActivity, androidx.fragment.app.FragmentActivity, androidx.activity.ComponentActivity, androidx.core.app.ComponentActivity, android.app.Activity
     public final void onCreate(Bundle bundle) {
         super.onCreate(bundle);
-        F0(R.string.info, false, true);
+        F0(R.string.info, false, false);
         this.O1 = MainApp.F1;
         Handler handler = this.O0;
         if (handler == null) {
@@ -162,13 +163,6 @@ public class SettingInfo extends SettingActivity {
                 int i = SettingInfo.Z1;
                 final SettingInfo settingInfo = SettingInfo.this;
                 if (settingInfo.O0 != null) {
-                    settingInfo.K0(true, new View.OnClickListener() { // from class: com.mycompany.app.setting.SettingInfo.2
-                        @Override // android.view.View.OnClickListener
-                        public final void onClick(View view) {
-                            int i2 = SettingInfo.Z1;
-                            SettingInfo.this.O0(false);
-                        }
-                    });
                     Handler handler2 = settingInfo.O0;
                     if (handler2 == null) {
                         return;
@@ -187,30 +181,15 @@ public class SettingInfo extends SettingActivity {
                                     int i5 = SettingInfo.Z1;
                                     SettingInfo settingInfo3 = SettingInfo.this;
                                     settingInfo3.getClass();
-                                    if (i3 != 1) {
-                                        if (i3 != 3) {
-                                            if (i3 != 4) {
-                                                if (i3 != 5) {
-                                                    if (i3 != 7) {
-                                                        if (i3 != 8) {
-                                                            return;
-                                                        }
-                                                        settingInfo3.P0("https://soulsofthome.blogspot.com", R.string.blog_title, true);
-                                                        return;
-                                                    }
-                                                    settingInfo3.O0(true);
-                                                    return;
-                                                }
-                                                settingInfo3.startActivity(new Intent(settingInfo3.f1, (Class<?>) SettingInfoLicenseList.class));
-                                                return;
-                                            }
-                                            settingInfo3.P0("https://cdn.jsdelivr.net/gh/SoulBrowser/SoulBrowser@master/Notice/privacy_ko.txt", R.string.notice_privacy, false);
-                                            return;
-                                        }
-                                        settingInfo3.P0("https://cdn.jsdelivr.net/gh/SoulBrowser/SoulBrowser@master/Notice/tos_ko.txt", R.string.notice_tos, false);
-                                        return;
+                                    if (i3 == 1) {
+                                        settingInfo3.P0("https://git.kaki87.net/VibedByKaKi/soul-browser", R.string.app_ver, true);
+                                    } else if (i3 == 2) {
+                                        settingInfo3.P0("https://git.kaki87.net/VibedByKaKi/soul-browser", R.string.source_code, true);
+                                    } else if (i3 == 3) {
+                                        settingInfo3.P0("https://github.com/SoulBrowser/SoulBrowser/issues", R.string.bug_tracker, true);
+                                    } else if (i3 == 4) {
+                                        settingInfo3.startActivity(new Intent(settingInfo3.f1, (Class<?>) SettingInfoLicenseList.class));
                                     }
-                                    MainUtil.Q4(settingInfo3, "com.mycompany.app.soulbrowser");
                                 }
                             });
                             settingInfo2.N1 = settingListAdapter;

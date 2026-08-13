@@ -115,7 +115,7 @@
     .line 8
     .line 9
     :cond_0
-    sget v2, Lcom/github/kaki87/soulbrowser/R$id;->item_quiz_view:I
+    sget v2, Lnet/kaki87/soul2/R$id;->item_quiz_view:I
 
     .line 10
     .line 11
@@ -145,7 +145,7 @@
     move-result-object v7
 
     .line 23
-    sget v8, Lcom/github/kaki87/soulbrowser/R$string;->prevent_pay:I
+    sget v8, Lnet/kaki87/soul2/R$string;->prevent_pay:I
 
     .line 24
     .line 25
@@ -212,7 +212,7 @@
     .line 56
     .line 57
     .line 58
-    sget v11, Lcom/github/kaki87/soulbrowser/R$string;->input_answer:I
+    sget v11, Lnet/kaki87/soul2/R$string;->input_answer:I
 
     .line 59
     .line 60
@@ -371,7 +371,7 @@
 
     .line 144
     .line 145
-    sget v13, Lcom/github/kaki87/soulbrowser/R$drawable;->edit_cursor:I
+    sget v13, Lnet/kaki87/soul2/R$drawable;->edit_cursor:I
 
     .line 146
     .line 147
@@ -471,7 +471,7 @@
     .line 198
     .line 199
     .line 200
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->ok:I
+    sget v1, Lnet/kaki87/soul2/R$string;->ok:I
 
     .line 201
     .line 202
@@ -603,7 +603,7 @@
 
     .line 18
     .line 19
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->empty:I
+    sget v0, Lnet/kaki87/soul2/R$string;->empty:I
 
     .line 20
     .line 21
@@ -640,7 +640,7 @@
 
     .line 36
     .line 37
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->correct_answer:I
+    sget v3, Lnet/kaki87/soul2/R$string;->correct_answer:I
 
     .line 38
     .line 39

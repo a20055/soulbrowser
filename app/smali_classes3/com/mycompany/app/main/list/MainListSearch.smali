@@ -478,7 +478,7 @@
 
     .line 9
     .line 10
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_chevron_left_dark_24:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->outline_chevron_left_dark_24:I
 
     .line 11
     .line 12
@@ -514,7 +514,7 @@
 
     .line 29
     .line 30
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_add_dark_20:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_add_dark_20:I
 
     .line 31
     .line 32
@@ -527,7 +527,7 @@
 
     .line 36
     .line 37
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_normal_dark:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->selector_normal_dark:I
 
     .line 38
     .line 39
@@ -540,7 +540,7 @@
 
     .line 43
     .line 44
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_normal_dark:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->selector_normal_dark:I
 
     .line 45
     .line 46
@@ -632,11 +632,11 @@
 
     .line 94
     .line 95
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->baseline_check_circle_dark_24:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->baseline_check_circle_dark_24:I
 
     .line 96
     .line 97
-    sget v3, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_radio_button_unchecked_dark_24:I
+    sget v3, Lnet/kaki87/soul2/R$drawable;->outline_radio_button_unchecked_dark_24:I
 
     .line 98
     .line 99
@@ -658,7 +658,7 @@
 
     .line 108
     :cond_2
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_chevron_left_black_24:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->outline_chevron_left_black_24:I
 
     .line 109
     .line 110
@@ -693,7 +693,7 @@
 
     .line 126
     .line 127
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_add_black_20:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->outline_add_black_20:I
 
     .line 128
     .line 129
@@ -706,7 +706,7 @@
 
     .line 133
     .line 134
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_normal_gray:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->selector_normal_gray:I
 
     .line 135
     .line 136
@@ -719,7 +719,7 @@
 
     .line 140
     .line 141
-    sget v1, Lcom/github/kaki87/soulbrowser/R$drawable;->selector_normal_gray:I
+    sget v1, Lnet/kaki87/soul2/R$drawable;->selector_normal_gray:I
 
     .line 142
     .line 143
@@ -813,11 +813,11 @@
 
     .line 191
     .line 192
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->baseline_check_circle_black_24:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->baseline_check_circle_black_24:I
 
     .line 193
     .line 194
-    sget v3, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_radio_button_unchecked_black_24:I
+    sget v3, Lnet/kaki87/soul2/R$drawable;->outline_radio_button_unchecked_black_24:I
 
     .line 195
     .line 196
@@ -1169,7 +1169,7 @@
 
     .line 52
     .line 53
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->invalid_path:I
+    sget p2, Lnet/kaki87/soul2/R$string;->invalid_path:I
 
     .line 54
     .line 55
@@ -1214,7 +1214,7 @@
 
     .line 74
     .line 75
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->invalid_path:I
+    sget p2, Lnet/kaki87/soul2/R$string;->invalid_path:I
 
     .line 76
     .line 77
@@ -1362,7 +1362,7 @@
 
     .line 146
     .line 147
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->invalid_path:I
+    sget p2, Lnet/kaki87/soul2/R$string;->invalid_path:I
 
     .line 148
     .line 149
@@ -1745,15 +1745,15 @@
     .line 21
     .line 22
     .line 23
-    sget v4, Lcom/github/kaki87/soulbrowser/R$id;->list_icon_frame:I
+    sget v4, Lnet/kaki87/soul2/R$id;->list_icon_frame:I
 
     .line 24
     .line 25
-    sget v5, Lcom/github/kaki87/soulbrowser/R$id;->list_cast_icon:I
+    sget v5, Lnet/kaki87/soul2/R$id;->list_cast_icon:I
 
     .line 26
     .line 27
-    sget v6, Lcom/github/kaki87/soulbrowser/R$id;->list_cast_ctrl:I
+    sget v6, Lnet/kaki87/soul2/R$id;->list_cast_ctrl:I
 
     .line 28
     .line 29
@@ -2303,7 +2303,7 @@
     .line 325
     .line 326
     .line 327
-    sget v9, Lcom/github/kaki87/soulbrowser/R$string;->default_title:I
+    sget v9, Lnet/kaki87/soul2/R$string;->default_title:I
 
     .line 328
     .line 329
@@ -2372,7 +2372,7 @@
     .line 362
     .line 363
     .line 364
-    sget v10, Lcom/github/kaki87/soulbrowser/R$string;->user_defined:I
+    sget v10, Lnet/kaki87/soul2/R$string;->user_defined:I
 
     .line 365
     .line 366

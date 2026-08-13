@@ -77,7 +77,7 @@
 
     .line 21
     .line 22
-    sget v1, Lcom/github/kaki87/soulbrowser/R$anim;->ic_slide_in:I
+    sget v1, Lnet/kaki87/soul2/R$anim;->ic_slide_in:I
 
     .line 23
     .line 24
@@ -101,7 +101,7 @@
 
     .line 32
     .line 33
-    sget v1, Lcom/github/kaki87/soulbrowser/R$anim;->ic_slide_out:I
+    sget v1, Lnet/kaki87/soul2/R$anim;->ic_slide_out:I
 
     .line 34
     .line 35

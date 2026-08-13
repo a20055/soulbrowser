@@ -76,7 +76,7 @@
 
     .line 20
     .line 21
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->wait_retry:I
+    sget v0, Lnet/kaki87/soul2/R$string;->wait_retry:I
 
     .line 22
     .line 23
@@ -97,7 +97,7 @@
 
     .line 30
     .line 31
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->image_fail:I
+    sget v0, Lnet/kaki87/soul2/R$string;->image_fail:I
 
     .line 32
     .line 33
@@ -226,7 +226,7 @@
 
     .line 90
     .line 91
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->wait_retry:I
+    sget v0, Lnet/kaki87/soul2/R$string;->wait_retry:I
 
     .line 92
     .line 93

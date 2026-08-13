@@ -113,7 +113,7 @@
 
     .line 19
     .line 20
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->news_info_1:I
+    sget v2, Lnet/kaki87/soul2/R$string;->news_info_1:I
 
     .line 21
     .line 22

@@ -103,7 +103,7 @@
     .line 34
     .line 35
     .line 36
-    sget v9, Lcom/github/kaki87/soulbrowser/R$string;->estimated_size:I
+    sget v9, Lnet/kaki87/soul2/R$string;->estimated_size:I
 
     .line 37
     .line 38
@@ -271,7 +271,7 @@
     .line 122
     .line 123
     .line 124
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->estimated_info:I
+    sget v6, Lnet/kaki87/soul2/R$string;->estimated_info:I
 
     .line 125
     .line 126

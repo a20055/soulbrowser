@@ -106,7 +106,7 @@
     .line 36
     .line 37
     .line 38
-    sget v4, Lcom/github/kaki87/soulbrowser/R$drawable;->round_guide_8:I
+    sget v4, Lnet/kaki87/soul2/R$drawable;->round_guide_8:I
 
     .line 39
     .line 40
@@ -248,7 +248,7 @@
     .line 112
     .line 113
     .line 114
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->filter_user_1:I
+    sget v4, Lnet/kaki87/soul2/R$string;->filter_user_1:I
 
     .line 115
     .line 116
@@ -274,7 +274,7 @@
     .line 126
     .line 127
     .line 128
-    sget v6, Lcom/github/kaki87/soulbrowser/R$string;->filter_guide_3:I
+    sget v6, Lnet/kaki87/soul2/R$string;->filter_guide_3:I
 
     .line 129
     .line 130
@@ -296,7 +296,7 @@
     .line 138
     .line 139
     .line 140
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->filter_user_2:I
+    sget v4, Lnet/kaki87/soul2/R$string;->filter_user_2:I
 
     .line 141
     .line 142

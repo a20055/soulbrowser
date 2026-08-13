@@ -1309,7 +1309,7 @@
 
     .line 140
     .line 141
-    sget v5, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_add_black_24:I
+    sget v5, Lnet/kaki87/soul2/R$drawable;->outline_add_black_24:I
 
     .line 142
     .line 143
@@ -1326,7 +1326,7 @@
 
     .line 148
     .line 149
-    sget v5, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_add_dark_24:I
+    sget v5, Lnet/kaki87/soul2/R$drawable;->outline_add_dark_24:I
 
     .line 150
     .line 151

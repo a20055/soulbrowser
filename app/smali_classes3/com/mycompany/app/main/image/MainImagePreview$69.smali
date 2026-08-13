@@ -197,7 +197,7 @@
     .line 52
     .line 53
     .line 54
-    sget p3, Lcom/github/kaki87/soulbrowser/R$string;->ocr_fail:I
+    sget p3, Lnet/kaki87/soul2/R$string;->ocr_fail:I
 
     .line 55
     .line 56
@@ -223,7 +223,7 @@
     .line 66
     .line 67
     .line 68
-    sget p3, Lcom/github/kaki87/soulbrowser/R$string;->ocr_guide_2:I
+    sget p3, Lnet/kaki87/soul2/R$string;->ocr_guide_2:I
 
     .line 69
     .line 70
@@ -249,7 +249,7 @@
     .line 80
     .line 81
     .line 82
-    sget p3, Lcom/github/kaki87/soulbrowser/R$string;->ocr_guide_3:I
+    sget p3, Lnet/kaki87/soul2/R$string;->ocr_guide_3:I
 
     .line 83
     .line 84
@@ -318,7 +318,7 @@
 
     .line 117
     .line 118
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->ocr_fail:I
+    sget p2, Lnet/kaki87/soul2/R$string;->ocr_fail:I
 
     .line 119
     .line 120
@@ -335,7 +335,7 @@
 
     .line 125
     .line 126
-    sget p2, Lcom/github/kaki87/soulbrowser/R$string;->fail:I
+    sget p2, Lnet/kaki87/soul2/R$string;->fail:I
 
     .line 127
     .line 128

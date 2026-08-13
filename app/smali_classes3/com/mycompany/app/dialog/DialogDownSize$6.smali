@@ -111,7 +111,7 @@
 
     .line 39
     .line 40
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->ok:I
+    sget v2, Lnet/kaki87/soul2/R$string;->ok:I
 
     .line 41
     .line 42
@@ -147,7 +147,7 @@
 
     .line 56
     .line 57
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->unknown:I
+    sget v2, Lnet/kaki87/soul2/R$string;->unknown:I
 
     .line 58
     .line 59
@@ -160,7 +160,7 @@
 
     .line 63
     .line 64
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->retry:I
+    sget v1, Lnet/kaki87/soul2/R$string;->retry:I
 
     .line 65
     .line 66

@@ -875,7 +875,7 @@
 
     .line 47
     .line 48
-    sget v10, Lcom/github/kaki87/soulbrowser/R$id;->web_view_ads:I
+    sget v10, Lnet/kaki87/soul2/R$id;->web_view_ads:I
 
     .line 49
     .line 50
@@ -1257,7 +1257,7 @@
 
     .line 245
     .line 246
-    sget v13, Lcom/github/kaki87/soulbrowser/R$drawable;->edit_cursor:I
+    sget v13, Lnet/kaki87/soul2/R$drawable;->edit_cursor:I
 
     .line 247
     .line 248
@@ -1405,7 +1405,7 @@
 
     .line 324
     .line 325
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->edit_cursor:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->edit_cursor:I
 
     .line 326
     .line 327
@@ -1968,7 +1968,7 @@
 
     .line 609
     .line 610
-    sget v5, Lcom/github/kaki87/soulbrowser/R$drawable;->edit_cursor:I
+    sget v5, Lnet/kaki87/soul2/R$drawable;->edit_cursor:I
 
     .line 611
     .line 612
@@ -2697,7 +2697,7 @@
     .line 990
     .line 991
     .line 992
-    sget v5, Lcom/github/kaki87/soulbrowser/R$string;->close:I
+    sget v5, Lnet/kaki87/soul2/R$string;->close:I
 
     .line 993
     .line 994
@@ -2751,7 +2751,7 @@
     move-result-object v5
 
     .line 1018
-    sget v8, Lcom/github/kaki87/soulbrowser/R$string;->new_url:I
+    sget v8, Lnet/kaki87/soul2/R$string;->new_url:I
 
     .line 1019
     .line 1020
@@ -3144,7 +3144,7 @@
 
     .line 32
     .line 33
-    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->empty:I
+    sget v0, Lnet/kaki87/soul2/R$string;->empty:I
 
     .line 34
     .line 35
@@ -3317,7 +3317,7 @@
 
     .line 48
     .line 49
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->empty:I
+    sget v2, Lnet/kaki87/soul2/R$string;->empty:I
 
     .line 50
     .line 51

@@ -303,7 +303,7 @@
 
     .line 80
     :cond_4
-    sget p2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_page_loading:I
+    sget p2, Lnet/kaki87/soul2/R$drawable;->outline_page_loading:I
 
     .line 81
     .line 82

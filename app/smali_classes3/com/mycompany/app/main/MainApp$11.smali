@@ -45,7 +45,7 @@
     move-result-object v0
 
     .line 7
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->down_fail:I
+    sget v1, Lnet/kaki87/soul2/R$string;->down_fail:I
 
     .line 8
     .line 9

@@ -2962,7 +2962,7 @@
 
     .line 1209
     .line 1210
-    sget v12, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_public_black_24:I
+    sget v12, Lnet/kaki87/soul2/R$drawable;->outline_public_black_24:I
 
     .line 1211
     .line 1212
@@ -5629,7 +5629,7 @@
 
     .line 2387
     .line 2388
-    sget v11, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_public_black_24:I
+    sget v11, Lnet/kaki87/soul2/R$drawable;->outline_public_black_24:I
 
     .line 2389
     .line 2390

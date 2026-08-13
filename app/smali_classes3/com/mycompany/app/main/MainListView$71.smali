@@ -180,7 +180,7 @@
 
     .line 69
     .line 70
-    sget v13, Lcom/github/kaki87/soulbrowser/R$string;->delete:I
+    sget v13, Lnet/kaki87/soul2/R$string;->delete:I
 
     .line 71
     .line 72
@@ -198,7 +198,7 @@
 
     .line 79
     .line 80
-    sget v12, Lcom/github/kaki87/soulbrowser/R$string;->edit:I
+    sget v12, Lnet/kaki87/soul2/R$string;->edit:I
 
     .line 81
     .line 82
@@ -301,7 +301,7 @@
 
     .line 134
     .line 135
-    sget v7, Lcom/github/kaki87/soulbrowser/R$string;->details:I
+    sget v7, Lnet/kaki87/soul2/R$string;->details:I
 
     .line 136
     .line 137
@@ -488,7 +488,7 @@
 
     .line 226
     .line 227
-    sget v8, Lcom/github/kaki87/soulbrowser/R$string;->open_with:I
+    sget v8, Lnet/kaki87/soul2/R$string;->open_with:I
 
     .line 228
     .line 229
@@ -506,7 +506,7 @@
 
     .line 236
     .line 237
-    sget v8, Lcom/github/kaki87/soulbrowser/R$string;->down_again:I
+    sget v8, Lnet/kaki87/soul2/R$string;->down_again:I
 
     .line 238
     .line 239
@@ -524,7 +524,7 @@
 
     .line 246
     .line 247
-    sget v8, Lcom/github/kaki87/soulbrowser/R$string;->visit_site:I
+    sget v8, Lnet/kaki87/soul2/R$string;->visit_site:I
 
     .line 248
     .line 249
@@ -543,7 +543,7 @@
 
     .line 256
     .line 257
-    sget v8, Lcom/github/kaki87/soulbrowser/R$string;->copy_url:I
+    sget v8, Lnet/kaki87/soul2/R$string;->copy_url:I
 
     .line 258
     .line 259
@@ -569,7 +569,7 @@
 
     .line 269
     .line 270
-    sget v11, Lcom/github/kaki87/soulbrowser/R$string;->new_url:I
+    sget v11, Lnet/kaki87/soul2/R$string;->new_url:I
 
     .line 271
     .line 272
@@ -587,7 +587,7 @@
 
     .line 279
     .line 280
-    sget v11, Lcom/github/kaki87/soulbrowser/R$string;->group_url:I
+    sget v11, Lnet/kaki87/soul2/R$string;->group_url:I
 
     .line 281
     .line 282
@@ -605,7 +605,7 @@
 
     .line 289
     .line 290
-    sget v9, Lcom/github/kaki87/soulbrowser/R$string;->back_url:I
+    sget v9, Lnet/kaki87/soul2/R$string;->back_url:I
 
     .line 291
     .line 292
@@ -623,7 +623,7 @@
 
     .line 299
     .line 300
-    sget v8, Lcom/github/kaki87/soulbrowser/R$string;->copy_url:I
+    sget v8, Lnet/kaki87/soul2/R$string;->copy_url:I
 
     .line 301
     .line 302
@@ -662,7 +662,7 @@
 
     .line 318
     .line 319
-    sget v7, Lcom/github/kaki87/soulbrowser/R$string;->update:I
+    sget v7, Lnet/kaki87/soul2/R$string;->update:I
 
     .line 320
     .line 321
@@ -693,7 +693,7 @@
 
     .line 333
     .line 334
-    sget v7, Lcom/github/kaki87/soulbrowser/R$string;->delete_file:I
+    sget v7, Lnet/kaki87/soul2/R$string;->delete_file:I
 
     .line 335
     .line 336
@@ -715,7 +715,7 @@
 
     .line 345
     .line 346
-    sget v8, Lcom/github/kaki87/soulbrowser/R$string;->delete_record:I
+    sget v8, Lnet/kaki87/soul2/R$string;->delete_record:I
 
     .line 347
     .line 348
@@ -737,7 +737,7 @@
 
     .line 356
     .line 357
-    sget v7, Lcom/github/kaki87/soulbrowser/R$string;->delete:I
+    sget v7, Lnet/kaki87/soul2/R$string;->delete:I
 
     .line 358
     .line 359
@@ -777,7 +777,7 @@
 
     .line 376
     .line 377
-    sget v8, Lcom/github/kaki87/soulbrowser/R$string;->rename:I
+    sget v8, Lnet/kaki87/soul2/R$string;->rename:I
 
     .line 378
     .line 379
@@ -941,7 +941,7 @@
 
     .line 457
     .line 458
-    sget v7, Lcom/github/kaki87/soulbrowser/R$string;->edit:I
+    sget v7, Lnet/kaki87/soul2/R$string;->edit:I
 
     .line 459
     .line 460
@@ -964,7 +964,7 @@
 
     .line 468
     .line 469
-    sget v7, Lcom/github/kaki87/soulbrowser/R$string;->edit:I
+    sget v7, Lnet/kaki87/soul2/R$string;->edit:I
 
     .line 470
     .line 471
@@ -1060,7 +1060,7 @@
 
     .line 515
     .line 516
-    sget v8, Lcom/github/kaki87/soulbrowser/R$string;->share:I
+    sget v8, Lnet/kaki87/soul2/R$string;->share:I
 
     .line 517
     .line 518
@@ -1083,7 +1083,7 @@
 
     .line 526
     .line 527
-    sget v8, Lcom/github/kaki87/soulbrowser/R$string;->share:I
+    sget v8, Lnet/kaki87/soul2/R$string;->share:I
 
     .line 528
     .line 529
@@ -1115,7 +1115,7 @@
 
     .line 542
     .line 543
-    sget v7, Lcom/github/kaki87/soulbrowser/R$string;->extract:I
+    sget v7, Lnet/kaki87/soul2/R$string;->extract:I
 
     .line 544
     .line 545
@@ -1150,7 +1150,7 @@
 
     .line 560
     .line 561
-    sget v7, Lcom/github/kaki87/soulbrowser/R$string;->open_with:I
+    sget v7, Lnet/kaki87/soul2/R$string;->open_with:I
 
     .line 562
     .line 563
@@ -1173,7 +1173,7 @@
 
     .line 572
     .line 573
-    sget v7, Lcom/github/kaki87/soulbrowser/R$string;->details:I
+    sget v7, Lnet/kaki87/soul2/R$string;->details:I
 
     .line 574
     .line 575
@@ -1412,7 +1412,7 @@
 
     .line 43
     .line 44
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->delete_file:I
+    sget v3, Lnet/kaki87/soul2/R$string;->delete_file:I
 
     .line 45
     .line 46
@@ -1434,7 +1434,7 @@
 
     .line 55
     .line 56
-    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->delete_record:I
+    sget v4, Lnet/kaki87/soul2/R$string;->delete_record:I
 
     .line 57
     .line 58
@@ -1468,7 +1468,7 @@
 
     .line 72
     .line 73
-    sget v5, Lcom/github/kaki87/soulbrowser/R$string;->used_on:I
+    sget v5, Lnet/kaki87/soul2/R$string;->used_on:I
 
     .line 74
     .line 75
@@ -1490,7 +1490,7 @@
 
     .line 84
     .line 85
-    sget v5, Lcom/github/kaki87/soulbrowser/R$string;->not_used:I
+    sget v5, Lnet/kaki87/soul2/R$string;->not_used:I
 
     .line 86
     .line 87
@@ -1509,7 +1509,7 @@
 
     .line 94
     .line 95
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->delete:I
+    sget v3, Lnet/kaki87/soul2/R$string;->delete:I
 
     .line 96
     .line 97

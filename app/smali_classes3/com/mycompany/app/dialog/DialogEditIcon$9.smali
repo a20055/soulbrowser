@@ -74,11 +74,11 @@
 
     .line 19
     .line 20
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->reset_setting:I
+    sget v2, Lnet/kaki87/soul2/R$string;->reset_setting:I
 
     .line 21
     .line 22
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->reset:I
+    sget v3, Lnet/kaki87/soul2/R$string;->reset:I
 
     .line 23
     .line 24

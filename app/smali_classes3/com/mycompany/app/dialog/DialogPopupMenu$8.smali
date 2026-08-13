@@ -49,7 +49,7 @@
 
     .line 8
     :cond_0
-    sget v0, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_public_black_24:I
+    sget v0, Lnet/kaki87/soul2/R$drawable;->outline_public_black_24:I
 
     .line 9
     .line 10
@@ -134,7 +134,7 @@
 
     .line 27
     .line 28
-    sget p3, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_public_black_24:I
+    sget p3, Lnet/kaki87/soul2/R$drawable;->outline_public_black_24:I
 
     .line 29
     .line 30

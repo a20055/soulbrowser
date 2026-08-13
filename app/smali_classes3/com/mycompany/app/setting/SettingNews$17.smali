@@ -91,7 +91,7 @@
 
     .line 29
     .line 30
-    sget v3, Lcom/github/kaki87/soulbrowser/R$string;->news_locale:I
+    sget v3, Lnet/kaki87/soul2/R$string;->news_locale:I
 
     .line 31
     .line 32

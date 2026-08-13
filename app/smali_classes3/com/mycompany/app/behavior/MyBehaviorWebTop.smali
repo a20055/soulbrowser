@@ -26,7 +26,7 @@
     move-result p1
 
     .line 5
-    sget p2, Lcom/github/kaki87/soulbrowser/R$id;->web_top_view:I
+    sget p2, Lnet/kaki87/soul2/R$id;->web_top_view:I
 
     .line 6
     .line 7

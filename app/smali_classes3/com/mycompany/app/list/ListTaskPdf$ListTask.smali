@@ -1673,7 +1673,7 @@
 
     .line 686
     .line 687
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->outline_picture_as_pdf_black_24:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_picture_as_pdf_black_24:I
 
     .line 688
     .line 689

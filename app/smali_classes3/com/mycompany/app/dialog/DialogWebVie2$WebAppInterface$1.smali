@@ -145,7 +145,7 @@
 
     .line 46
     .line 47
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->trans_logo_short_back_dark:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->trans_logo_short_back_dark:I
 
     .line 48
     .line 49
@@ -158,7 +158,7 @@
 
     .line 53
     :cond_5
-    sget v2, Lcom/github/kaki87/soulbrowser/R$drawable;->trans_logo_short_back_color:I
+    sget v2, Lnet/kaki87/soul2/R$drawable;->trans_logo_short_back_color:I
 
     .line 54
     .line 55

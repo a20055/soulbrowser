@@ -91,7 +91,7 @@
 
     .line 29
     .line 30
-    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->ocr_load_3:I
+    sget v2, Lnet/kaki87/soul2/R$string;->ocr_load_3:I
 
     .line 31
     .line 32
@@ -104,7 +104,7 @@
 
     .line 36
     .line 37
-    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->translate:I
+    sget v1, Lnet/kaki87/soul2/R$string;->translate:I
 
     .line 38
     .line 39

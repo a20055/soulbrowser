@@ -83,7 +83,7 @@
     .line 23
     .line 24
     .line 25
-    const-string v2, "com.github.kaki87.soulbrowser.ACTION_FILTER_CANCEL"
+    const-string v2, "net.kaki87.soul2.ACTION_FILTER_CANCEL"
 
     .line 26
     .line 27
