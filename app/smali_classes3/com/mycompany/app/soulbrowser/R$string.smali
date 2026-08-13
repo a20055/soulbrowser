@@ -994,6 +994,14 @@
 
 .field public static link_image_tab:I = 0x7f120595
 
+.field public static preview_url_bar:I = 0x7f120596
+
+.field public static with_buttons:I = 0x7f120597
+
+.field public static preview_url_top:I = 0x7f120598
+
+.field public static preview_url_bottom:I = 0x7f120599
+
 .field public static link_app:I = 0x7f12026f
 
 .field public static link_block_page:I = 0x7f120270

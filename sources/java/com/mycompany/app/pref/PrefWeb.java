@@ -40,6 +40,8 @@ public class PrefWeb extends PrefCore {
     public static int b0;
     /** Default tab in image-link long-press menu: 0=Link, 1=Image, 2=Last active. Default: 2. */
     public static int c0;
+    /** Preview URL bar location: 0=Top, 1=Bottom (above buttons), 2=With buttons. Default: 0. */
+    public static int d0;
     public static String i;
     public static boolean j;
     public static String k;
@@ -128,6 +130,7 @@ public class PrefWeb extends PrefCore {
         a0 = i2;
         b0 = r2.f("mTabFolderColor", -65536);
         c0 = r2.f("mLinkImageTab", 2);
+        d0 = r2.f("mPreviewUrlBar", 0);
         F = r2.f("mCookieType", 0);
         G = r2.f("mThirdType", 0);
         H = r2.d("mEnableJs", true);

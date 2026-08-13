@@ -2437,6 +2437,7 @@ public class DialogWebView extends MyDialogBottom {
                             myRoundItem3.e();
                         }
                         dialogWebView2.U(dialogWebView2.p());
+                        DialogWebViewUrlBar.a(dialogWebView2);
                         dialogWebView2.f(dialogWebView2.o0, new MyDialogBottom.BotViewListener() { // from class: com.mycompany.app.dialog.DialogWebView.16
                             @Override // com.mycompany.app.view.MyDialogBottom.BotViewListener
                             public final void a(View view3) {

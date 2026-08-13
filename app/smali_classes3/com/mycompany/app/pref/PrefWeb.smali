@@ -62,6 +62,8 @@
 
 .field public static c0:I
 
+.field public static d0:I
+
 .field public static i:Ljava/lang/String;
 
 .field public static j:Z
@@ -807,6 +809,16 @@
     move-result p1
 
     sput p1, Lcom/mycompany/app/pref/PrefWeb;->c0:I
+
+    const-string p1, "mPreviewUrlBar"
+
+    const/4 v2, 0x0
+
+    invoke-virtual {p0, p1, v2}, Lcom/mycompany/app/pref/PrefCore;->f(Ljava/lang/String;I)I
+
+    move-result p1
+
+    sput p1, Lcom/mycompany/app/pref/PrefWeb;->d0:I
 
     .line 210
     .line 211

@@ -6311,6 +6311,10 @@ public final class R {
         public static int limit_info_3 = 0x7f12026d;
         public static int link = 0x7f12026e;
         public static int link_image_tab = 0x7f120595;
+        public static int preview_url_bar = 0x7f120596;
+        public static int with_buttons = 0x7f120597;
+        public static int preview_url_top = 0x7f120598;
+        public static int preview_url_bottom = 0x7f120599;
         public static int link_app = 0x7f12026f;
         public static int link_block_page = 0x7f120270;
         public static int link_block_site = 0x7f120271;

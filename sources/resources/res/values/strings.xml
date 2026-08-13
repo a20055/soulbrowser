@@ -1001,6 +1001,10 @@
     <string name="prevent_pay">Prevent accidental payments</string>
     <string name="preview">Preview</string>
     <string name="preview_image">Preview image</string>
+    <string name="preview_url_bar">Preview URL bar</string>
+    <string name="preview_url_top">Top</string>
+    <string name="preview_url_bottom">Bottom</string>
+    <string name="with_buttons">Inline with buttons</string>
     <string name="print_fail">Print Failed</string>
     <string name="print_page">Print / PDF</string>
     <string name="print_success">Print success</string>

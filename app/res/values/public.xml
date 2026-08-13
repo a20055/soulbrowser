@@ -5284,6 +5284,10 @@
     <public type="string" name="tab_homepage_set" id="0x7f120593" />
     <public type="string" name="last_active" id="0x7f120594" />
     <public type="string" name="link_image_tab" id="0x7f120595" />
+    <public type="string" name="preview_url_bar" id="0x7f120596" />
+    <public type="string" name="with_buttons" id="0x7f120597" />
+    <public type="string" name="preview_url_top" id="0x7f120598" />
+    <public type="string" name="preview_url_bottom" id="0x7f120599" />
     <public type="string" name="web_stream" id="0x7f12056c" />
     <public type="string" name="web_title" id="0x7f12056d" />
     <public type="string" name="website0" id="0x7f12056e" />

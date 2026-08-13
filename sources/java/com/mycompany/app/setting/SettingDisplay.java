@@ -42,6 +42,8 @@ public class SettingDisplay extends SettingActivity {
     public static final int[] t2 = {R.string.system_name, R.string.view_port, R.string.view_land};
     public static final int[] v2 = {0, 1, 2};
     public static final int[] w2 = {R.string.link, R.string.image, R.string.last_active};
+    public static final int[] y2 = {0, 1, 2};
+    public static final int[] z2 = {R.string.preview_url_top, R.string.preview_url_bottom, R.string.with_buttons};
     public boolean X1;
     public MyPopupMenu Y1;
     public MyPopupMenu Z1;
@@ -55,6 +57,7 @@ public class SettingDisplay extends SettingActivity {
     public DialogSeekBright h2;
     public DialogQuickColor u2;
     public MyPopupMenu x2;
+    public MyPopupMenu A2;
     public boolean i2;
     public boolean j2;
     public int k2;
@@ -140,6 +143,11 @@ public class SettingDisplay extends SettingActivity {
         if (PrefWeb.c0 != 2) {
             PrefWeb.c0 = 2;
             PrefSet.j(context, 14, "mLinkImageTab");
+            z = true;
+        }
+        if (PrefWeb.d0 != 0) {
+            PrefWeb.d0 = 0;
+            PrefSet.j(context, 14, "mPreviewUrlBar");
             z = true;
         }
         if (PrefEditor.z != 0) {
@@ -235,7 +243,8 @@ public class SettingDisplay extends SettingActivity {
         arrayList.add(new SettingListAdapter.SettingItem(9, R.string.header_color, PrefWeb.Q, z, z, 0, 0));
         arrayList.add(new SettingListAdapter.SettingItem(10, R.string.dark_home, R.string.dark_home_info, 0, PrefWeb.U, true));
         arrayList.add(new SettingListAdapter.SettingItem(19, R.string.folder_color, PrefWeb.b0, 0, (com.mycompany.app.dialog.a) null));
-        arrayList.add(new SettingListAdapter.SettingItem(20, R.string.link_image_tab, w2[PrefWeb.c0], 0, 2));
+        arrayList.add(new SettingListAdapter.SettingItem(20, R.string.link_image_tab, w2[PrefWeb.c0], 0, 0));
+        arrayList.add(new SettingListAdapter.SettingItem(21, R.string.preview_url_bar, z2[PrefWeb.d0], 0, 2));
         arrayList.add(new SettingListAdapter.SettingItem(11, false));
         arrayList.add(new SettingListAdapter.SettingItem(12, R.string.screen_filter, MainConst.X[PrefEditor.z], 0, 1));
         arrayList.add(new SettingListAdapter.SettingItem(13, R.string.filter_color, o1, 2, (com.mycompany.app.dialog.a) null));
@@ -793,6 +802,57 @@ public class SettingDisplay extends SettingActivity {
                                                 return;
                                             }
                                             return;
+                                        case 21:
+                                            MyPopupMenu myPopupMenuUrl = settingDisplay3.A2;
+                                            if (myPopupMenuUrl == null) {
+                                                if (myPopupMenuUrl != null) {
+                                                    settingDisplay3.Z0 = null;
+                                                    myPopupMenuUrl.a();
+                                                    settingDisplay3.A2 = null;
+                                                }
+                                                if (viewHolder != null && viewHolder.D != null) {
+                                                    ArrayList arrayListUrl = new ArrayList();
+                                                    for (int iUrl = 0; iUrl < 3; iUrl++) {
+                                                        int iValUrl = SettingDisplay.y2[iUrl];
+                                                        int iLabelUrl = SettingDisplay.z2[iValUrl];
+                                                        boolean zSelUrl = PrefWeb.d0 == iValUrl;
+                                                        arrayListUrl.add(new MyPopupAdapter.PopMenuItem(iUrl, iLabelUrl, zSelUrl));
+                                                    }
+                                                    MyPopupMenu myPopupMenuUrl2 = new MyPopupMenu(settingDisplay3, settingDisplay3.E1, viewHolder.D, arrayListUrl, MainApp.K1, new MyPopupMenu.MyPopupListener() { // from class: com.mycompany.app.setting.SettingDisplay.27
+                                                        @Override // com.mycompany.app.view.MyPopupMenu.MyPopupListener
+                                                        public final void a() {
+                                                            int[] iArr5 = SettingDisplay.p2;
+                                                            SettingDisplay settingDisplay4 = SettingDisplay.this;
+                                                            MyPopupMenu myPopupMenu3 = settingDisplay4.A2;
+                                                            if (myPopupMenu3 != null) {
+                                                                settingDisplay4.Z0 = null;
+                                                                myPopupMenu3.a();
+                                                                settingDisplay4.A2 = null;
+                                                            }
+                                                        }
+
+                                                        @Override // com.mycompany.app.view.MyPopupMenu.MyPopupListener
+                                                        public final boolean b(View view, int i6) {
+                                                            int i7 = SettingDisplay.y2[i6 % 3];
+                                                            if (PrefWeb.d0 != i7) {
+                                                                PrefWeb.d0 = i7;
+                                                                SettingDisplay settingDisplay4 = SettingDisplay.this;
+                                                                PrefSet.f(settingDisplay4.f1, 14, i7, "mPreviewUrlBar");
+                                                                SettingListAdapter settingListAdapter3 = settingDisplay4.N1;
+                                                                if (settingListAdapter3 != null) {
+                                                                    settingListAdapter3.F(21, SettingDisplay.z2[i7]);
+                                                                }
+                                                            }
+                                                            return true;
+                                                        }
+                                                    });
+                                                    settingDisplay3.A2 = myPopupMenuUrl2;
+                                                    settingDisplay3.Z0 = myPopupMenuUrl2;
+                                                    return;
+                                                }
+                                                return;
+                                            }
+                                            return;
                                         case 12:
                                             MyPopupMenu myPopupMenu3 = settingDisplay3.a2;
                                             if (myPopupMenu3 == null) {
@@ -1125,6 +1185,12 @@ public class SettingDisplay extends SettingActivity {
                 this.Z0 = null;
                 myPopupMenu6.a();
                 this.x2 = null;
+            }
+            MyPopupMenu myPopupMenu7 = this.A2;
+            if (myPopupMenu7 != null) {
+                this.Z0 = null;
+                myPopupMenu7.a();
+                this.A2 = null;
             }
         }
     }

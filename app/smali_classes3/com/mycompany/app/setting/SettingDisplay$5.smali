@@ -1481,6 +1481,86 @@
     :cond_link_tab_done
     return-void
 
+    :pswitch_10
+    move p2, v4
+
+    iget-object p3, v1, Lcom/mycompany/app/setting/SettingDisplay;->A2:Lcom/mycompany/app/view/MyPopupMenu;
+
+    if-eqz p3, :cond_url_bar_show
+
+    goto/16 :goto_8
+
+    :cond_url_bar_show
+    if-eqz p1, :cond_url_bar_done
+
+    iget-object p3, p1, Lcom/mycompany/app/setting/SettingListAdapter$ViewHolder;->D:Landroid/view/View;
+
+    if-nez p3, :cond_url_bar_build
+
+    goto/16 :goto_8
+
+    :cond_url_bar_build
+    new-instance v4, Ljava/util/ArrayList;
+
+    invoke-direct {v4}, Ljava/util/ArrayList;-><init>()V
+
+    move p3, v3
+
+    :goto_url_bar
+    if-ge p3, v2, :cond_url_bar_menu
+
+    sget-object p4, Lcom/mycompany/app/setting/SettingDisplay;->y2:[I
+
+    aget p4, p4, p3
+
+    new-instance v0, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;
+
+    sget-object v5, Lcom/mycompany/app/setting/SettingDisplay;->z2:[I
+
+    aget v5, v5, p4
+
+    sget v6, Lcom/mycompany/app/pref/PrefWeb;->d0:I
+
+    if-ne v6, p4, :cond_url_bar_unsel
+
+    move p4, p2
+
+    goto :goto_url_bar_item
+
+    :cond_url_bar_unsel
+    move p4, v3
+
+    :goto_url_bar_item
+    invoke-direct {v0, p3, v5, p4}, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;-><init>(IIZ)V
+
+    invoke-virtual {v4, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    add-int/lit8 p3, p3, 0x1
+
+    goto :goto_url_bar
+
+    :cond_url_bar_menu
+    new-instance v0, Lcom/mycompany/app/view/MyPopupMenu;
+
+    iget-object v2, v1, Lcom/mycompany/app/setting/SettingActivity;->E1:Lcom/mycompany/app/view/MyMainRelative;
+
+    iget-object v3, p1, Lcom/mycompany/app/setting/SettingListAdapter$ViewHolder;->D:Landroid/view/View;
+
+    sget-boolean v5, Lcom/mycompany/app/main/MainApp;->K1:Z
+
+    new-instance v6, Lcom/mycompany/app/setting/SettingDisplay$27;
+
+    invoke-direct {v6, v1}, Lcom/mycompany/app/setting/SettingDisplay$27;-><init>(Lcom/mycompany/app/setting/SettingDisplay;)V
+
+    invoke-direct/range {v0 .. v6}, Lcom/mycompany/app/view/MyPopupMenu;-><init>(Lcom/mycompany/app/main/MainActivity;Landroid/view/View;Landroid/view/View;Ljava/util/ArrayList;ZLcom/mycompany/app/view/MyPopupMenu$MyPopupListener;)V
+
+    iput-object v0, v1, Lcom/mycompany/app/setting/SettingDisplay;->A2:Lcom/mycompany/app/view/MyPopupMenu;
+
+    iput-object v0, v1, Lcom/mycompany/app/main/MainActivity;->Z0:Lcom/mycompany/app/view/MyPopupWrap;
+
+    :cond_url_bar_done
+    return-void
+
     .line 637
     :pswitch_data_0
     .packed-switch 0x1
@@ -1504,5 +1584,6 @@
         :pswitch_0
         :pswitch_e
         :pswitch_f
+        :pswitch_10
     .end packed-switch
 .end method

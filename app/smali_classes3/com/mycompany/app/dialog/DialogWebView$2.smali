@@ -1445,6 +1445,8 @@
     .line 734
     invoke-virtual {v0, v1}, Lcom/mycompany/app/dialog/DialogWebView;->U(Z)V
 
+    invoke-static {v0}, Lcom/mycompany/app/dialog/DialogWebViewUrlBar;->a(Lcom/mycompany/app/dialog/DialogWebView;)V
+
     .line 735
     .line 736
     .line 737
