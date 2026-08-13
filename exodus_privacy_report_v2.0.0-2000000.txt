@@ -1,6 +1,6 @@
 === Information
 - APK path: /app/soul-browser-2.0.0-2000000.apk
-- APK sum: 3338eedbb5d10b7bb508b595f2e1810a4f7f0901c39ef048ba85dd94285df7d1
+- APK sum: fd92fbd2283a33d0e37d08e891ed6c659dcf3c77bf4b506356d9b9a305418009
 - App version: 2.0.0
 - App version code: 2000000
 - App UID: 91DED14CF40849E27C614F4E2A9F1624D24A3229
