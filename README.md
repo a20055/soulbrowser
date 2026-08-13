@@ -143,14 +143,14 @@ Repairing this has been attempted multiple times, without success.
 
 ## Project structure
 
-| Path | Description |
-|------|-------------|
-| `app/` | Apktool decompilation (smali + resources). This is the buildable source. |
-| `sources/java/` | JADX-decompiled Java sources for reference and readability. |
-| `sources/resources/` | JADX-extracted resources. |
-| `original-dex/` | Original `classes2.dex` (Java 8+ desugar libs; apktool cannot recompile these reliably). |
-| `splits/` | Split APK configs (native libs, density) from the original XAPK bundle. |
-| `scripts/build.sh` | Local and CI build script. |
+| Path                 | Description                                                                              |
+|----------------------|------------------------------------------------------------------------------------------|
+| `app/`               | Apktool decompilation (smali + resources). This is the buildable source.                 |
+| `sources/java/`      | JADX-decompiled Java sources for reference and readability.                              |
+| `sources/resources/` | JADX-extracted resources.                                                                |
+| `original-dex/`      | Original `classes2.dex` (Java 8+ desugar libs; apktool cannot recompile these reliably). |
+| `splits/`            | Split APK configs (native libs, density) from the original XAPK bundle.                  |
+| `scripts/build.sh`   | Local and CI build script.                                                               |
 
 ## Build
 
@@ -173,12 +173,12 @@ The build script:
 
 Local builds sign with a generated `keystore/debug.keystore` (passwords `android` / alias `soulbrowser`) unless you set:
 
-| Variable | Purpose |
-|----------|---------|
-| `SOUL_KEYSTORE` | Path to a PKCS12/JKS keystore |
-| `SOUL_KEYSTORE_PASSWORD` | Keystore password |
-| `SOUL_KEY_PASSWORD` | Key password |
-| `SOUL_KEY_ALIAS` | Key alias (default: `soulbrowser`) |
+| Variable                 | Purpose                            |
+|--------------------------|------------------------------------|
+| `SOUL_KEYSTORE`          | Path to a PKCS12/JKS keystore      |
+| `SOUL_KEYSTORE_PASSWORD` | Keystore password                  |
+| `SOUL_KEY_PASSWORD`      | Key password                       |
+| `SOUL_KEY_ALIAS`         | Key alias (default: `soulbrowser`) |
 
 The rebuilt APK is a standalone install (split APK metadata removed from the manifest).
 
@@ -186,12 +186,12 @@ The rebuilt APK is a standalone install (split APK metadata removed from the man
 
 GitHub Actions workflow [`.github/workflows/build-apk.yml`](.github/workflows/build-apk.yml) builds and uploads APK artifacts on every push. Release signing uses repository secrets (never committed):
 
-| Secret | Purpose |
-|--------|---------|
-| `SOUL_KEYSTORE_BASE64` | Base64-encoded keystore file |
-| `SOUL_KEYSTORE_PASSWORD` | Keystore password |
-| `SOUL_KEY_PASSWORD` | Key password |
-| `SOUL_KEY_ALIAS` | Key alias (optional; defaults to `soulbrowser`) |
+| Secret                   | Purpose                                         |
+|--------------------------|-------------------------------------------------|
+| `SOUL_KEYSTORE_BASE64`   | Base64-encoded keystore file                    |
+| `SOUL_KEYSTORE_PASSWORD` | Keystore password                               |
+| `SOUL_KEY_PASSWORD`      | Key password                                    |
+| `SOUL_KEY_ALIAS`         | Key alias (optional; defaults to `soulbrowser`) |
 
 Example to rotate secrets from a local keystore:
 
