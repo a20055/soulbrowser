@@ -407,18 +407,6 @@
     invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
 
     :cond_c
-    new-instance p1, Landroid/widget/LinearLayout$LayoutParams;
-
-    const/high16 p3, 0x3f800000    # 1.0f
-
-    invoke-direct {p1, v1, v5, p3}, Landroid/widget/LinearLayout$LayoutParams;-><init>(IIF)V
-
-    sget p3, Lcom/mycompany/app/main/MainApp;->F1:I
-
-    invoke-virtual {p1, p3}, Landroid/view/ViewGroup$MarginLayoutParams;->setMarginStart(I)V
-
-    invoke-virtual {p2, v2, v1, p1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V
-
     invoke-virtual {p2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object p1
@@ -453,6 +441,16 @@
     iget-object v0, p0, Lcom/mycompany/app/dialog/DialogWebView;->P0:Lcom/mycompany/app/view/MyLineText;
 
     invoke-static {v0, p1}, Lcom/mycompany/app/dialog/DialogWebViewUrlBar;->d(Lcom/mycompany/app/view/MyLineText;I)V
+
+    new-instance p1, Landroid/widget/LinearLayout$LayoutParams;
+
+    const/high16 p3, 0x3f800000    # 1.0f
+
+    invoke-direct {p1, v1, v5, p3}, Landroid/widget/LinearLayout$LayoutParams;-><init>(IIF)V
+
+    const/4 p3, 0x1
+
+    invoke-virtual {p2, v2, p3, p1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V
 
     iget-object p1, p0, Lcom/mycompany/app/dialog/DialogWebView;->Q0:Lcom/mycompany/app/view/MyLineText;
 

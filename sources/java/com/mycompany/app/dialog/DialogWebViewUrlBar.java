@@ -163,10 +163,6 @@ public final class DialogWebViewUrlBar {
             d.w1.setVisibility(View.GONE);
         }
 
-        LinearLayout.LayoutParams chromeLp = new LinearLayout.LayoutParams(0, -1, 1.0f);
-        chromeLp.setMarginStart(MainApp.F1);
-        buttonRow.addView(urlChrome, 0, chromeLp);
-
         // Keep Close / New tab / menu in one row with equal cell widths (menu was
         // previously overlaid with marginEnd, which looked like extra gap).
         ViewGroup.LayoutParams rowLp = buttonRow.getLayoutParams();
@@ -178,7 +174,10 @@ public final class DialogWebViewUrlBar {
             buttonRow.setLayoutParams(flp);
         }
 
+        // [Close] [URL chrome] [New tab] [menu]
         iconify(d.P0, MainApp.K1 ? R.drawable.outline_close_dark_24 : R.drawable.outline_close_black_24);
+        LinearLayout.LayoutParams chromeLp = new LinearLayout.LayoutParams(0, -1, 1.0f);
+        buttonRow.addView(urlChrome, 1, chromeLp);
         if (d.Q0 != null) {
             iconify(d.Q0, MainApp.K1 ? R.drawable.outline_tab_new_right_dark_24 : R.drawable.outline_tab_new_right_black_24);
         }
