@@ -76,8 +76,48 @@ jobs:
           echo "path=${candidates[0]}" >> "$GITHUB_OUTPUT"
 
       - name: Upload APK artifact
+        id: upload_artifact
+        continue-on-error: true
         uses: actions/upload-artifact@v7
         with:
           path: ${{ steps.apk.outputs.path }}
           archive: false
           if-no-files-found: error
+
+      - name: Upload APK to R2 (artifact quota fallback)
+        if: steps.upload_artifact.outcome == 'failure'
+        env:
+          # Access Key ID is a variable (not a secret): it is embedded in
+          # presigned URLs, and GitHub would mask a secret value to "***".
+          AWS_ACCESS_KEY_ID: ${{ vars.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          R2_ENDPOINT: https://673b6d22cf5cd200862a9c97dbe22ec6.r2.cloudflarestorage.com
+          R2_BUCKET: github-actions-artifacts
+          APK_PATH: ${{ steps.apk.outputs.path }}
+        run: |
+          set -euo pipefail
+          if [[ -z "${AWS_ACCESS_KEY_ID:-}" || -z "${AWS_SECRET_ACCESS_KEY:-}" ]]; then
+            echo "R2_ACCESS_KEY_ID (variable) / R2_SECRET_ACCESS_KEY (secret) are not configured." >&2
+            exit 1
+          fi
+
+          filename="$(basename "$APK_PATH")"
+          key="soul-browser/${{ github.run_id }}/${{ github.run_attempt }}/${filename}"
+          object_url="${R2_ENDPOINT}/${R2_BUCKET}/${key}"
+
+          echo "GitHub artifact upload failed; uploading to Cloudflare R2 as fallback..."
+          aws s3 cp "$APK_PATH" "s3://${R2_BUCKET}/${key}" --endpoint-url "$R2_ENDPOINT"
+          # Bucket is private; presign so the step summary link is downloadable.
+          download_url="$(aws s3 presign "s3://${R2_BUCKET}/${key}" --endpoint-url "$R2_ENDPOINT" --expires-in 604800)"
+
+          {
+            echo "## APK (R2 fallback)"
+            echo
+            echo "GitHub Actions artifact upload failed (often: Artifact storage quota has been hit)."
+            echo
+            echo "- Object: \`${object_url}\`"
+            echo "- Download (7-day signed URL): [${filename}](${download_url})"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+          echo "Uploaded to ${object_url}"
