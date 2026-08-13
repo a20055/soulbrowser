@@ -30,7 +30,7 @@
 
 # virtual methods
 .method public final run()V
-    .locals 9
+    .locals 10
 
     .line 1
     iget-object v0, p0, Lcom/mycompany/app/main/MainListAdapter$14;->c:Lcom/mycompany/app/main/MainListAdapter;
@@ -176,8 +176,20 @@
 
     .line 66
     .line 67
+    iget v8, v0, Lcom/mycompany/app/main/MainListAdapter;->e:I
+
+    const/16 v9, 0x12
+
+    if-ne v8, v9, :cond_hist_preload_fmt
+
+    const-string v8, "yyyy.MM.dd HH:mm:ss"
+
+    goto :goto_hist_preload_fmt
+
+    :cond_hist_preload_fmt
     const-string v8, "yyyy.MM.dd"
 
+    :goto_hist_preload_fmt
     .line 68
     .line 69
     invoke-static {v6, v7, v3, v8}, Lcom/mycompany/app/main/MainUtil;->y1(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;

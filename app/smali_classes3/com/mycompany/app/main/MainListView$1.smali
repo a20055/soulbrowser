@@ -1019,8 +1019,18 @@
 
     .line 342
     .line 343
+    const/16 v7, 0x12
+
+    if-ne v8, v7, :cond_hist_date_only
+
+    const-string v7, "yyyy.MM.dd HH:mm:ss"
+
+    goto :goto_date_pattern
+
+    :cond_hist_date_only
     const-string v7, "yyyy.MM.dd"
 
+    :goto_date_pattern
     .line 344
     .line 345
     invoke-static {v7}, Lcom/mycompany/app/main/MainUtil;->C0(Ljava/lang/String;)Ljava/lang/String;

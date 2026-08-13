@@ -179,7 +179,7 @@
 
     .line 33
     .line 34
-    const-string v2, "yyyy.MM.dd"
+    const-string v2, "yyyy.MM.dd HH:mm:ss"
 
     .line 35
     .line 36

@@ -169,7 +169,7 @@ public class ListBookHistory extends com.mycompany.app.list.ListTask {
                 childItem.m = childItem.m.toLowerCase(Locale.US);
             }
         } else if (i == 5) {
-            String y1 = MainUtil.y1(childItem.A, str, "yyyy.MM.dd");
+            String y1 = MainUtil.y1(childItem.A, str, "yyyy.MM.dd HH:mm:ss");
             childItem.l = y1;
             childItem.m = y1;
         }

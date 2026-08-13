@@ -210,7 +210,7 @@
 
     .line 37
     .line 38
-    const-string v4, "yyyy.MM.dd"
+    const-string v4, "yyyy.MM.dd HH:mm:ss"
 
     .line 39
     .line 40

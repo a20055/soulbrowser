@@ -5355,8 +5355,18 @@
     iget-object v5, v0, Lcom/mycompany/app/main/MainListAdapter;->A:Ljava/lang/String;
 
     .line 662
+    const/16 v7, 0x12
+
+    if-ne v9, v7, :cond_hist_fmt_only
+
+    const-string v7, "yyyy.MM.dd HH:mm:ss"
+
+    goto :goto_hist_fmt
+
+    :cond_hist_fmt_only
     const-string v7, "yyyy.MM.dd"
 
+    :goto_hist_fmt
     invoke-static {v10, v11, v5, v7}, Lcom/mycompany/app/main/MainUtil;->y1(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v5

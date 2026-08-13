@@ -2609,7 +2609,7 @@ public class MainListView {
                                 baseExpandableListAdapter.q = listTaskConfig.p;
                                 baseExpandableListAdapter.u = -1;
                                 baseExpandableListAdapter.s = listTaskConfig.u;
-                                baseExpandableListAdapter.A = MainUtil.C0("yyyy.MM.dd");
+                                baseExpandableListAdapter.A = MainUtil.C0(i12 == 18 ? "yyyy.MM.dd HH:mm:ss" : "yyyy.MM.dd");
                                 if (i12 != 24 && i12 != 31 && i12 != 42 && (list = baseExpandableListAdapter.i) != null && !list.isEmpty()) {
                                     baseExpandableListAdapter.C = true;
                                     MainApp.J(mainActivity, new Runnable() { // from class: com.mycompany.app.main.MainListAdapter.14
@@ -2629,7 +2629,7 @@ public class MainListView {
                                                                     if (mainListAdapter3.C) {
                                                                         long j = childItem4.A;
                                                                         if (j != -1) {
-                                                                            childItem4.F = MainUtil.y1(j, mainListAdapter3.A, "yyyy.MM.dd");
+                                                                            childItem4.F = MainUtil.y1(j, mainListAdapter3.A, mainListAdapter3.e == 18 ? "yyyy.MM.dd HH:mm:ss" : "yyyy.MM.dd");
                                                                         }
                                                                     } else {
                                                                         return;
