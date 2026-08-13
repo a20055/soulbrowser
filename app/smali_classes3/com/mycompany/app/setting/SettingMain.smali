@@ -2602,6 +2602,18 @@
 
     new-instance v0, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
 
+    sget v4, Lcom/github/kaki87/soulbrowser/R$string;->link_image_tab:I
+
+    const/4 v5, 0x0
+
+    const/16 v3, 0x14
+
+    invoke-direct/range {v0 .. v6}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(Landroid/content/Context;IIIILjava/lang/String;)V
+
+    invoke-virtual {v10, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    new-instance v0, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
+
     .line 1339
     .line 1340
     sget v4, Lcom/github/kaki87/soulbrowser/R$string;->screen_filter:I

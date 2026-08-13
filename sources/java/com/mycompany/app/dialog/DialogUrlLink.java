@@ -49,6 +49,7 @@ import com.mycompany.app.main.MainListLoader;
 import com.mycompany.app.main.MainUtil;
 import com.mycompany.app.pref.PrefSet;
 import com.mycompany.app.pref.PrefSync;
+import com.mycompany.app.pref.PrefWeb;
 import com.mycompany.app.pref.PrefZone;
 import com.mycompany.app.soulbrowser.R;
 import com.mycompany.app.view.GlideApp;
@@ -762,7 +763,14 @@ public class DialogUrlLink extends MyDialogBottom {
         this.i0 = str3;
         this.j0 = str4;
         this.u0 = urlLinkListener;
-        this.p0 = PrefZone.J;
+        int iLinkTab = PrefWeb.c0;
+        if (iLinkTab == 0) {
+            this.p0 = false;
+        } else if (iLinkTab == 1) {
+            this.p0 = true;
+        } else {
+            this.p0 = PrefZone.J;
+        }
         this.q0 = i2;
         if (i2 != 4 && i2 != 9) {
             this.w = MainApp.g1;

@@ -14,6 +14,10 @@
 
 .field public static final t2:[I
 
+.field public static final v2:[I
+
+.field public static final w2:[I
+
 
 # instance fields
 .field public X1:Z
@@ -53,6 +57,8 @@
 .field public o2:I
 
 .field public u2:Lcom/mycompany/app/dialog/DialogQuickColor;
+
+.field public x2:Lcom/mycompany/app/view/MyPopupMenu;
 
 
 # direct methods
@@ -158,6 +164,30 @@
 
     .line 48
     sput-object v0, Lcom/mycompany/app/setting/SettingDisplay;->t2:[I
+
+    const/4 v0, 0x0
+
+    const/4 v1, 0x1
+
+    const/4 v2, 0x2
+
+    filled-new-array {v0, v1, v2}, [I
+
+    move-result-object v0
+
+    sput-object v0, Lcom/mycompany/app/setting/SettingDisplay;->v2:[I
+
+    sget v0, Lcom/github/kaki87/soulbrowser/R$string;->link:I
+
+    sget v1, Lcom/github/kaki87/soulbrowser/R$string;->image:I
+
+    sget v2, Lcom/github/kaki87/soulbrowser/R$string;->last_active:I
+
+    filled-new-array {v0, v1, v2}, [I
+
+    move-result-object v0
+
+    sput-object v0, Lcom/mycompany/app/setting/SettingDisplay;->w2:[I
 
     .line 49
     .line 50
@@ -558,6 +588,21 @@
     move v4, v6
 
     :cond_8b
+    sget v7, Lcom/mycompany/app/pref/PrefWeb;->c0:I
+
+    const/4 v8, 0x2
+
+    if-eq v7, v8, :cond_8c
+
+    sput v8, Lcom/mycompany/app/pref/PrefWeb;->c0:I
+
+    const-string v4, "mLinkImageTab"
+
+    invoke-static {p0, v5, v4}, Lcom/mycompany/app/pref/PrefSet;->j(Landroid/content/Context;ILjava/lang/String;)V
+
+    move v4, v6
+
+    :cond_8c
     sget v5, Lcom/mycompany/app/pref/PrefEditor;->z:I
 
     .line 127
@@ -1426,13 +1471,33 @@
 
     sget v18, Lcom/mycompany/app/pref/PrefWeb;->b0:I
 
-    const/16 v19, 0x2
+    const/16 v19, 0x0
 
     const/16 v20, 0x0
 
     const/16 v16, 0x13
 
     invoke-direct/range {v15 .. v20}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIIILcom/mycompany/app/dialog/a;)V
+
+    invoke-virtual {v2, v15}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    new-instance v15, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
+
+    sget v17, Lcom/github/kaki87/soulbrowser/R$string;->link_image_tab:I
+
+    sget-object v3, Lcom/mycompany/app/setting/SettingDisplay;->w2:[I
+
+    sget v4, Lcom/mycompany/app/pref/PrefWeb;->c0:I
+
+    aget v18, v3, v4
+
+    const/16 v19, 0x0
+
+    const/16 v20, 0x2
+
+    const/16 v16, 0x14
+
+    invoke-direct/range {v15 .. v20}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIIII)V
 
     invoke-virtual {v2, v15}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
@@ -2146,7 +2211,7 @@
     move-result v0
 
     .line 8
-    if-eqz v0, :cond_7
+    if-eqz v0, :cond_done
 
     .line 9
     .line 10
@@ -2327,5 +2392,16 @@
     .line 98
     .line 99
     :cond_7
+    iget-object v0, p0, Lcom/mycompany/app/setting/SettingDisplay;->x2:Lcom/mycompany/app/view/MyPopupMenu;
+
+    if-eqz v0, :cond_done
+
+    iput-object v1, p0, Lcom/mycompany/app/main/MainActivity;->Z0:Lcom/mycompany/app/view/MyPopupWrap;
+
+    invoke-virtual {v0}, Lcom/mycompany/app/view/MyPopupMenu;->a()V
+
+    iput-object v1, p0, Lcom/mycompany/app/setting/SettingDisplay;->x2:Lcom/mycompany/app/view/MyPopupMenu;
+
+    :cond_done
     return-void
 .end method

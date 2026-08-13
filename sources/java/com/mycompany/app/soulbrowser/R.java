@@ -6295,6 +6295,7 @@ public final class R {
         public static int lang_delete = 0x7f12025e;
         public static int lang_res = 0x7f12025f;
         public static int large_list = 0x7f120260;
+        public static int last_active = 0x7f120594;
         public static int last_exit = 0x7f120261;
         public static int last_noti = 0x7f120262;
         public static int last_noti_info = 0x7f120263;
@@ -6309,6 +6310,7 @@ public final class R {
         public static int limit_info_2 = 0x7f12026c;
         public static int limit_info_3 = 0x7f12026d;
         public static int link = 0x7f12026e;
+        public static int link_image_tab = 0x7f120595;
         public static int link_app = 0x7f12026f;
         public static int link_block_page = 0x7f120270;
         public static int link_block_site = 0x7f120271;

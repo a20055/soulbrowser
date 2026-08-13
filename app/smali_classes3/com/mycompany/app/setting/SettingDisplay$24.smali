@@ -53,7 +53,7 @@
 
     sget v4, Lcom/mycompany/app/pref/PrefWeb;->b0:I
 
-    const/4 v5, 0x2
+    const/4 v5, 0x0
 
     const/4 v6, 0x0
 

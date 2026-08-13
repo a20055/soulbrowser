@@ -130,7 +130,7 @@
 
 # direct methods
 .method public constructor <init>(Lcom/mycompany/app/web/WebViewActivity;ILjava/lang/String;Ljava/lang/String;ZLjava/lang/String;Ljava/lang/String;ILcom/mycompany/app/dialog/DialogUrlLink$UrlLinkListener;)V
-    .locals 0
+    .locals 1
 
     .line 1
     invoke-direct {p0, p1, p2}, Lcom/mycompany/app/view/MyDialogBottom;-><init>(Landroid/content/Context;I)V
@@ -224,10 +224,27 @@
 
     .line 47
     .line 48
+    sget p3, Lcom/mycompany/app/pref/PrefWeb;->c0:I
+
+    if-eqz p3, :cond_link_tab_image
+
+    const/4 v0, 0x1
+
+    if-eq p3, v0, :cond_link_tab_fixed_image
+
     sget-boolean p3, Lcom/mycompany/app/pref/PrefZone;->J:Z
 
-    .line 49
-    .line 50
+    goto :cond_link_tab_set
+
+    :cond_link_tab_image
+    const/4 p3, 0x0
+
+    goto :cond_link_tab_set
+
+    :cond_link_tab_fixed_image
+    const/4 p3, 0x1
+
+    :cond_link_tab_set
     iput-boolean p3, p0, Lcom/mycompany/app/dialog/DialogUrlLink;->p0:Z
 
     .line 51

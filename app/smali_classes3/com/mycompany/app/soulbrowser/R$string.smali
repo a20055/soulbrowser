@@ -962,6 +962,8 @@
 
 .field public static large_list:I = 0x7f120260
 
+.field public static last_active:I = 0x7f120594
+
 .field public static last_exit:I = 0x7f120261
 
 .field public static last_noti:I = 0x7f120262
@@ -989,6 +991,8 @@
 .field public static limit_info_3:I = 0x7f12026d
 
 .field public static link:I = 0x7f12026e
+
+.field public static link_image_tab:I = 0x7f120595
 
 .field public static link_app:I = 0x7f12026f
 

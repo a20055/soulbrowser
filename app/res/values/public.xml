@@ -5282,6 +5282,8 @@
     <public type="string" name="folder_color" id="0x7f120590" />
     <public type="string" name="tab_homepage" id="0x7f120591" />
     <public type="string" name="tab_homepage_set" id="0x7f120593" />
+    <public type="string" name="last_active" id="0x7f120594" />
+    <public type="string" name="link_image_tab" id="0x7f120595" />
     <public type="string" name="web_stream" id="0x7f12056c" />
     <public type="string" name="web_title" id="0x7f12056d" />
     <public type="string" name="website0" id="0x7f12056e" />

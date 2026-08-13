@@ -60,6 +60,8 @@
 
 .field public static b0:I
 
+.field public static c0:I
+
 .field public static i:Ljava/lang/String;
 
 .field public static j:Z
@@ -795,6 +797,16 @@
     move-result p1
 
     sput p1, Lcom/mycompany/app/pref/PrefWeb;->b0:I
+
+    const-string p1, "mLinkImageTab"
+
+    const/4 v2, 0x2
+
+    invoke-virtual {p0, p1, v2}, Lcom/mycompany/app/pref/PrefCore;->f(Ljava/lang/String;I)I
+
+    move-result p1
+
+    sput p1, Lcom/mycompany/app/pref/PrefWeb;->c0:I
 
     .line 210
     .line 211

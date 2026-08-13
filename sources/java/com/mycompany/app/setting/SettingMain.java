@@ -288,6 +288,7 @@ public class SettingMain extends SettingActivity {
         arrayList11.add(new SettingListAdapter.SettingItem(context, 12, 9, R.string.header_color, 0, (String) null));
         arrayList11.add(new SettingListAdapter.SettingItem(context, 12, 10, R.string.dark_home, R.string.dark_home_info, (String) null));
         arrayList11.add(new SettingListAdapter.SettingItem(context, 12, 19, R.string.folder_color, 0, (String) null));
+        arrayList11.add(new SettingListAdapter.SettingItem(context, 12, 20, R.string.link_image_tab, 0, (String) null));
         arrayList11.add(new SettingListAdapter.SettingItem(context, 12, 12, R.string.screen_filter, 0, (String) null));
         arrayList11.add(new SettingListAdapter.SettingItem(context, 12, 13, R.string.filter_color, 0, (String) null));
         arrayList11.add(new SettingListAdapter.SettingItem(context, 12, 15, R.string.brightness, 0, (String) null));
