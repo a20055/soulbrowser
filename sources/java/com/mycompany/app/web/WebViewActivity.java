@@ -989,6 +989,8 @@ public class WebViewActivity extends MainActivity {
     public MyPopupMenu aA;
     /** Toggle + drag-reorder dialog for the tab-bar long-press menu. */
     public DialogSetPopup bA;
+    /** Toggle + drag-reorder dialog for the URL-bar long-press menu. */
+    public DialogSetPopup cA;
     public DialogSetDesk Y6;
     public DialogDownFont Y7;
     public boolean Y8;
@@ -12502,6 +12504,10 @@ public class WebViewActivity extends MainActivity {
     }
 
     public static void O0(WebViewActivity webViewActivity, int i) {
+        if (i == 100) {
+            U5edit(webViewActivity, null);
+            return;
+        }
         if (webViewActivity.I2 != null) {
             boolean z = false;
             switch (i) {
@@ -25165,6 +25171,73 @@ public class WebViewActivity extends MainActivity {
         });
     }
 
+    /** Builds the URL-bar long-press menu from order + bitmask prefs. */
+    public static ArrayList U5build(WebViewActivity webViewActivity) {
+        ArrayList arrayList = new ArrayList();
+        if (webViewActivity == null) {
+            return arrayList;
+        }
+        int[] labels = {R.string.copy_url, R.string.share_url, R.string.paste_url, R.string.open_copied_url, R.string.open_new_tab, R.string.open_with, R.string.delete_cookie, R.string.view_certi};
+        boolean allowCookie = false;
+        boolean allowCert = false;
+        WebNestView webNestView = webViewActivity.I2;
+        String url = null;
+        if (webNestView != null) {
+            url = webNestView.getUrl();
+            if (!TextUtils.isEmpty(url) && !"file:///android_asset/shortcut.html".equals(url) && !"about:blank".equals(url)) {
+                allowCookie = true;
+                if (Build.VERSION.SDK_INT >= 29 && url.startsWith("https://")) {
+                    allowCert = true;
+                }
+            }
+        }
+        boolean[] allow = {true, true, true, true, true, true, allowCookie, allowCert};
+        int mask = PrefWeb.f0;
+        for (int id : MainUtil.g3(3, false)) {
+            if (allow[id] && (mask & (1 << id)) != 0) {
+                if (id == 6) {
+                    arrayList.add(new MyPopupAdapter.PopMenuItem(6, webViewActivity.getString(R.string.delete_cookie) + " (" + MainUtil.G1(webViewActivity.B8) + ")"));
+                } else {
+                    arrayList.add(new MyPopupAdapter.PopMenuItem(id, labels[id]));
+                }
+            }
+        }
+        D1filter(arrayList);
+        return arrayList;
+    }
+
+    /** Opens DialogSetPopup (mode 3) to toggle/drag-reorder URL-bar long-press items. */
+    public static void U5edit(WebViewActivity webViewActivity, View view) {
+        if (webViewActivity == null || webViewActivity.cA != null) {
+            return;
+        }
+        webViewActivity.a5();
+        final DialogSetPopup dialogSetPopup = new DialogSetPopup(webViewActivity);
+        dialogSetPopup.a0 = webViewActivity;
+        dialogSetPopup.b0 = dialogSetPopup.getContext();
+        dialogSetPopup.c0 = new DialogSetFull.DialogApplyListener() { // from class: com.mycompany.app.web.WebViewActivity.902
+            @Override // com.mycompany.app.dialog.DialogSetFull.DialogApplyListener
+            public final void a() {
+            }
+        };
+        dialogSetPopup.d0 = 3;
+        dialogSetPopup.l0 = PrefWeb.f0;
+        dialogSetPopup.m0 = PrefWeb.g0;
+        dialogSetPopup.n0 = dialogSetPopup.C(false);
+        dialogSetPopup.G();
+        webViewActivity.cA = dialogSetPopup;
+        dialogSetPopup.setOnDismissListener(new DialogInterface.OnDismissListener() { // from class: com.mycompany.app.web.WebViewActivity.903
+            @Override // android.content.DialogInterface.OnDismissListener
+            public final void onDismiss(DialogInterface dialogInterface) {
+                WebViewActivity webViewActivity2 = WebViewActivity.this;
+                if (webViewActivity2.cA != null) {
+                    webViewActivity2.cA.dismiss();
+                    webViewActivity2.cA = null;
+                }
+            }
+        });
+    }
+
     /** Tab homepage: navigate when set; first click or long-press confirms set. */
     public static void D1home(WebViewActivity webViewActivity, int i, boolean z) {
         TabHomepage.a(webViewActivity, i, z);
@@ -26711,6 +26784,10 @@ public class WebViewActivity extends MainActivity {
     }
 
     public final void a5() {
+        if (this.cA != null) {
+            this.cA.dismiss();
+            this.cA = null;
+        }
         if (this.U5 != null) {
             this.Z0 = null;
             W7();
@@ -28779,23 +28856,7 @@ public class WebViewActivity extends MainActivity {
                             if (webViewActivity.U5 == null) {
                                 webViewActivity.a5();
                                 webViewActivity.N8 = null;
-                                ArrayList arrayList = new ArrayList();
-                                arrayList.add(new MyPopupAdapter.PopMenuItem(0, R.string.copy_url));
-                                arrayList.add(new MyPopupAdapter.PopMenuItem(1, R.string.share_url));
-                                arrayList.add(new MyPopupAdapter.PopMenuItem(2, R.string.paste_url));
-                                arrayList.add(new MyPopupAdapter.PopMenuItem(3, R.string.open_copied_url));
-                                arrayList.add(new MyPopupAdapter.PopMenuItem(4, R.string.open_new_tab));
-                                arrayList.add(new MyPopupAdapter.PopMenuItem(5, R.string.open_with));
-                                WebNestView webNestView7 = webViewActivity.I2;
-                                if (webNestView7 != null) {
-                                    String url3 = webNestView7.getUrl();
-                                    if (!TextUtils.isEmpty(url3) && !"file:///android_asset/shortcut.html".equals(url3) && !"about:blank".equals(url3)) {
-                                        arrayList.add(new MyPopupAdapter.PopMenuItem(6, webViewActivity.getString(R.string.delete_cookie) + " (" + MainUtil.G1(webViewActivity.B8) + ")"));
-                                        if (Build.VERSION.SDK_INT >= 29 && url3.startsWith("https://")) {
-                                            arrayList.add(new MyPopupAdapter.PopMenuItem(7, R.string.view_certi));
-                                        }
-                                    }
-                                }
+                                ArrayList arrayList = U5build(webViewActivity);
                                 MyPopupMenu myPopupMenu = new MyPopupMenu(webViewActivity, webViewActivity.e2, view3, arrayList, MainUtil.k5(webViewActivity.U1), new MyPopupMenu.MyPopupListener() { // from class: com.mycompany.app.web.WebViewActivity.305
                                     @Override // com.mycompany.app.view.MyPopupMenu.MyPopupListener
                                     public final void a() {
@@ -28805,6 +28866,10 @@ public class WebViewActivity extends MainActivity {
 
                                     @Override // com.mycompany.app.view.MyPopupMenu.MyPopupListener
                                     public final boolean b(View view4, int i7) {
+                                        if (i7 == 100) {
+                                            U5edit(WebViewActivity.this, view4);
+                                            return true;
+                                        }
                                         WebViewActivity.O0(WebViewActivity.this, i7);
                                         return true;
                                     }

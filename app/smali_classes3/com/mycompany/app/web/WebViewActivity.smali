@@ -1169,6 +1169,8 @@
 
 .field public bA:Lcom/mycompany/app/dialog/DialogSetPopup;
 
+.field public cA:Lcom/mycompany/app/dialog/DialogSetPopup;
+
 .field public Y6:Lcom/mycompany/app/dialog/DialogSetDesk;
 
 .field public Y7:Lcom/mycompany/app/dialog/DialogDownFont;
@@ -4229,6 +4231,284 @@
     new-instance v1, Lcom/mycompany/app/web/WebViewActivity$901;
 
     invoke-direct {v1, p0}, Lcom/mycompany/app/web/WebViewActivity$901;-><init>(Lcom/mycompany/app/web/WebViewActivity;)V
+
+    invoke-virtual {v0, v1}, Lcom/mycompany/app/view/MyDialogBottom;->setOnDismissListener(Landroid/content/DialogInterface$OnDismissListener;)V
+
+    :cond_ret
+    return-void
+.end method
+
+.method public static U5build(Lcom/mycompany/app/web/WebViewActivity;)Ljava/util/ArrayList;
+    .locals 12
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    if-nez p0, :cond_ok
+
+    return-object v0
+
+    :cond_ok
+    sget v1, Lnet/kaki87/soul2/R$string;->copy_url:I
+
+    sget v2, Lnet/kaki87/soul2/R$string;->share_url:I
+
+    sget v3, Lnet/kaki87/soul2/R$string;->paste_url:I
+
+    sget v4, Lnet/kaki87/soul2/R$string;->open_copied_url:I
+
+    sget v5, Lnet/kaki87/soul2/R$string;->open_new_tab:I
+
+    sget v6, Lnet/kaki87/soul2/R$string;->open_with:I
+
+    sget v7, Lnet/kaki87/soul2/R$string;->delete_cookie:I
+
+    sget v8, Lnet/kaki87/soul2/R$string;->view_certi:I
+
+    filled-new-array/range {v1 .. v8}, [I
+
+    move-result-object v1
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    iget-object v4, p0, Lcom/mycompany/app/web/WebViewActivity;->I2:Lcom/mycompany/app/web/WebNestView;
+
+    if-eqz v4, :cond_allow
+
+    invoke-virtual {v4}, Lcom/mycompany/app/web/WebNestView;->getUrl()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v4}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_allow
+
+    const-string v5, "file:///android_asset/shortcut.html"
+
+    invoke-virtual {v5, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_allow
+
+    const-string v5, "about:blank"
+
+    invoke-virtual {v5, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_allow
+
+    const/4 v2, 0x1
+
+    sget v5, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v6, 0x1d
+
+    if-lt v5, v6, :cond_allow
+
+    const-string v5, "https://"
+
+    invoke-virtual {v4, v5}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_allow
+
+    const/4 v3, 0x1
+
+    :cond_allow
+    const/16 v4, 0x8
+
+    new-array v5, v4, [Z
+
+    const/4 v6, 0x1
+
+    const/4 v7, 0x0
+
+    aput-boolean v6, v5, v7
+
+    aput-boolean v6, v5, v6
+
+    const/4 v8, 0x2
+
+    aput-boolean v6, v5, v8
+
+    const/4 v8, 0x3
+
+    aput-boolean v6, v5, v8
+
+    const/4 v8, 0x4
+
+    aput-boolean v6, v5, v8
+
+    const/4 v8, 0x5
+
+    aput-boolean v6, v5, v8
+
+    const/4 v8, 0x6
+
+    aput-boolean v2, v5, v8
+
+    const/4 v2, 0x7
+
+    aput-boolean v3, v5, v2
+
+    sget v2, Lcom/mycompany/app/pref/PrefWeb;->f0:I
+
+    const/4 v3, 0x3
+
+    invoke-static {v3, v7}, Lcom/mycompany/app/main/MainUtil;->g3(IZ)[I
+
+    move-result-object v3
+
+    move v8, v7
+
+    :goto_items
+    if-ge v8, v4, :cond_done
+
+    aget v9, v3, v8
+
+    aget-boolean v10, v5, v9
+
+    if-eqz v10, :cond_next
+
+    const/4 v10, 0x1
+
+    shl-int/2addr v10, v9
+
+    and-int/2addr v10, v2
+
+    if-eqz v10, :cond_next
+
+    const/4 v10, 0x6
+
+    if-ne v9, v10, :cond_label
+
+    new-instance v10, Ljava/lang/StringBuilder;
+
+    invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
+
+    sget v11, Lnet/kaki87/soul2/R$string;->delete_cookie:I
+
+    invoke-virtual {p0, v11}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v11
+
+    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v11, " ("
+
+    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v11, p0, Lcom/mycompany/app/web/WebViewActivity;->B8:Ljava/lang/String;
+
+    invoke-static {v11}, Lcom/mycompany/app/main/MainUtil;->G1(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v11
+
+    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v11, ")"
+
+    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    new-instance v11, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;
+
+    invoke-virtual {v10}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v10
+
+    invoke-direct {v11, v9, v10}, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;-><init>(ILjava/lang/String;)V
+
+    invoke-virtual {v0, v11}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :cond_next
+
+    :cond_label
+    new-instance v10, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;
+
+    aget v11, v1, v9
+
+    invoke-direct {v10, v9, v11}, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;-><init>(II)V
+
+    invoke-virtual {v0, v10}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    :cond_next
+    add-int/lit8 v8, v8, 0x1
+
+    goto :goto_items
+
+    :cond_done
+    invoke-static {v0}, Lcom/mycompany/app/web/WebViewActivity;->D1filter(Ljava/util/ArrayList;)V
+
+    return-object v0
+.end method
+
+.method public static U5edit(Lcom/mycompany/app/web/WebViewActivity;Landroid/view/View;)V
+    .locals 3
+
+    if-eqz p0, :cond_ret
+
+    iget-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->cA:Lcom/mycompany/app/dialog/DialogSetPopup;
+
+    if-eqz v0, :cond_build
+
+    return-void
+
+    :cond_build
+    invoke-virtual {p0}, Lcom/mycompany/app/web/WebViewActivity;->a5()V
+
+    new-instance v0, Lcom/mycompany/app/dialog/DialogSetPopup;
+
+    new-instance v1, Lcom/mycompany/app/web/WebViewActivity$902;
+
+    invoke-direct {v1, p0}, Lcom/mycompany/app/web/WebViewActivity$902;-><init>(Lcom/mycompany/app/web/WebViewActivity;)V
+
+    invoke-direct {v0, p0}, Lcom/mycompany/app/view/MyDialogBottom;-><init>(Landroid/content/Context;)V
+
+    iput-object p0, v0, Lcom/mycompany/app/dialog/DialogSetPopup;->a0:Lcom/mycompany/app/web/WebViewActivity;
+
+    invoke-virtual {v0}, Landroid/app/Dialog;->getContext()Landroid/content/Context;
+
+    move-result-object v2
+
+    iput-object v2, v0, Lcom/mycompany/app/dialog/DialogSetPopup;->b0:Landroid/content/Context;
+
+    iput-object v1, v0, Lcom/mycompany/app/dialog/DialogSetPopup;->c0:Lcom/mycompany/app/dialog/DialogSetFull$DialogApplyListener;
+
+    const/4 v1, 0x3
+
+    iput v1, v0, Lcom/mycompany/app/dialog/DialogSetPopup;->d0:I
+
+    sget v1, Lcom/mycompany/app/pref/PrefWeb;->f0:I
+
+    iput v1, v0, Lcom/mycompany/app/dialog/DialogSetPopup;->l0:I
+
+    sget-object v1, Lcom/mycompany/app/pref/PrefWeb;->g0:Ljava/lang/String;
+
+    iput-object v1, v0, Lcom/mycompany/app/dialog/DialogSetPopup;->m0:Ljava/lang/String;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Lcom/mycompany/app/dialog/DialogSetPopup;->C(Z)Ljava/util/ArrayList;
+
+    move-result-object v1
+
+    iput-object v1, v0, Lcom/mycompany/app/dialog/DialogSetPopup;->n0:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Lcom/mycompany/app/dialog/DialogSetPopup;->G()V
+
+    iput-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->cA:Lcom/mycompany/app/dialog/DialogSetPopup;
+
+    new-instance v1, Lcom/mycompany/app/web/WebViewActivity$903;
+
+    invoke-direct {v1, p0}, Lcom/mycompany/app/web/WebViewActivity$903;-><init>(Lcom/mycompany/app/web/WebViewActivity;)V
 
     invoke-virtual {v0, v1}, Lcom/mycompany/app/view/MyDialogBottom;->setOnDismissListener(Landroid/content/DialogInterface$OnDismissListener;)V
 
@@ -7971,6 +8251,17 @@
 .method public static O0(Lcom/mycompany/app/web/WebViewActivity;I)V
     .locals 5
 
+    const/16 v0, 0x64
+
+    if-ne p1, v0, :cond_o0_body
+
+    const/4 v0, 0x0
+
+    invoke-static {p0, v0}, Lcom/mycompany/app/web/WebViewActivity;->U5edit(Lcom/mycompany/app/web/WebViewActivity;Landroid/view/View;)V
+
+    return-void
+
+    :cond_o0_body
     .line 1
     iget-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->I2:Lcom/mycompany/app/web/WebNestView;
 
@@ -61369,6 +61660,17 @@
 .method public final a5()V
     .locals 2
 
+    iget-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->cA:Lcom/mycompany/app/dialog/DialogSetPopup;
+
+    if-eqz v0, :cond_ca
+
+    invoke-virtual {v0}, Lcom/mycompany/app/dialog/DialogSetPopup;->dismiss()V
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->cA:Lcom/mycompany/app/dialog/DialogSetPopup;
+
+    :cond_ca
     .line 1
     iget-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->U5:Lcom/mycompany/app/view/MyPopupMenu;
 

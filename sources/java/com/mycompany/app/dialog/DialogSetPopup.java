@@ -34,6 +34,12 @@ public class DialogSetPopup extends MyDialogBottom {
     public static final int[] r0 = {R.drawable.outline_library_add_black_24, R.drawable.outline_cancel_black_24, R.drawable.outline_close_black_24, R.drawable.outline_add_box_black_24, R.drawable.outline_library_add_black_24, R.drawable.outline_flip_to_back_black_24, R.drawable.outline_link_black_24, R.drawable.outline_share_black_24, R.drawable.outline_open_with_black_24, R.drawable.outline_close_black_24, R.drawable.outline_home_black_24};
     /** Tab-bar long-press menu dark icons, indexed by item id (0-10). */
     public static final int[] s0 = {R.drawable.outline_library_add_dark_24, R.drawable.outline_cancel_dark_24, R.drawable.outline_close_dark_24, R.drawable.outline_add_box_dark_24, R.drawable.outline_library_add_dark_24, R.drawable.outline_flip_to_back_dark_24, R.drawable.outline_link_dark_24, R.drawable.outline_share_dark_24, R.drawable.outline_open_with_dark_24, R.drawable.outline_close_dark_24, R.drawable.outline_home_dark_24};
+    /** URL-bar long-press menu item labels, indexed by item id (0-7). */
+    public static final int[] t0 = {R.string.copy_url, R.string.share_url, R.string.paste_url, R.string.open_copied_url, R.string.open_new_tab, R.string.open_with, R.string.delete_cookie, R.string.view_certi};
+    /** URL-bar long-press menu light icons, indexed by item id (0-7). */
+    public static final int[] u0 = {R.drawable.outline_link_black_24, R.drawable.outline_share_black_24, R.drawable.outline_content_paste_black_24, R.drawable.outline_open_in_new_black_24, R.drawable.outline_add_box_black_24, R.drawable.outline_open_with_black_24, R.drawable.outline_vpn_key_black_24, R.drawable.outline_security_black_24};
+    /** URL-bar long-press menu dark icons, indexed by item id (0-7). */
+    public static final int[] v0 = {R.drawable.outline_link_dark_24, R.drawable.outline_share_dark_24, R.drawable.outline_content_paste_dark_24, R.drawable.outline_open_in_new_dark_24, R.drawable.outline_add_box_dark_24, R.drawable.outline_open_with_dark_24, R.drawable.outline_vpn_key_dark_24, R.drawable.outline_security_dark_24};
     public WebViewActivity a0;
     public Context b0;
     public DialogSetFull.DialogApplyListener c0;
@@ -53,7 +59,7 @@ public class DialogSetPopup extends MyDialogBottom {
         int i2;
         if (dialogSetPopup.d0 == 0) {
             i2 = o0[i];
-        } else if (dialogSetPopup.d0 == 2) {
+        } else if (dialogSetPopup.d0 >= 2) {
             i2 = 1 << i;
         } else {
             i2 = p0[i];
@@ -106,6 +112,12 @@ public class DialogSetPopup extends MyDialogBottom {
                 int i10 = g3[i9];
                 boolean z4 = (this.l0 & (1 << i10)) != 0;
                 arrayList.add(new MainDragAdapter.MainDragItem(i10, MainApp.K1 ? s0[i10] : r0[i10], q0[i10], z4));
+            }
+        } else if (i4 == 3) {
+            for (int i9 = 0; i9 < 8; i9++) {
+                int i10 = g3[i9];
+                boolean z4 = (this.l0 & (1 << i10)) != 0;
+                arrayList.add(new MainDragAdapter.MainDragItem(i10, MainApp.K1 ? v0[i10] : u0[i10], t0[i10], z4));
             }
         } else {
             for (int i9 = 0; i9 < 12; i9++) {
@@ -179,6 +191,28 @@ public class DialogSetPopup extends MyDialogBottom {
                 DialogSetFull.DialogApplyListener dialogApplyListener3 = this.c0;
                 if (dialogApplyListener3 != null) {
                     dialogApplyListener3.a();
+                }
+            }
+        } else if (this.d0 == 3) {
+            if (PrefWeb.f0 != this.l0 || !MainUtil.q5(PrefWeb.g0, this.m0)) {
+                PrefWeb.f0 = this.l0;
+                String str4 = this.m0;
+                PrefWeb.g0 = str4;
+                if (str4 == null) {
+                    PrefWeb.g0 = RequestConfiguration.MAX_AD_CONTENT_RATING_UNSPECIFIED;
+                }
+                PrefWeb r4 = PrefWeb.r(this.b0, false);
+                if (z) {
+                    r4.n(PrefWeb.f0, "mUrlBarMenu");
+                    r4.p("mUrlBarOrder", PrefWeb.g0);
+                } else {
+                    r4.q("mUrlBarMenu");
+                    r4.q("mUrlBarOrder");
+                }
+                r4.a();
+                DialogSetFull.DialogApplyListener dialogApplyListener4 = this.c0;
+                if (dialogApplyListener4 != null) {
+                    dialogApplyListener4.a();
                 }
             }
         } else if (PrefZone.f0 != this.l0 || !MainUtil.q5(PrefZone.h0, this.m0)) {

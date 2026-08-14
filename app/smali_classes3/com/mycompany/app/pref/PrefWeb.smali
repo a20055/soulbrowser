@@ -66,6 +66,10 @@
 
 .field public static e0:Ljava/lang/String;
 
+.field public static f0:I
+
+.field public static g0:Ljava/lang/String;
+
 .field public static i:Ljava/lang/String;
 
 .field public static j:Z
@@ -831,6 +835,26 @@
     move-result-object p1
 
     sput-object p1, Lcom/mycompany/app/pref/PrefWeb;->e0:Ljava/lang/String;
+
+    const-string p1, "mUrlBarMenu"
+
+    const/16 v2, 0xff
+
+    invoke-virtual {p0, p1, v2}, Lcom/mycompany/app/pref/PrefCore;->f(Ljava/lang/String;I)I
+
+    move-result p1
+
+    sput p1, Lcom/mycompany/app/pref/PrefWeb;->f0:I
+
+    const-string p1, "mUrlBarOrder"
+
+    const-string v2, ""
+
+    invoke-virtual {p0, p1, v2}, Lcom/mycompany/app/pref/PrefCore;->h(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    sput-object p1, Lcom/mycompany/app/pref/PrefWeb;->g0:Ljava/lang/String;
 
     .line 210
     .line 211

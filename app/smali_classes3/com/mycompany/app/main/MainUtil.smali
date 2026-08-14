@@ -42055,6 +42055,78 @@
 .method public static g3(IZ)[I
     .locals 4
 
+    const/4 v0, 0x3
+
+    if-ne p0, v0, :cond_m3_else
+
+    const/16 v0, 0x8
+
+    new-array v1, v0, [I
+
+    if-eqz p1, :cond_m3_check
+
+    goto :goto_m3_default
+
+    :cond_m3_check
+    sget-object v2, Lcom/mycompany/app/pref/PrefWeb;->g0:Ljava/lang/String;
+
+    invoke-static {v2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-nez v3, :goto_m3_default
+
+    const-string v3, "/"
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v2
+
+    array-length v3, v2
+
+    if-ne v3, v0, :cond_m3_invalid
+
+    const/4 v3, 0x0
+
+    :goto_m3_parse
+    if-ge v3, v0, :cond_m3_ret
+
+    aget-object p0, v2, v3
+
+    invoke-static {p0}, Lcom/mycompany/app/main/MainUtil;->G6(Ljava/lang/String;)I
+
+    move-result p0
+
+    aput p0, v1, v3
+
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_m3_parse
+
+    :cond_m3_invalid
+    const-string v2, ""
+
+    sput-object v2, Lcom/mycompany/app/pref/PrefWeb;->g0:Ljava/lang/String;
+
+    :goto_m3_default
+    fill-array-data v1, :array_m3_default
+
+    :cond_m3_ret
+    return-object v1
+
+    :array_m3_default
+    .array-data 4
+        0x0
+        0x1
+        0x2
+        0x3
+        0x4
+        0x5
+        0x6
+        0x7
+    .end array-data
+
+    :cond_m3_else
     const/4 v0, 0x2
 
     if-ne p0, v0, :cond_m2_else

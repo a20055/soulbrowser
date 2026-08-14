@@ -8046,6 +8046,21 @@ public class MainUtil {
     public static int[] g3(int i, boolean z) {
         String str;
         String[] strArr;
+        if (i == 3) {
+            int[] iArr = new int[8];
+            if (!z) {
+                String str2 = PrefWeb.g0;
+                String[] split = TextUtils.isEmpty(str2) ? null : str2.split("/");
+                if (split != null && split.length == 8) {
+                    for (int i2 = 0; i2 < 8; i2++) {
+                        iArr[i2] = G6(split[i2]);
+                    }
+                    return iArr;
+                }
+                PrefWeb.g0 = RequestConfiguration.MAX_AD_CONTENT_RATING_UNSPECIFIED;
+            }
+            return new int[]{0, 1, 2, 3, 4, 5, 6, 7};
+        }
         if (i == 2) {
             int[] iArr = new int[11];
             if (!z) {

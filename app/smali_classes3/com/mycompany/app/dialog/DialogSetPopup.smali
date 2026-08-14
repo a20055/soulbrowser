@@ -14,6 +14,12 @@
 
 .field public static final s0:[I
 
+.field public static final t0:[I
+
+.field public static final u0:[I
+
+.field public static final v0:[I
+
 
 # instance fields
 .field public a0:Lcom/mycompany/app/web/WebViewActivity;
@@ -162,6 +168,72 @@
 
     sput-object v11, Lcom/mycompany/app/dialog/DialogSetPopup;->s0:[I
 
+    sget v0, Lnet/kaki87/soul2/R$string;->copy_url:I
+
+    sget v1, Lnet/kaki87/soul2/R$string;->share_url:I
+
+    sget v2, Lnet/kaki87/soul2/R$string;->paste_url:I
+
+    sget v3, Lnet/kaki87/soul2/R$string;->open_copied_url:I
+
+    sget v4, Lnet/kaki87/soul2/R$string;->open_new_tab:I
+
+    sget v5, Lnet/kaki87/soul2/R$string;->open_with:I
+
+    sget v6, Lnet/kaki87/soul2/R$string;->delete_cookie:I
+
+    sget v7, Lnet/kaki87/soul2/R$string;->view_certi:I
+
+    filled-new-array/range {v0 .. v7}, [I
+
+    move-result-object v11
+
+    sput-object v11, Lcom/mycompany/app/dialog/DialogSetPopup;->t0:[I
+
+    sget v0, Lnet/kaki87/soul2/R$drawable;->outline_link_black_24:I
+
+    sget v1, Lnet/kaki87/soul2/R$drawable;->outline_share_black_24:I
+
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_content_paste_black_24:I
+
+    sget v3, Lnet/kaki87/soul2/R$drawable;->outline_open_in_new_black_24:I
+
+    sget v4, Lnet/kaki87/soul2/R$drawable;->outline_add_box_black_24:I
+
+    sget v5, Lnet/kaki87/soul2/R$drawable;->outline_open_with_black_24:I
+
+    sget v6, Lnet/kaki87/soul2/R$drawable;->outline_vpn_key_black_24:I
+
+    sget v7, Lnet/kaki87/soul2/R$drawable;->outline_security_black_24:I
+
+    filled-new-array/range {v0 .. v7}, [I
+
+    move-result-object v11
+
+    sput-object v11, Lcom/mycompany/app/dialog/DialogSetPopup;->u0:[I
+
+    sget v0, Lnet/kaki87/soul2/R$drawable;->outline_link_dark_24:I
+
+    sget v1, Lnet/kaki87/soul2/R$drawable;->outline_share_dark_24:I
+
+    sget v2, Lnet/kaki87/soul2/R$drawable;->outline_content_paste_dark_24:I
+
+    sget v3, Lnet/kaki87/soul2/R$drawable;->outline_open_in_new_dark_24:I
+
+    sget v4, Lnet/kaki87/soul2/R$drawable;->outline_add_box_dark_24:I
+
+    sget v5, Lnet/kaki87/soul2/R$drawable;->outline_open_with_dark_24:I
+
+    sget v6, Lnet/kaki87/soul2/R$drawable;->outline_vpn_key_dark_24:I
+
+    sget v7, Lnet/kaki87/soul2/R$drawable;->outline_security_dark_24:I
+
+    filled-new-array/range {v0 .. v7}, [I
+
+    move-result-object v11
+
+    sput-object v11, Lcom/mycompany/app/dialog/DialogSetPopup;->v0:[I
+
     .line 16
     .line 17
     return-void
@@ -227,7 +299,7 @@
     :cond_check2
     const/4 v1, 0x2
 
-    if-ne v0, v1, :cond_p0
+    if-lt v0, v1, :cond_p0
 
     const/4 v1, 0x1
 
@@ -486,7 +558,7 @@
     :cond_check_tab
     const/4 v5, 0x2
 
-    if-ne v0, v5, :cond_4
+    if-ne v0, v5, :cond_check_url
 
     const/16 v4, 0xb
 
@@ -542,6 +614,66 @@
     add-int/lit8 v0, v0, 0x1
 
     goto :goto_tab
+
+    :cond_check_url
+    const/4 v5, 0x3
+
+    if-ne v0, v5, :cond_4
+
+    const/16 v4, 0x8
+
+    move v0, v3
+
+    :goto_url
+    if-ge v0, v4, :cond_7
+
+    aget v5, p1, v0
+
+    iget v6, p0, Lcom/mycompany/app/dialog/DialogSetPopup;->l0:I
+
+    const/4 v7, 0x1
+
+    shl-int v7, v7, v5
+
+    and-int/2addr v6, v7
+
+    if-eqz v6, :cond_url_off
+
+    move v6, v2
+
+    goto :goto_url_state
+
+    :cond_url_off
+    move v6, v3
+
+    :goto_url_state
+    sget-boolean v7, Lcom/mycompany/app/main/MainApp;->K1:Z
+
+    if-eqz v7, :cond_url_light
+
+    sget-object v7, Lcom/mycompany/app/dialog/DialogSetPopup;->v0:[I
+
+    goto :goto_url_icon
+
+    :cond_url_light
+    sget-object v7, Lcom/mycompany/app/dialog/DialogSetPopup;->u0:[I
+
+    :goto_url_icon
+    aget v7, v7, v5
+
+    sget-object v8, Lcom/mycompany/app/dialog/DialogSetPopup;->t0:[I
+
+    aget v8, v8, v5
+
+    new-instance v9, Lcom/mycompany/app/main/MainDragAdapter$MainDragItem;
+
+    invoke-direct {v9, v5, v7, v8, v6}, Lcom/mycompany/app/main/MainDragAdapter$MainDragItem;-><init>(IIIZ)V
+
+    invoke-virtual {v1, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_url
 
     :cond_4
     move v0, v3
@@ -834,7 +966,7 @@
     :cond_check_tab_e
     const/4 v3, 0x2
 
-    if-ne v0, v3, :cond_3
+    if-ne v0, v3, :cond_check_url_e
 
     sget v0, Lcom/mycompany/app/pref/PrefWeb;->a0:I
 
@@ -894,6 +1026,79 @@
     invoke-virtual {v0, v1}, Lcom/mycompany/app/pref/PrefCore;->q(Ljava/lang/String;)V
 
     :goto_tab_e
+    invoke-virtual {v0}, Lcom/mycompany/app/pref/PrefCore;->a()V
+
+    iget-object v0, p0, Lcom/mycompany/app/dialog/DialogSetPopup;->c0:Lcom/mycompany/app/dialog/DialogSetFull$DialogApplyListener;
+
+    if-eqz v0, :cond_7
+
+    invoke-interface {v0}, Lcom/mycompany/app/dialog/DialogSetFull$DialogApplyListener;->a()V
+
+    goto :goto_2
+
+    :cond_check_url_e
+    const/4 v3, 0x3
+
+    if-ne v0, v3, :cond_3
+
+    sget v0, Lcom/mycompany/app/pref/PrefWeb;->f0:I
+
+    iget v3, p0, Lcom/mycompany/app/dialog/DialogSetPopup;->l0:I
+
+    if-ne v0, v3, :cond_url_changed
+
+    sget-object v0, Lcom/mycompany/app/pref/PrefWeb;->g0:Ljava/lang/String;
+
+    iget-object v3, p0, Lcom/mycompany/app/dialog/DialogSetPopup;->m0:Ljava/lang/String;
+
+    invoke-static {v0, v3}, Lcom/mycompany/app/main/MainUtil;->q5(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_7
+
+    :cond_url_changed
+    iget v0, p0, Lcom/mycompany/app/dialog/DialogSetPopup;->l0:I
+
+    sput v0, Lcom/mycompany/app/pref/PrefWeb;->f0:I
+
+    iget-object v0, p0, Lcom/mycompany/app/dialog/DialogSetPopup;->m0:Ljava/lang/String;
+
+    sput-object v0, Lcom/mycompany/app/pref/PrefWeb;->g0:Ljava/lang/String;
+
+    if-nez v0, :cond_url_notnull
+
+    sput-object v2, Lcom/mycompany/app/pref/PrefWeb;->g0:Ljava/lang/String;
+
+    :cond_url_notnull
+    iget-object v0, p0, Lcom/mycompany/app/dialog/DialogSetPopup;->b0:Landroid/content/Context;
+
+    invoke-static {v0, v1}, Lcom/mycompany/app/pref/PrefWeb;->r(Landroid/content/Context;Z)Lcom/mycompany/app/pref/PrefWeb;
+
+    move-result-object v0
+
+    const-string v1, "mUrlBarOrder"
+
+    const-string v2, "mUrlBarMenu"
+
+    if-eqz p1, :cond_url_noapply
+
+    sget v3, Lcom/mycompany/app/pref/PrefWeb;->f0:I
+
+    invoke-virtual {v0, v3, v2}, Lcom/mycompany/app/pref/PrefCore;->n(ILjava/lang/String;)V
+
+    sget-object v2, Lcom/mycompany/app/pref/PrefWeb;->g0:Ljava/lang/String;
+
+    invoke-virtual {v0, v1, v2}, Lcom/mycompany/app/pref/PrefCore;->p(Ljava/lang/String;Ljava/lang/String;)V
+
+    goto :goto_url_e
+
+    :cond_url_noapply
+    invoke-virtual {v0, v2}, Lcom/mycompany/app/pref/PrefCore;->q(Ljava/lang/String;)V
+
+    invoke-virtual {v0, v1}, Lcom/mycompany/app/pref/PrefCore;->q(Ljava/lang/String;)V
+
+    :goto_url_e
     invoke-virtual {v0}, Lcom/mycompany/app/pref/PrefCore;->a()V
 
     iget-object v0, p0, Lcom/mycompany/app/dialog/DialogSetPopup;->c0:Lcom/mycompany/app/dialog/DialogSetFull$DialogApplyListener;

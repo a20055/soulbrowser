@@ -64,13 +64,22 @@
 
     const/4 v1, 0x2
 
-    if-ne v3, v1, :cond_tab_default
+    if-ne v3, v1, :cond_not_tab
 
     const/16 v3, 0x7ff
 
     goto :goto_pick_default
 
-    :cond_tab_default
+    :cond_not_tab
+    const/4 v1, 0x3
+
+    if-ne v3, v1, :cond_link_img
+
+    const/16 v3, 0xff
+
+    goto :goto_pick_default
+
+    :cond_link_img
     const/16 v3, 0x1ffe
 
     :goto_pick_default

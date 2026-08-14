@@ -44,6 +44,10 @@ public class PrefWeb extends PrefCore {
     public static int d0;
     /** Slash-separated tab-bar long-press menu order (ids 0-10). Default: "" (natural order). */
     public static String e0;
+    /** Bitmask of enabled URL-bar long-press menu items (ids 0–7). Default: all on. */
+    public static int f0;
+    /** Slash-separated URL-bar long-press menu order (ids 0-7). Default: "" (natural order). */
+    public static String g0;
     public static String i;
     public static boolean j;
     public static String k;
@@ -134,6 +138,8 @@ public class PrefWeb extends PrefCore {
         c0 = r2.f("mLinkImageTab", 2);
         d0 = r2.f("mPreviewUrlBar", 0);
         e0 = r2.h("mTabBarOrder", RequestConfiguration.MAX_AD_CONTENT_RATING_UNSPECIFIED);
+        f0 = r2.f("mUrlBarMenu", 0xff);
+        g0 = r2.h("mUrlBarOrder", RequestConfiguration.MAX_AD_CONTENT_RATING_UNSPECIFIED);
         F = r2.f("mCookieType", 0);
         G = r2.f("mThirdType", 0);
         H = r2.d("mEnableJs", true);

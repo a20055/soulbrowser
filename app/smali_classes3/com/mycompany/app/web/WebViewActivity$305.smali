@@ -50,8 +50,21 @@
 .end method
 
 .method public final b(Landroid/view/View;I)Z
-    .locals 0
+    .locals 2
 
+    const/16 v0, 0x64
+
+    if-ne p2, v0, :cond_o0
+
+    iget-object v0, p0, Lcom/mycompany/app/web/WebViewActivity$305;->a:Lcom/mycompany/app/web/WebViewActivity;
+
+    invoke-static {v0, p1}, Lcom/mycompany/app/web/WebViewActivity;->U5edit(Lcom/mycompany/app/web/WebViewActivity;Landroid/view/View;)V
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_o0
     .line 1
     iget-object p1, p0, Lcom/mycompany/app/web/WebViewActivity$305;->a:Lcom/mycompany/app/web/WebViewActivity;
 
