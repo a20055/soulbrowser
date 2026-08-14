@@ -1044,7 +1044,7 @@
     :cond_21
     if-ltz v11, :cond_1f
 
-    const/16 v4, 0x4a
+    const/16 v4, 0x4b
 
     if-ge v11, v4, :cond_1f
 

@@ -328,7 +328,7 @@
 
     .line 26
     .line 27
-    const/16 v3, 0x4a
+    const/16 v3, 0x4b
 
     .line 28
     .line 29

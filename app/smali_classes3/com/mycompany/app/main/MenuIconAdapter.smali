@@ -1466,7 +1466,7 @@
 
     .line 10
     .line 11
-    const/16 v0, 0x4a
+    const/16 v0, 0x4b
 
     .line 12
     .line 13
@@ -3210,7 +3210,7 @@
 
     .line 7
     .line 8
-    const/16 p2, 0x4a
+    const/16 p2, 0x4b
 
     .line 9
     .line 10
@@ -3411,7 +3411,7 @@
 
     .line 10
     .line 11
-    const/16 v2, 0x4a
+    const/16 v2, 0x4b
 
     .line 12
     .line 13

@@ -5326,6 +5326,7 @@
     <public type="string" name="zoom_icon" id="0x7f12058c" />
     <public type="string" name="zoom_size" id="0x7f12058d" />
     <public type="string" name="zoom_title" id="0x7f12058e" />
+    <public type="string" name="dev_tools" id="0x7f12059d" />
     <public type="style" name="ActivityAnimation" id="0x7f130000" />
     <public type="style" name="AlertDialog.AppCompat" id="0x7f130001" />
     <public type="style" name="AlertDialog.AppCompat.Light" id="0x7f130002" />

@@ -1417,4 +1417,5 @@ Please try again later."</string>
     <string name="zoom_icon">Zoom in button</string>
     <string name="zoom_size">Enlarged size</string>
     <string name="zoom_title">Magnification</string>
+    <string name="dev_tools">DevTools</string>
 </resources>

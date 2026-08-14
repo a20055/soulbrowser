@@ -36063,7 +36063,7 @@
 
     .line 17
     .line 18
-    const/16 v3, 0x4a
+    const/16 v3, 0x4b
 
     .line 19
     .line 20
@@ -43594,7 +43594,7 @@
 
     .line 51
     .line 52
-    const/16 v7, 0x4a
+    const/16 v7, 0x4b
 
     .line 53
     .line 54
@@ -70473,7 +70473,7 @@
 
     .line 2440
     .line 2441
-    const/16 v0, 0x4a
+    const/16 v0, 0x4b
 
     .line 2442
     .line 2443

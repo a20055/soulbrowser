@@ -494,6 +494,8 @@
 
 .field public static desk_mode:I = 0x7f12015f
 
+.field public static dev_tools:I = 0x7f12059d
+
 .field public static desk_one:I = 0x7f120160
 
 .field public static detail_setting:I = 0x7f120161

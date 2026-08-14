@@ -5564,9 +5564,15 @@
     return-void
 
     .line 2732
-    nop
+    :pswitch_4a
+    invoke-static {v1}, Lcom/mycompany/app/web/DevToolsHelper;->loadEruda(Lcom/mycompany/app/web/WebViewActivity;)V
+
+    return-void
 
     .line 2733
+    nop
+
+    .line 2734
     :pswitch_data_0
     .packed-switch 0x1
         :pswitch_48
@@ -5642,5 +5648,6 @@
         :pswitch_3
         :pswitch_2
         :pswitch_1
+        :pswitch_4a
     .end packed-switch
 .end method

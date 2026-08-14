@@ -34,7 +34,7 @@
 
     .line 2
     .line 3
-    const/16 v0, 0x4a
+    const/16 v0, 0x4b
 
     .line 4
     .line 5

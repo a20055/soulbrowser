@@ -137,7 +137,7 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 224
+    .locals 225
 
     .line 1
     sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
@@ -1211,12 +1211,18 @@
     move v9, v1
 
     .line 528
-    filled-new-array/range {v4 .. v77}, [I
+    move/from16 v224, v78
+
+    sget v78, Lnet/kaki87/soul2/R$string;->dev_tools:I
+
+    filled-new-array/range {v4 .. v78}, [I
 
     .line 529
     .line 530
     .line 531
     move-result-object v0
+
+    move/from16 v78, v224
 
     .line 532
     sput-object v0, Lcom/mycompany/app/main/MainConst;->x:[I
@@ -1463,12 +1469,18 @@
 
     .line 653
     .line 654
-    filled-new-array/range {v77 .. v150}, [I
+    move/from16 v224, v151
+
+    sget v151, Lnet/kaki87/soul2/R$drawable;->outline_build_black_24:I
+
+    filled-new-array/range {v77 .. v151}, [I
 
     .line 655
     .line 656
     .line 657
     move-result-object v0
+
+    move/from16 v151, v224
 
     .line 658
     move/from16 v1, v111
@@ -1723,7 +1735,9 @@
 
     .line 783
     .line 784
-    filled-new-array/range {v150 .. v223}, [I
+    sget v224, Lnet/kaki87/soul2/R$drawable;->outline_build_dark_24:I
+
+    filled-new-array/range {v150 .. v224}, [I
 
     .line 785
     .line 786

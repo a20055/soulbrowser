@@ -1597,7 +1597,7 @@
 
     .line 641
     .line 642
-    const/16 v5, 0x4a
+    const/16 v5, 0x4b
 
     .line 643
     .line 644
