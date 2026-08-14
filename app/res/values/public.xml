@@ -4008,8 +4008,8 @@
     <public type="string" name="bug_tracker" id="0x7f12059a" />
     <public type="string" name="source_code" id="0x7f12059b" />
     <public type="string" name="soul2_info_text" id="0x7f12059c" />
-    <public type="string" name="reload_saved_tabs" id="0x7f12059d" />
-    <public type="string" name="reload_saved_tabs_info" id="0x7f12059e" />
+    <public type="string" name="reload_saved_tabs" id="0x7f12059e" />
+    <public type="string" name="reload_saved_tabs_info" id="0x7f12059f" />
     <public type="string" name="appbar_scrolling_view_behavior" id="0x7f12005c" />
     <public type="string" name="apply" id="0x7f12005d" />
     <public type="string" name="apply_pass_equal" id="0x7f12005e" />

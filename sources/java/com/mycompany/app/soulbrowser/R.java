@@ -6578,8 +6578,8 @@ public final class R {
         public static int reduce_info = 0x7f120418;
         public static int reduced_size = 0x7f120419;
         public static int refresh = 0x7f12041a;
-        public static int reload_saved_tabs = 0x7f12059d;
-        public static int reload_saved_tabs_info = 0x7f12059e;
+        public static int reload_saved_tabs = 0x7f12059e;
+        public static int reload_saved_tabs_info = 0x7f12059f;
         public static int registered = 0x7f12041b;
         public static int reinput = 0x7f12041c;
         public static int remove_ads = 0x7f12041d;
