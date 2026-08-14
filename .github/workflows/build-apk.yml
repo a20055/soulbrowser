@@ -183,6 +183,8 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
 
           echo "Uploaded to ${object_url}"
+          # Also print to logs so agents can fetch without opening the Actions UI.
+          echo "R2_DOWNLOAD_URL=${download_url}"
 
       - name: Analyze APK with Exodus Privacy
         # cursor/b2c729ca is the rollout branch for this job; remove it after merge to main.
