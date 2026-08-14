@@ -1635,4 +1635,43 @@ public class WebTabAdapter extends RecyclerView.Adapter<WebTabHolder> {
             });
         }
     }
+
+    public final String selectedUrls() {
+        StringBuilder sb = new StringBuilder();
+        List list = this.k;
+        if (list != null && !list.isEmpty()) {
+            for (WebTabItem webTabItem : list) {
+                if (webTabItem != null && webTabItem.f19519a == 0 && webTabItem.m) {
+                    List children = webTabItem.q;
+                    if (children != null && !children.isEmpty()) {
+                        for (WebTabItem child : (List<WebTabItem>) children) {
+                            if (child != null) {
+                                appendUrl(sb, child.j);
+                            }
+                        }
+                    } else {
+                        appendUrl(sb, webTabItem.j);
+                    }
+                }
+            }
+        }
+        return sb.toString();
+    }
+
+    public final void copySelectedUrls(android.content.Context context) {
+        if (context == null) {
+            return;
+        }
+        MainUtil.s(R.string.copied_clipboard, context, "Copied URL", selectedUrls());
+    }
+
+    private static void appendUrl(StringBuilder sb, String url) {
+        if (TextUtils.isEmpty(url)) {
+            return;
+        }
+        if (sb.length() > 0) {
+            sb.append('\n');
+        }
+        sb.append(url);
+    }
 }

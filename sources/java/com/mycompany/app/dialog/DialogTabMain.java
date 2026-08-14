@@ -2755,6 +2755,11 @@ public class DialogTabMain extends DialogCast {
                         i2 = -328966;
                     }
                     appCompatTextView2.setTextColor(i2);
+                    MyLineText copyUrl = this.f0;
+                    if (copyUrl != null) {
+                        copyUrl.setEnabled(true);
+                        copyUrl.setTextColor(i2);
+                    }
                     return;
                 }
                 this.g0.setEnabled(false);
@@ -2763,6 +2768,11 @@ public class DialogTabMain extends DialogCast {
                     i = -8355712;
                 }
                 appCompatTextView3.setTextColor(i);
+                MyLineText copyUrl2 = this.f0;
+                if (copyUrl2 != null) {
+                    copyUrl2.setEnabled(false);
+                    copyUrl2.setTextColor(i);
+                }
                 return;
             }
             if (x.J() > 0) {
@@ -2797,7 +2807,7 @@ public class DialogTabMain extends DialogCast {
             }
             M();
             if (z) {
-                this.f0.setVisibility(8);
+                this.f0.setText(R.string.copy_url);
                 this.g0.setText(R.string.delete);
                 AppCompatTextView appCompatTextView = this.S;
                 if (appCompatTextView != null) {
@@ -2831,6 +2841,13 @@ public class DialogTabMain extends DialogCast {
                 return;
             }
             this.f0.setVisibility(0);
+            if (this.L) {
+                this.f0.setText(R.string.secret_tab);
+            } else {
+                this.f0.setText(R.string.new_url);
+            }
+            this.f0.setEnabled(true);
+            this.f0.setTextColor(MainApp.K1 ? -328966 : -14784824);
             this.g0.setText(R.string.delete_all);
             LinearLayout linearLayout2 = this.U;
             if (linearLayout2 != null) {

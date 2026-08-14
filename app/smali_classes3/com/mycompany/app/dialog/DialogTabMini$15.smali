@@ -35,8 +35,25 @@
     .line 1
     iget-object p1, p0, Lcom/mycompany/app/dialog/DialogTabMini$15;->c:Lcom/mycompany/app/dialog/DialogTabMini;
 
-    .line 2
-    .line 3
+    iget-boolean v0, p1, Lcom/mycompany/app/dialog/DialogTabMini;->h0:Z
+
+    invoke-virtual {p1, v0}, Lcom/mycompany/app/dialog/DialogTabMini;->G(Z)Lcom/mycompany/app/web/WebTabAdapter;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_copy_skip
+
+    iget-boolean v1, v0, Lcom/mycompany/app/web/WebTabAdapter;->u:Z
+
+    if-eqz v1, :cond_copy_skip
+
+    iget-object p1, p1, Lcom/mycompany/app/dialog/DialogTabMini;->b0:Landroid/content/Context;
+
+    invoke-virtual {v0, p1}, Lcom/mycompany/app/web/WebTabAdapter;->copySelectedUrls(Landroid/content/Context;)V
+
+    return-void
+
+    :cond_copy_skip
     iget-object v0, p1, Lcom/mycompany/app/dialog/DialogTabMini;->c0:Lcom/mycompany/app/dialog/DialogTabMain$ListTabListener;
 
     .line 4

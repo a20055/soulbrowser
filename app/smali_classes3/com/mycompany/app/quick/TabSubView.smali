@@ -150,6 +150,10 @@
 
 .field public z:Landroidx/appcompat/widget/AppCompatTextView;
 
+.field public copyUrl:Landroidx/appcompat/widget/AppCompatTextView;
+
+.field public copyBar:Landroid/widget/LinearLayout;
+
 
 # direct methods
 .method public constructor <init>(Lcom/mycompany/app/web/WebViewActivity;)V
@@ -928,6 +932,14 @@
     .line 123
     .line 124
     invoke-virtual {p1, v2}, Landroid/view/View;->setVisibility(I)V
+
+    iget-object p1, p0, Lcom/mycompany/app/quick/TabSubView;->copyBar:Landroid/widget/LinearLayout;
+
+    if-eqz p1, :cond_copy_show
+
+    invoke-virtual {p1, v2}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_copy_show
 
     .line 125
     .line 126
@@ -2624,44 +2636,91 @@
     .line 259
     invoke-virtual {v7, v1}, Landroid/widget/TextView;->setText(I)V
 
-    .line 260
-    .line 261
-    .line 262
-    const/16 v1, 0x8
+    iget-object v1, v0, Lcom/mycompany/app/quick/TabSubView;->f:Landroid/content/Context;
 
-    .line 263
-    .line 264
-    invoke-virtual {v7, v1}, Landroid/view/View;->setVisibility(I)V
+    new-instance v9, Landroid/widget/LinearLayout;
 
-    .line 265
-    .line 266
-    .line 267
-    new-instance v1, Landroid/widget/FrameLayout$LayoutParams;
+    invoke-direct {v9, v1}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
 
-    .line 268
-    .line 269
-    sget v9, Lcom/mycompany/app/main/MainApp;->g1:I
+    const/4 v10, 0x0
 
-    .line 270
-    .line 271
+    invoke-virtual {v9, v10}, Landroid/widget/LinearLayout;->setOrientation(I)V
+
+    invoke-virtual {v9, v10}, Landroid/widget/LinearLayout;->setBaselineAligned(Z)V
+
+    const/16 v10, 0x8
+
+    invoke-virtual {v9, v10}, Landroid/view/View;->setVisibility(I)V
+
+    iput-object v9, v0, Lcom/mycompany/app/quick/TabSubView;->copyBar:Landroid/widget/LinearLayout;
+
+    new-instance v10, Landroidx/appcompat/widget/AppCompatTextView;
+
+    const/4 v9, 0x0
+
+    invoke-direct {v10, v1, v9}, Landroidx/appcompat/widget/AppCompatTextView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+
+    const/16 v9, 0x11
+
+    invoke-virtual {v10, v9}, Landroid/widget/TextView;->setGravity(I)V
+
+    invoke-virtual {v10, v4, v11}, Landroidx/appcompat/widget/AppCompatTextView;->setTextSize(IF)V
+
+    sget v9, Lnet/kaki87/soul2/R$string;->copy_url:I
+
+    invoke-virtual {v10, v9}, Landroid/widget/TextView;->setText(I)V
+
+    iput-object v10, v0, Lcom/mycompany/app/quick/TabSubView;->copyUrl:Landroidx/appcompat/widget/AppCompatTextView;
+
+    new-instance v9, Landroid/widget/LinearLayout$LayoutParams;
+
+    const/4 v1, 0x0
+
     const/4 v10, -0x1
 
-    .line 272
+    invoke-direct {v9, v1, v10}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
+
+    const/high16 v1, 0x3f800000    # 1.0f
+
+    iput v1, v9, Landroid/widget/LinearLayout$LayoutParams;->weight:F
+
+    iget-object v1, v0, Lcom/mycompany/app/quick/TabSubView;->copyBar:Landroid/widget/LinearLayout;
+
+    iget-object v10, v0, Lcom/mycompany/app/quick/TabSubView;->copyUrl:Landroidx/appcompat/widget/AppCompatTextView;
+
+    invoke-virtual {v1, v10, v9}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    new-instance v9, Landroid/widget/LinearLayout$LayoutParams;
+
+    const/4 v1, 0x0
+
+    const/4 v10, -0x1
+
+    invoke-direct {v9, v1, v10}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
+
+    const/high16 v1, 0x3f800000    # 1.0f
+
+    iput v1, v9, Landroid/widget/LinearLayout$LayoutParams;->weight:F
+
+    iget-object v1, v0, Lcom/mycompany/app/quick/TabSubView;->copyBar:Landroid/widget/LinearLayout;
+
+    invoke-virtual {v1, v7, v9}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    new-instance v1, Landroid/widget/FrameLayout$LayoutParams;
+
+    sget v9, Lcom/mycompany/app/main/MainApp;->g1:I
+
+    const/4 v10, -0x1
+
     invoke-direct {v1, v10, v9}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
 
-    .line 273
-    .line 274
-    .line 275
     const v9, 0x800053
 
-    .line 276
-    .line 277
-    .line 278
     iput v9, v1, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
 
-    .line 279
-    .line 280
-    invoke-virtual {v0, v7, v1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+    iget-object v9, v0, Lcom/mycompany/app/quick/TabSubView;->copyBar:Landroid/widget/LinearLayout;
+
+    invoke-virtual {v0, v9, v1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 281
     .line 282
@@ -2799,6 +2858,14 @@
     .line 352
     invoke-virtual {v1, v2}, Landroidx/appcompat/widget/AppCompatTextView;->setBackgroundResource(I)V
 
+    iget-object v1, v0, Lcom/mycompany/app/quick/TabSubView;->copyUrl:Landroidx/appcompat/widget/AppCompatTextView;
+
+    if-eqz v1, :cond_copy_dark
+
+    invoke-virtual {v1, v2}, Landroidx/appcompat/widget/AppCompatTextView;->setBackgroundResource(I)V
+
+    :cond_copy_dark
+
     .line 353
     .line 354
     .line 355
@@ -2914,6 +2981,14 @@
     .line 414
     .line 415
     invoke-virtual {v1, v5}, Landroidx/appcompat/widget/AppCompatTextView;->setBackgroundResource(I)V
+
+    iget-object v1, v0, Lcom/mycompany/app/quick/TabSubView;->copyUrl:Landroidx/appcompat/widget/AppCompatTextView;
+
+    if-eqz v1, :cond_copy_light
+
+    invoke-virtual {v1, v5}, Landroidx/appcompat/widget/AppCompatTextView;->setBackgroundResource(I)V
+
+    :cond_copy_light
 
     .line 416
     .line 417
@@ -3175,6 +3250,18 @@
     :goto_2
     invoke-virtual {v1, v2}, Landroid/widget/TextView;->setTextColor(I)V
 
+    iget-object v1, v0, Lcom/mycompany/app/quick/TabSubView;->copyUrl:Landroidx/appcompat/widget/AppCompatTextView;
+
+    if-eqz v1, :cond_copy_init
+
+    const/4 v3, 0x0
+
+    invoke-virtual {v1, v3}, Landroid/widget/TextView;->setEnabled(Z)V
+
+    invoke-virtual {v1, v2}, Landroid/widget/TextView;->setTextColor(I)V
+
+    :cond_copy_init
+
     .line 551
     .line 552
     .line 553
@@ -3193,9 +3280,17 @@
     .line 560
     invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    .line 561
-    .line 562
-    .line 563
+    iget-object v1, v0, Lcom/mycompany/app/quick/TabSubView;->copyUrl:Landroidx/appcompat/widget/AppCompatTextView;
+
+    if-eqz v1, :cond_copy_click
+
+    new-instance v2, Lcom/mycompany/app/quick/TabSubView$25;
+
+    invoke-direct {v2, v0}, Lcom/mycompany/app/quick/TabSubView$25;-><init>(Lcom/mycompany/app/quick/TabSubView;)V
+
+    invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    :cond_copy_click
     new-instance v1, Landroid/view/GestureDetector;
 
     .line 564
@@ -3407,6 +3502,10 @@
     .line 89
     iput-object v1, p0, Lcom/mycompany/app/quick/TabSubView;->z:Landroidx/appcompat/widget/AppCompatTextView;
 
+    iput-object v1, p0, Lcom/mycompany/app/quick/TabSubView;->copyUrl:Landroidx/appcompat/widget/AppCompatTextView;
+
+    iput-object v1, p0, Lcom/mycompany/app/quick/TabSubView;->copyBar:Landroid/widget/LinearLayout;
+
     .line 90
     .line 91
     iput-object v1, p0, Lcom/mycompany/app/quick/TabSubView;->E:Lcom/mycompany/app/view/MyManagerGrid;
@@ -3577,9 +3676,8 @@
     :cond_2
     invoke-virtual {v0, v5}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 48
-    .line 49
-    .line 50
+    invoke-direct {p0, v7, v5}, Lcom/mycompany/app/quick/TabSubView;->syncCopyUrl(ZI)V
+
     return-void
 
     .line 51
@@ -3611,9 +3709,8 @@
     :cond_4
     invoke-virtual {v0, v2}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 64
-    .line 65
-    .line 66
+    invoke-direct {p0, v4, v2}, Lcom/mycompany/app/quick/TabSubView;->syncCopyUrl(ZI)V
+
     return-void
 
     .line 67
@@ -3657,9 +3754,8 @@
     :cond_6
     invoke-virtual {v0, v5}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 86
-    .line 87
-    .line 88
+    invoke-direct {p0, v7, v5}, Lcom/mycompany/app/quick/TabSubView;->syncCopyUrl(ZI)V
+
     return-void
 
     .line 89
@@ -3691,9 +3787,23 @@
     :cond_8
     invoke-virtual {v0, v2}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 102
-    .line 103
-    .line 104
+    invoke-direct {p0, v4, v2}, Lcom/mycompany/app/quick/TabSubView;->syncCopyUrl(ZI)V
+
+    return-void
+.end method
+
+.method private syncCopyUrl(ZI)V
+    .locals 1
+
+    iget-object v0, p0, Lcom/mycompany/app/quick/TabSubView;->copyUrl:Landroidx/appcompat/widget/AppCompatTextView;
+
+    if-eqz v0, :cond_end
+
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setEnabled(Z)V
+
+    invoke-virtual {v0, p2}, Landroid/widget/TextView;->setTextColor(I)V
+
+    :cond_end
     return-void
 .end method
 

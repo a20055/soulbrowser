@@ -3837,9 +3837,19 @@
     :cond_b
     invoke-virtual {v0, v6}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 146
-    .line 147
-    .line 148
+    iget-object v0, p0, Lcom/mycompany/app/dialog/DialogTabMini;->A0:Lcom/mycompany/app/view/MyLineText;
+
+    if-eqz v0, :cond_b_done
+
+    const/4 v1, 0x1
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setEnabled(Z)V
+
+    iget-object v0, p0, Lcom/mycompany/app/dialog/DialogTabMini;->A0:Lcom/mycompany/app/view/MyLineText;
+
+    invoke-virtual {v0, v6}, Landroid/widget/TextView;->setTextColor(I)V
+
+    :cond_b_done
     return-void
 
     .line 149
@@ -3871,9 +3881,17 @@
     :cond_d
     invoke-virtual {v0, v3}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 162
-    .line 163
-    .line 164
+    iget-object v0, p0, Lcom/mycompany/app/dialog/DialogTabMini;->A0:Lcom/mycompany/app/view/MyLineText;
+
+    if-eqz v0, :cond_d_done
+
+    invoke-virtual {v0, v2}, Landroid/widget/TextView;->setEnabled(Z)V
+
+    iget-object v0, p0, Lcom/mycompany/app/dialog/DialogTabMini;->A0:Lcom/mycompany/app/view/MyLineText;
+
+    invoke-virtual {v0, v3}, Landroid/widget/TextView;->setTextColor(I)V
+
+    :cond_d_done
     return-void
 
     .line 165
@@ -4058,7 +4076,9 @@
 
     .line 47
     .line 48
-    invoke-virtual {p2, v1}, Landroid/view/View;->setVisibility(I)V
+    sget v2, Lnet/kaki87/soul2/R$string;->copy_url:I
+
+    invoke-virtual {p2, v2}, Landroid/widget/TextView;->setText(I)V
 
     .line 49
     .line 50
@@ -4246,6 +4266,8 @@
     .line 141
     .line 142
     invoke-virtual {p2, p3}, Landroid/view/View;->setVisibility(I)V
+
+    invoke-virtual {p0}, Lcom/mycompany/app/dialog/DialogTabMini;->W()V
 
     .line 143
     .line 144

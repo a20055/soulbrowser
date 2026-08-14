@@ -75,6 +75,14 @@
     .line 15
     invoke-virtual {v1, v2}, Landroid/view/View;->setVisibility(I)V
 
+    iget-object v1, v0, Lcom/mycompany/app/quick/TabSubView;->copyBar:Landroid/widget/LinearLayout;
+
+    if-eqz v1, :cond_copy_hide
+
+    invoke-virtual {v1, v2}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_copy_hide
+
     .line 16
     .line 17
     .line 18

@@ -3676,6 +3676,11 @@ public class DialogTabMini extends MyDialogBottom {
                         i2 = -328966;
                     }
                     appCompatTextView2.setTextColor(i2);
+                    MyLineText copyUrl = this.A0;
+                    if (copyUrl != null) {
+                        copyUrl.setEnabled(true);
+                        copyUrl.setTextColor(i2);
+                    }
                     return;
                 }
                 this.B0.setEnabled(false);
@@ -3684,6 +3689,11 @@ public class DialogTabMini extends MyDialogBottom {
                     i = -8355712;
                 }
                 appCompatTextView3.setTextColor(i);
+                MyLineText copyUrl2 = this.A0;
+                if (copyUrl2 != null) {
+                    copyUrl2.setEnabled(false);
+                    copyUrl2.setTextColor(i);
+                }
                 return;
             }
             if (G.J() > 0) {
@@ -3718,7 +3728,7 @@ public class DialogTabMini extends MyDialogBottom {
             }
             Z();
             if (z) {
-                this.A0.setVisibility(8);
+                this.A0.setText(R.string.copy_url);
                 this.B0.setText(R.string.delete);
                 AppCompatTextView appCompatTextView = this.m0;
                 if (appCompatTextView != null) {
@@ -3752,6 +3762,7 @@ public class DialogTabMini extends MyDialogBottom {
                 return;
             }
             this.A0.setVisibility(0);
+            W();
             this.B0.setText(R.string.delete_all);
             LinearLayout linearLayout2 = this.o0;
             if (linearLayout2 != null) {
