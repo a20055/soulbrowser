@@ -33,7 +33,7 @@ but also extensively tested, both in emulator automatically and on a real phone 
 
 ### Privacy
 
-All tracking, advertising and in-app purchase services were removed, as per this summarized diff between [the official app's Exodus Privacy report](./exodus_privacy_report_v1.4.85-485.txt) & [the modded one's](./exodus_privacy_report_v2.0.0-2000000.txt) :
+All tracking, advertising and in-app purchase services were removed, as per this summarized diff between [the official app's Exodus Privacy report](./exodus_privacy_report_v1.4.85-485.txt) & [the modded one's](./exodus_privacy_report_v2_latest.txt) :
 
 ```diff
 --- v1.4.85
@@ -190,7 +190,9 @@ The rebuilt APK is a standalone install (split APK metadata removed from the man
 
 ## CI
 
-GitHub Actions workflow [`.github/workflows/build-apk.yml`](.github/workflows/build-apk.yml) builds and uploads APK artifacts on every push. Release signing uses repository secrets (never committed):
+GitHub Actions workflow [`.github/workflows/build-apk.yml`](.github/workflows/build-apk.yml) builds and uploads APK artifacts on every push. On `main`, the same workflow also runs [εxodus standalone](https://github.com/Exodus-Privacy/exodus-standalone) against the signed APK and commits `exodus_privacy_report_v2_latest.txt`. Report-only commits include `[skip ci]` and are ignored by path filters so they do not rebuild the APK or re-run the analysis.
+
+Release signing uses repository secrets (never committed):
 
 | Secret                   | Purpose                                         |
 |--------------------------|-------------------------------------------------|

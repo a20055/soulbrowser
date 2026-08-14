@@ -4,15 +4,23 @@ on:
   push:
     branches:
       - '**'
+    # Report-only commits from the Exodus job must not rebuild the APK.
+    paths-ignore:
+      - 'exodus_privacy_report_v2_latest.txt'
   workflow_dispatch:
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Set app version
         run: |
@@ -154,3 +162,67 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
 
           echo "Uploaded to ${object_url}"
+
+      - name: Analyze APK with Exodus Privacy
+        # cursor/b2c729ca is the rollout branch for this job; remove it after merge to main.
+        if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/cursor/b2c729ca'
+        env:
+          APK_PATH: ${{ steps.apk.outputs.path }}
+        run: |
+          set -euo pipefail
+          apk_name="$(basename "$APK_PATH")"
+
+          docker run --rm --pull always \
+            -v "${GITHUB_WORKSPACE}/dist:/app:ro" \
+            exodusprivacy/exodus-standalone \
+            "/app/${apk_name}" \
+            > exodus_privacy_report_v2_latest.txt
+
+          if [[ ! -s exodus_privacy_report_v2_latest.txt ]]; then
+            echo "Exodus Privacy report is empty." >&2
+            exit 1
+          fi
+
+          python3 - <<'PY'
+          from pathlib import Path
+
+          path = Path("exodus_privacy_report_v2_latest.txt")
+          raw = path.read_text()
+          lines = raw.splitlines()
+          out = []
+          i = 0
+          while i < len(lines):
+              line = lines[i]
+              if line.startswith("- App permissions:"):
+                  out.append(line)
+                  i += 1
+                  perms = []
+                  while i < len(lines) and lines[i].startswith("    - "):
+                      perms.append(lines[i])
+                      i += 1
+                  out.extend(sorted(perms))
+                  continue
+              out.append(line)
+              i += 1
+          ending = "\n" if raw.endswith("\n") else ""
+          path.write_text("\n".join(out) + ending)
+          PY
+          cat exodus_privacy_report_v2_latest.txt
+
+      - name: Commit Exodus Privacy report
+        if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/cursor/b2c729ca'
+        run: |
+          set -euo pipefail
+          report_file="exodus_privacy_report_v2_latest.txt"
+          cp "$report_file" /tmp/exodus_privacy_report_v2_latest.txt
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git fetch origin "${GITHUB_REF_NAME}"
+          git reset --hard "origin/${GITHUB_REF_NAME}"
+          cp /tmp/exodus_privacy_report_v2_latest.txt "$report_file"
+
+          git add "$report_file"
+          git commit -m "[skip ci] Update Exodus Privacy report."
+          git push origin "HEAD:${GITHUB_REF_NAME}"
