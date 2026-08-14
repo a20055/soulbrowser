@@ -154,5 +154,9 @@
 
     .line 61
     .line 62
+    invoke-virtual {v0}, Landroid/app/Activity;->recreate()V
+
+    .line 63
+    .line 64
     return-void
 .end method

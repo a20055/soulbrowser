@@ -18,6 +18,13 @@ decompiled/
 # Generated bundled OCR (scripts/prepare-bundled-ocr.sh)
 bundled-ocr/
 
+# UI translations downloaded at build time by scripts/sync-i18n.py
+app/res/.i18n-sync
+app/res/values-??/
+app/res/values-???/
+app/res/values-??-r*/
+app/res/values-???-r*/
+
 # IDE
 .idea/
 *.iml

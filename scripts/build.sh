@@ -134,6 +134,7 @@ echo "Extracting Information text from README.md..."
 python3 "${ROOT_DIR}/scripts/prepare-info-string.py"
 
 echo "Preparing resources..."
+python3 "${ROOT_DIR}/scripts/sync-i18n.py"
 "${ROOT_DIR}/scripts/merge-split-resources.sh"
 python3 "${ROOT_DIR}/scripts/sync-public-xml.py"
 

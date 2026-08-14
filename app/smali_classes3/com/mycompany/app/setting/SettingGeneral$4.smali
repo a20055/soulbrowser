@@ -225,7 +225,7 @@
     .line 89
     .line 90
     .line 91
-    const-string v2, "https://github.com/SoulBrowser/SoulBrowser/tree/master/Language"
+    const-string v2, "https://github.com/KaKi87/soul-browser-i18n/tree/master/Language"
 
     .line 92
     .line 93

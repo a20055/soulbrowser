@@ -245,7 +245,7 @@ public class SettingGeneral extends SettingActivity {
                                                         dialogWebView.dismiss();
                                                         settingGeneral3.Y1 = null;
                                                     }
-                                                    DialogWebView dialogWebView2 = new DialogWebView(settingGeneral3, "https://github.com/SoulBrowser/SoulBrowser/tree/master/Language", "https://github.com/SoulBrowser/SoulBrowser/tree/master/Language", false, 2, new DialogWebView.DialogWebListener() { // from class: com.mycompany.app.setting.SettingGeneral.7
+                                                    DialogWebView dialogWebView2 = new DialogWebView(settingGeneral3, "https://github.com/KaKi87/soul-browser-i18n/tree/master/Language", "https://github.com/KaKi87/soul-browser-i18n/tree/master/Language", false, 2, new DialogWebView.DialogWebListener() { // from class: com.mycompany.app.setting.SettingGeneral.7
                                                         @Override // com.mycompany.app.dialog.DialogWebView.DialogWebListener
                                                         public final void a(int i6, String str, String str2) {
                                                             SettingGeneral settingGeneral4 = SettingGeneral.this;
@@ -356,6 +356,7 @@ public class SettingGeneral extends SettingActivity {
                                                                         AppCompatDelegate.z(LocaleListCompat.b(sb.toString()));
                                                                     }
                                                                     SettingGeneral.this.b2 = false;
+                                                                    SettingGeneral.this.recreate();
                                                                 }
                                                             });
                                                             return true;
