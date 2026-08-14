@@ -156,6 +156,10 @@
     .line 63
     .line 64
     .line 65
+    const/16 v12, 0x8
+
+    invoke-virtual {v7, v12}, Landroid/view/View;->setVisibility(I)V
+
     new-instance v12, Landroid/widget/RelativeLayout$LayoutParams;
 
     .line 66
@@ -331,10 +335,10 @@
     .line 158
     .line 159
     .line 160
-    const/4 v13, 0x2
+    const/16 v13, 0xc
 
     .line 161
-    invoke-virtual {v11, v13, v2}, Landroid/widget/RelativeLayout$LayoutParams;->addRule(II)V
+    invoke-virtual {v11, v13}, Landroid/widget/RelativeLayout$LayoutParams;->addRule(I)V
 
     .line 162
     .line 163
@@ -362,6 +366,8 @@
     invoke-virtual {v11, v2}, Landroid/view/ViewGroup$MarginLayoutParams;->setMarginEnd(I)V
 
     .line 175
+    iput v2, v11, Landroid/widget/RelativeLayout$LayoutParams;->bottomMargin:I
+
     .line 176
     .line 177
     invoke-virtual {v5, v12, v11}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
