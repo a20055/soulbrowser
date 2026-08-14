@@ -18,6 +18,8 @@
 
 .field public b2:Z
 
+.field public d2:[[Ljava/lang/String;
+
 
 # direct methods
 .method public constructor <init>()V
@@ -686,45 +688,77 @@
 
     .line 2
     .line 3
-    sget-object v0, Lcom/mycompany/app/main/MainConst;->a0:[[Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/mycompany/app/setting/SettingGeneral;->S0()[[Ljava/lang/String;
 
     .line 4
     .line 5
-    array-length v1, v0
-
     .line 6
-    if-ge p1, v1, :cond_0
+    move-result-object v0
 
     .line 7
+    array-length v1, v0
+
     .line 8
-    aget-object p1, v0, p1
+    if-ge p1, v1, :cond_0
 
     .line 9
     .line 10
-    const/4 v0, 0x2
+    aget-object p1, v0, p1
 
     .line 11
+    .line 12
+    const/4 v0, 0x2
+
+    .line 13
     aget-object p1, p1, v0
 
-    .line 12
-    .line 13
+    .line 14
+    .line 15
     return-object p1
 
-    .line 14
+    .line 16
     :cond_0
     sget p1, Lnet/kaki87/soul2/R$string;->system_name:I
 
-    .line 15
-    .line 16
-    invoke-virtual {p0, p1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
-
     .line 17
     .line 18
+    invoke-virtual {p0, p1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
     .line 19
+    .line 20
+    .line 21
     move-result-object p1
 
-    .line 20
+    .line 22
     return-object p1
+.end method
+
+.method public final S0()[[Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/mycompany/app/setting/SettingGeneral;->d2:[[Ljava/lang/String;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-static {p0}, Lcom/mycompany/app/setting/AppLocales;->a(Landroid/content/Context;)[[Ljava/lang/String;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    iput-object v0, p0, Lcom/mycompany/app/setting/SettingGeneral;->d2:[[Ljava/lang/String;
+
+    .line 10
+    .line 11
+    :cond_0
+    return-object v0
 .end method
 
 .method public final R0(I)V

@@ -4521,6 +4521,7 @@
     <public type="string" name="land_mode" id="0x7f12025d" />
     <public type="string" name="lang_delete" id="0x7f12025e" />
     <public type="string" name="lang_res" id="0x7f12025f" />
+    <public type="string" name="language_name" id="0x7f1205a0" />
     <public type="string" name="large_list" id="0x7f120260" />
     <public type="string" name="last_exit" id="0x7f120261" />
     <public type="string" name="last_noti" id="0x7f120262" />

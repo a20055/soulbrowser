@@ -964,6 +964,8 @@
 
 .field public static lang_res:I = 0x7f12025f
 
+.field public static language_name:I = 0x7f1205a0
+
 .field public static large_list:I = 0x7f120260
 
 .field public static last_active:I = 0x7f120594

@@ -6294,6 +6294,7 @@ public final class R {
         public static int land_mode = 0x7f12025d;
         public static int lang_delete = 0x7f12025e;
         public static int lang_res = 0x7f12025f;
+        public static int language_name = 0x7f1205a0;
         public static int large_list = 0x7f120260;
         public static int last_active = 0x7f120594;
         public static int last_exit = 0x7f120261;

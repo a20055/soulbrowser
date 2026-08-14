@@ -113,10 +113,14 @@
 
     .line 17
     .line 18
-    sget-object v2, Lcom/mycompany/app/main/MainConst;->a0:[[Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/mycompany/app/setting/SettingGeneral;->S0()[[Ljava/lang/String;
 
     .line 19
     .line 20
+    .line 21
+    move-result-object v2
+
+    .line 22
     array-length v2, v2
 
     .line 21

@@ -602,6 +602,7 @@
     <string name="land_mode">Landscape mode</string>
     <string name="lang_delete">Are you sure you want to delete all recent records?</string>
     <string name="lang_res">Language resource</string>
+    <string name="language_name">English</string>
     <string name="large_list">Large list</string>
     <string name="last_active">(Last active)</string>
     <string name="last_exit">Previous button behavior on last page</string>

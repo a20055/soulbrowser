@@ -103,6 +103,32 @@ def remove_folder(name: str) -> None:
         shutil.rmtree(dest_dir)
 
 
+def folder_to_tag(folder: str) -> str:
+    rest = folder.removeprefix("values-")
+    lang, sep, region = rest.partition("-r")
+    if sep:
+        return f"{lang}-{region}"
+    return rest
+
+
+def write_locales_config(tags: list[str]) -> None:
+    dest = ROOT / "app" / "res" / "xml" / "locales_config.xml"
+    lines = [
+        '<?xml version="1.0" encoding="utf-8"?>\n',
+        "<locale-config\n",
+        '  xmlns:android="http://schemas.android.com/apk/res/android">\n',
+    ]
+    seen: set[str] = set()
+    for tag in tags:
+        if not tag or tag in seen:
+            continue
+        seen.add(tag)
+        lines.append(f'    <locale android:name="{tag}" />\n')
+    lines.append("</locale-config>\n")
+    dest.write_text("".join(lines), encoding="utf-8")
+    print(f"  locales_config: {len(seen)} locales")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repo", default=os.environ.get("SOUL_I18N_REPO", DEFAULT_REPO))
@@ -137,6 +163,7 @@ def main() -> int:
         json.dumps({"repo": args.repo, "ref": args.ref, "folders": sorted(files)}, indent=2) + "\n",
         encoding="utf-8",
     )
+    write_locales_config(["en", *sorted(folder_to_tag(name) for name in files)])
     return 0
 
 

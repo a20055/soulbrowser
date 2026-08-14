@@ -10,13 +10,11 @@ import android.os.Handler;
 import android.view.View;
 import androidx.appcompat.app.AppCompatDelegate;
 import androidx.core.os.LocaleListCompat;
-import com.google.android.gms.ads.RequestConfiguration;
 import com.mycompany.app.dialog.DialogEditShort;
 import com.mycompany.app.dialog.DialogSetReset;
 import com.mycompany.app.dialog.DialogWebView;
 import com.mycompany.app.dialog.a;
 import com.mycompany.app.main.MainApp;
-import com.mycompany.app.main.MainConst;
 import com.mycompany.app.main.MainUtil;
 import com.mycompany.app.pref.PrefMain;
 import com.mycompany.app.pref.PrefSet;
@@ -39,6 +37,7 @@ public class SettingGeneral extends SettingActivity {
     public DialogEditShort Z1;
     public int a2;
     public boolean b2;
+    public String[][] d2;
 
     public static void O0(SettingGeneral settingGeneral) {
         int i;
@@ -117,12 +116,19 @@ public class SettingGeneral extends SettingActivity {
 
     public final String Q0(int i) {
         if (i > 0) {
-            String[][] strArr = MainConst.a0;
+            String[][] strArr = S0();
             if (i < strArr.length) {
                 return strArr[i][2];
             }
         }
         return getString(R.string.system_name);
+    }
+
+    public final String[][] S0() {
+        if (this.d2 == null) {
+            this.d2 = AppLocales.a(this);
+        }
+        return this.d2;
     }
 
     public final void R0(int i) {
@@ -302,7 +308,7 @@ public class SettingGeneral extends SettingActivity {
                                                 }
                                                 if (viewHolder != null && viewHolder.D != null && !settingGeneral3.b2) {
                                                     ArrayList arrayList = new ArrayList();
-                                                    int length = MainConst.a0.length;
+                                                    int length = settingGeneral3.S0().length;
                                                     for (int i6 = 0; i6 < length; i6++) {
                                                         String Q0 = settingGeneral3.Q0(i6);
                                                         if (settingGeneral3.a2 == i6) {
@@ -333,7 +339,7 @@ public class SettingGeneral extends SettingActivity {
                                                             }
                                                             settingGeneral4.b2 = true;
                                                             int i8 = settingGeneral4.a2;
-                                                            int length2 = i7 % MainConst.a0.length;
+                                                            int length2 = i7 % settingGeneral4.S0().length;
                                                             settingGeneral4.a2 = length2;
                                                             if (length2 == i8) {
                                                                 settingGeneral4.b2 = false;
@@ -348,12 +354,7 @@ public class SettingGeneral extends SettingActivity {
                                                                     if (settingGeneral5.a2 == 0) {
                                                                         AppCompatDelegate.z(LocaleListCompat.b);
                                                                     } else {
-                                                                        StringBuilder sb = new StringBuilder();
-                                                                        String[][] strArr = MainConst.a0;
-                                                                        sb.append(strArr[settingGeneral5.a2][0]);
-                                                                        sb.append("-");
-                                                                        sb.append(strArr[settingGeneral5.a2][1]);
-                                                                        AppCompatDelegate.z(LocaleListCompat.b(sb.toString()));
+                                                                        AppCompatDelegate.z(LocaleListCompat.b(AppLocales.b(settingGeneral5.S0(), settingGeneral5.a2)));
                                                                     }
                                                                     SettingGeneral.this.b2 = false;
                                                                     SettingGeneral.this.recreate();
@@ -387,46 +388,13 @@ public class SettingGeneral extends SettingActivity {
                             settingGeneral2.m0(new Runnable() { // from class: com.mycompany.app.setting.SettingGeneral.6
                                 @Override // java.lang.Runnable
                                 public final void run() {
-                                    Locale c3;
-                                    int i3 = SettingGeneral.c2;
                                     LocaleListCompat h = AppCompatDelegate.h();
-                                    int i4 = 0;
-                                    if (h != null && !h.d() && (c3 = h.c(0)) != null) {
-                                        String language = c3.getLanguage();
-                                        String country = c3.getCountry();
-                                        if (language == null) {
-                                            language = RequestConfiguration.MAX_AD_CONTENT_RATING_UNSPECIFIED;
-                                        }
-                                        if (country == null) {
-                                            country = RequestConfiguration.MAX_AD_CONTENT_RATING_UNSPECIFIED;
-                                        }
-                                        int length = MainConst.a0.length;
-                                        int i5 = 0;
-                                        while (true) {
-                                            if (i5 < length) {
-                                                String[][] strArr = MainConst.a0;
-                                                if (strArr[i5][0].equals(language) && strArr[i5][1].equals(country)) {
-                                                    i4 = i5;
-                                                    break;
-                                                }
-                                                i5++;
-                                            } else {
-                                                int i6 = 0;
-                                                while (true) {
-                                                    if (i6 >= length) {
-                                                        break;
-                                                    }
-                                                    if (MainConst.a0[i6][0].equals(language)) {
-                                                        i4 = i6;
-                                                        break;
-                                                    }
-                                                    i6++;
-                                                }
-                                            }
-                                        }
+                                    Locale locale = null;
+                                    if (h != null && !h.d()) {
+                                        locale = h.c(0);
                                     }
                                     SettingGeneral settingGeneral3 = SettingGeneral.this;
-                                    settingGeneral3.a2 = i4;
+                                    settingGeneral3.a2 = AppLocales.a(settingGeneral3.S0(), locale);
                                     MyMainRelative myMainRelative = settingGeneral3.E1;
                                     if (myMainRelative == null) {
                                         return;
