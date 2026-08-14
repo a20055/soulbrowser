@@ -22,6 +22,7 @@ public class PrefPdf extends PrefCore {
     public static int N;
     public static long O;
     public static boolean P;
+    public static boolean Q;
     public static String i;
     public static boolean j;
     public static boolean k;
@@ -92,6 +93,7 @@ public class PrefPdf extends PrefCore {
         r = r2.d("mBlockAmp", true);
         s = r2.d("mBlockSsl", false);
         t = r2.d("mDebugMode", false);
+        Q = r2.d("mFreshTabRestore", false);
         u = r2.d("mVideoIcon2", true);
         v = r2.d("mIconLong", false);
         w = r2.f("mAppBlock2", 2);

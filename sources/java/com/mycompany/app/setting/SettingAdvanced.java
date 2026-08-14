@@ -80,6 +80,11 @@ public class SettingAdvanced extends SettingActivity {
             PrefSet.j(context, 7, "mBlockSsl");
             z = true;
         }
+        if (PrefPdf.Q) {
+            PrefPdf.Q = false;
+            PrefSet.j(context, 7, "mFreshTabRestore");
+            z = true;
+        }
         if (PrefPdf.t) {
             PrefPdf.t = false;
             PrefSet.j(context, 7, "mDebugMode");
@@ -96,7 +101,8 @@ public class SettingAdvanced extends SettingActivity {
         arrayList.add(new SettingListAdapter.SettingItem(0, true));
         arrayList.add(new SettingListAdapter.SettingItem(1, R.string.save_data, R.string.not_support_site, 1, PrefPdf.q, true));
         arrayList.add(new SettingListAdapter.SettingItem(2, R.string.pre_raster, R.string.memory_warning_1, 0, PrefZone.v, true));
-        arrayList.add(new SettingListAdapter.SettingItem(3, R.string.block_amp, R.string.block_amp_info, 2, PrefPdf.r, true));
+        arrayList.add(new SettingListAdapter.SettingItem(3, R.string.block_amp, R.string.block_amp_info, 0, PrefPdf.r, true));
+        arrayList.add(new SettingListAdapter.SettingItem(16, R.string.reload_saved_tabs, R.string.reload_saved_tabs_info, 2, PrefPdf.Q, true));
         arrayList.add(new SettingListAdapter.SettingItem(4, false));
         int i = R.string.accept_cookie;
         int[] iArr = MainConst.R;
@@ -355,6 +361,10 @@ public class SettingAdvanced extends SettingActivity {
                                             PrefPdf.t = z;
                                             PrefSet.d(7, settingAdvanced3.f1, "mDebugMode", z);
                                             WebView.setWebContentsDebuggingEnabled(PrefPdf.t);
+                                            return;
+                                        case 16:
+                                            PrefPdf.Q = z;
+                                            PrefSet.d(7, settingAdvanced3.f1, "mFreshTabRestore", z);
                                             return;
                                     }
                                 }

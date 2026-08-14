@@ -851,7 +851,7 @@ public class WebNestView extends MyWebView implements NestedScrollingChild {
                 ((WebNestFrame) parent).R(this, arrayList);
             }
         }
-        if (bundle != null) {
+        if (bundle != null && !PrefPdf.Q) {
             try {
                 WebBackForwardList restoreState = restoreState(bundle);
                 if (restoreState != null && (currentItem = restoreState.getCurrentItem()) != null) {

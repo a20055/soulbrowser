@@ -36,6 +36,8 @@
 
 .field public static P:Z
 
+.field public static Q:Z
+
 .field public static i:Ljava/lang/String;
 
 .field public static j:Z
@@ -527,6 +529,16 @@
 
     .line 101
     sput-boolean p1, Lcom/mycompany/app/pref/PrefPdf;->t:Z
+
+    .line 102
+    .line 103
+    const-string p1, "mFreshTabRestore"
+
+    invoke-virtual {p0, p1, v1}, Lcom/mycompany/app/pref/PrefCore;->d(Ljava/lang/String;Z)Z
+
+    move-result p1
+
+    sput-boolean p1, Lcom/mycompany/app/pref/PrefPdf;->Q:Z
 
     .line 102
     .line 103

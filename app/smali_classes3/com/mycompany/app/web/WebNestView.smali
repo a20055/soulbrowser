@@ -1189,6 +1189,10 @@
     :goto_1
     if-eqz v1, :cond_4
 
+    sget-boolean v2, Lcom/mycompany/app/pref/PrefPdf;->Q:Z
+
+    if-nez v2, :cond_4
+
     .line 35
     .line 36
     :try_start_0

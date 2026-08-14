@@ -348,6 +348,17 @@
     .line 152
     return-void
 
+    :pswitch_b
+    sput-boolean p3, Lcom/mycompany/app/pref/PrefPdf;->Q:Z
+
+    iget-object p1, p4, Lcom/mycompany/app/setting/CastActivity;->f1:Landroid/content/Context;
+
+    const-string p2, "mFreshTabRestore"
+
+    invoke-static {v0, p1, p2, p3}, Lcom/mycompany/app/pref/PrefSet;->d(ILandroid/content/Context;Ljava/lang/String;Z)V
+
+    return-void
+
     .line 153
     :pswitch_data_0
     .packed-switch 0x1
@@ -365,5 +376,7 @@
         :pswitch_2
         :pswitch_0
         :pswitch_1
+        :pswitch_0
+        :pswitch_b
     .end packed-switch
 .end method

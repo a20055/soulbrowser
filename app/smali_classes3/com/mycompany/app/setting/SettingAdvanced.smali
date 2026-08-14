@@ -273,6 +273,19 @@
 
     .line 112
     :cond_8
+    sget-boolean v4, Lcom/mycompany/app/pref/PrefPdf;->Q:Z
+
+    if-eqz v4, :cond_8a
+
+    sput-boolean v0, Lcom/mycompany/app/pref/PrefPdf;->Q:Z
+
+    const-string v1, "mFreshTabRestore"
+
+    invoke-static {p0, v2, v1}, Lcom/mycompany/app/pref/PrefSet;->j(Landroid/content/Context;ILjava/lang/String;)V
+
+    move v1, v3
+
+    :cond_8a
     sget-boolean v4, Lcom/mycompany/app/pref/PrefPdf;->t:Z
 
     .line 113
@@ -556,7 +569,7 @@
 
     .line 131
     .line 132
-    const/16 v19, 0x2
+    const/16 v19, 0x0
 
     .line 133
     .line 134
@@ -569,6 +582,24 @@
     .line 137
     .line 138
     .line 139
+    invoke-virtual {v1, v15}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    new-instance v15, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
+
+    sget v17, Lnet/kaki87/soul2/R$string;->reload_saved_tabs:I
+
+    sget v18, Lnet/kaki87/soul2/R$string;->reload_saved_tabs_info:I
+
+    sget-boolean v20, Lcom/mycompany/app/pref/PrefPdf;->Q:Z
+
+    const/16 v21, 0x1
+
+    const/16 v19, 0x2
+
+    const/16 v16, 0x10
+
+    invoke-direct/range {v15 .. v21}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIIIZZ)V
+
     invoke-virtual {v1, v15}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 140

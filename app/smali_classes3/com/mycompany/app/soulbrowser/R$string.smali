@@ -1532,6 +1532,10 @@
 
 .field public static refresh:I = 0x7f12041a
 
+.field public static reload_saved_tabs:I = 0x7f12059d
+
+.field public static reload_saved_tabs_info:I = 0x7f12059e
+
 .field public static registered:I = 0x7f12041b
 
 .field public static reinput:I = 0x7f12041c

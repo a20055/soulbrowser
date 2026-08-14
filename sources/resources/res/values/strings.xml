@@ -1027,6 +1027,8 @@
     <string name="reduce_info">If displayed image is larger than screen</string>
     <string name="reduced_size">Reduced size (Recommended)</string>
     <string name="refresh">Refresh</string>
+    <string name="reload_saved_tabs">Reload saved tabs</string>
+    <string name="reload_saved_tabs_info">Opening a saved tab after launch loads the page fresh instead of restoring its last state.</string>
     <string name="registered">Registered to the queue</string>
     <string name="reinput">Please enter it again</string>
     <string name="remove_ads">Remove in-app ads</string>
