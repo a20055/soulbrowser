@@ -1,11 +1,15 @@
 # Soul2 Browser
 
-[![](https://shields.kaki87.net/badge/git.kaki87.net-code-green?style=flat&logo=forgejo)](https://git.kaki87.net/VibedByKaKi/soul-browser)
+[![](https://shields.kaki87.net/badge/git.kaki87.net%2FVibedByKaKi%2Fsoul--browser-code-green?style=flat&logo=forgejo)](https://git.kaki87.net/VibedByKaKi/soul-browser)
 [![](https://shields.kaki87.net/gitea/stars/VibedByKaKi/soul-browser?logo=forgejo&gitea_url=https%3A%2F%2Fgit.kaki87.net)](https://git.kaki87.net/VibedByKaKi/soul-browser)
 
-[![](https://shields.kaki87.net/badge/github.com-bugtracker-blue?style=flat&logo=github)](https://github.com/SoulBrowser/SoulBrowser/issues)
+[![](https://shields.kaki87.net/badge/github.com%2FSoulBrowser%2FSoulBrowser-bugtracker-blue?style=flat&logo=github)](https://github.com/SoulBrowser/SoulBrowser/issues)
 [![](https://img.shields.io/github/issues/SoulBrowser/SoulBrowser)](https://github.com/SoulBrowser/SoulBrowser/issues)
 [![](https://shields.kaki87.net/github/stars/SoulBrowser/SoulBrowser)](https://github.com/SoulBrowser/SoulBrowser)
+
+[![](https://shields.kaki87.net/badge/github.com%2FKaKi87%2Fsoul--browser--i18n-translations-blue?style=flat&logo=github)](https://github.com/KaKi87/soul-browser-i18n)
+[![](https://shields.kaki87.net/endpoint?url=https://raw.githubusercontent.com/KaKi87/soul-browser-i18n/master/i18n-badge.json)](https://github.com/KaKi87/soul-browser-i18n)
+[![](https://shields.kaki87.net/github/stars/KaKi87/soul-browser-i18n)](https://github.com/KaKi87/soul-browser-i18n)
 
 [![](https://img.shields.io/discord/739600823415472128?logo=discord&logoColor=E4E4E5&label=support&color=8BA8F8)](https://discord.gg/4egCwWjyuY)
 
