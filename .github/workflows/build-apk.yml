@@ -10,6 +10,27 @@ on:
   workflow_dispatch:
 
 jobs:
+  push-i18n-english:
+    # feature/push-i18n-english is the rollout branch for this job; remove it after merge to main.
+    if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/feature/push-i18n-english'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Publish English strings to i18n repository
+        env:
+          I18N_GITHUB_TOKEN: ${{ secrets.I18N_GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [[ -z "${I18N_GITHUB_TOKEN}" ]]; then
+            echo "Missing repository secret I18N_GITHUB_TOKEN (repo-scoped PAT with write access to KaKi87/soul-browser-i18n)." >&2
+            exit 1
+          fi
+          python3 scripts/push-i18n-english.py
+
   build:
     runs-on: ubuntu-latest
     permissions:
