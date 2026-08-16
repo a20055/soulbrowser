@@ -225,7 +225,7 @@
 .end method
 
 .method public final e(Lcom/mycompany/app/web/WebTabAdapter$WebTabHolder;I)V
-    .locals 2
+    .locals 4
 
     .line 1
     iget-object v0, p0, Lcom/mycompany/app/quick/TabSubView$12;->a:Lcom/mycompany/app/quick/TabSubView;
@@ -252,11 +252,11 @@
 
     .line 12
     :cond_0
-    iget-boolean v1, v1, Lcom/mycompany/app/web/WebTabAdapter;->u:Z
+    iget-boolean v2, v1, Lcom/mycompany/app/web/WebTabAdapter;->u:Z
 
     .line 13
     .line 14
-    if-nez v1, :cond_1
+    if-nez v2, :cond_range
 
     .line 15
     .line 16
@@ -268,6 +268,52 @@
     .line 18
     .line 19
     .line 20
+    goto :cond_1
+
+    :cond_range
+    invoke-virtual {v1, p2}, Lcom/mycompany/app/web/WebTabAdapter;->selectRangeTo(I)Z
+
+    invoke-virtual {v0}, Lcom/mycompany/app/quick/TabSubView;->l()V
+
+    iget-object p1, v0, Lcom/mycompany/app/quick/TabSubView;->s:Landroidx/appcompat/widget/AppCompatTextView;
+
+    if-nez p1, :cond_range_text
+
+    return-void
+
+    :cond_range_text
+    iget-object p2, v0, Lcom/mycompany/app/quick/TabSubView;->D:Lcom/mycompany/app/web/WebTabAdapter;
+
+    invoke-virtual {p2}, Lcom/mycompany/app/web/WebTabAdapter;->E()I
+
+    move-result p2
+
+    iget-object v1, v0, Lcom/mycompany/app/quick/TabSubView;->D:Lcom/mycompany/app/web/WebTabAdapter;
+
+    invoke-virtual {v1}, Lcom/mycompany/app/web/WebTabAdapter;->J()I
+
+    move-result v1
+
+    invoke-static {p2, v1}, Lcom/mycompany/app/main/MainUtil;->h3(II)Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-virtual {p1, p2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    iget-object p1, v0, Lcom/mycompany/app/quick/TabSubView;->t:Lcom/mycompany/app/view/MyButtonCheck;
+
+    iget-object p2, v0, Lcom/mycompany/app/quick/TabSubView;->D:Lcom/mycompany/app/web/WebTabAdapter;
+
+    invoke-virtual {p2}, Lcom/mycompany/app/web/WebTabAdapter;->N()Z
+
+    move-result p2
+
+    const/4 v0, 0x1
+
+    invoke-virtual {p1, p2, v0}, Lcom/mycompany/app/view/MyButtonCheck;->q(ZZ)V
+
+    return-void
+
     :cond_1
     iget-object v1, v0, Lcom/mycompany/app/quick/TabSubView;->D:Lcom/mycompany/app/web/WebTabAdapter;
 

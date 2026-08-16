@@ -85,6 +85,8 @@
 
 .field public u:Z
 
+.field public selectionAnchor:I
+
 .field public v:I
 
 .field public w:I
@@ -260,6 +262,10 @@
 
     .line 75
     .line 76
+    const/4 v0, -0x1
+
+    iput v0, p0, Lcom/mycompany/app/web/WebTabAdapter;->selectionAnchor:I
+
     return-void
 .end method
 
@@ -4467,6 +4473,8 @@
 
     .line 10
     .line 11
+    iput p1, p0, Lcom/mycompany/app/web/WebTabAdapter;->selectionAnchor:I
+
     invoke-virtual {p0, p1}, Lcom/mycompany/app/web/WebTabAdapter;->H(I)Lcom/mycompany/app/web/WebTabAdapter$WebTabItem;
 
     .line 12
@@ -4549,6 +4557,10 @@
 
     .line 47
     :cond_4
+    const/4 p1, -0x1
+
+    iput p1, p0, Lcom/mycompany/app/web/WebTabAdapter;->selectionAnchor:I
+
     invoke-virtual {p0, v0, v0}, Lcom/mycompany/app/web/WebTabAdapter;->X(ZZ)V
 
     .line 48
@@ -6133,6 +6145,11 @@
 
     .line 17
     .line 18
+    if-eqz v1, :cond_f0_anchor
+
+    iput p1, p0, Lcom/mycompany/app/web/WebTabAdapter;->selectionAnchor:I
+
+    :cond_f0_anchor
     invoke-virtual {p0, p1, v2}, Lcom/mycompany/app/web/WebTabAdapter;->A(IZ)V
 
     .line 19
@@ -10499,4 +10516,171 @@
     invoke-static {v1, p1, v2, v0}, Lcom/mycompany/app/main/MainUtil;->s(ILandroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
+.end method
+
+.method private findRangeAnchor(I)I
+    .locals 7
+
+    iget v0, p0, Lcom/mycompany/app/web/WebTabAdapter;->selectionAnchor:I
+
+    invoke-virtual {p0, v0}, Lcom/mycompany/app/web/WebTabAdapter;->H(I)Lcom/mycompany/app/web/WebTabAdapter$WebTabItem;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_search
+
+    iget v2, v1, Lcom/mycompany/app/web/WebTabAdapter$WebTabItem;->a:I
+
+    if-nez v2, :cond_search
+
+    iget-boolean v1, v1, Lcom/mycompany/app/web/WebTabAdapter$WebTabItem;->m:Z
+
+    if-eqz v1, :cond_search
+
+    return v0
+
+    :cond_search
+    iget-object v0, p0, Lcom/mycompany/app/web/WebTabAdapter;->k:Ljava/util/List;
+
+    if-eqz v0, :cond_none
+
+    const/4 v1, -0x1
+
+    const v2, 0x7fffffff
+
+    const/4 v3, 0x0
+
+    :cond_loop
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    move-result v4
+
+    if-ge v3, v4, :cond_done
+
+    invoke-virtual {p0, v3}, Lcom/mycompany/app/web/WebTabAdapter;->H(I)Lcom/mycompany/app/web/WebTabAdapter$WebTabItem;
+
+    move-result-object v4
+
+    if-eqz v4, :cond_next
+
+    iget v5, v4, Lcom/mycompany/app/web/WebTabAdapter$WebTabItem;->a:I
+
+    if-nez v5, :cond_next
+
+    iget-boolean v4, v4, Lcom/mycompany/app/web/WebTabAdapter$WebTabItem;->m:Z
+
+    if-eqz v4, :cond_next
+
+    sub-int v4, v3, p1
+
+    if-gez v4, :cond_abs
+
+    neg-int v4, v4
+
+    :cond_abs
+    if-ge v4, v2, :cond_next
+
+    move v2, v4
+
+    move v1, v3
+
+    :cond_next
+    add-int/lit8 v3, v3, 0x1
+
+    goto :cond_loop
+
+    :cond_done
+    return v1
+
+    :cond_none
+    const/4 v0, -0x1
+
+    return v0
+.end method
+
+.method public final selectRangeTo(I)Z
+    .locals 6
+
+    iget-boolean v0, p0, Lcom/mycompany/app/web/WebTabAdapter;->u:Z
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_fail
+
+    invoke-direct {p0, p1}, Lcom/mycompany/app/web/WebTabAdapter;->findRangeAnchor(I)I
+
+    move-result v0
+
+    if-ltz v0, :cond_single
+
+    if-gt v0, p1, :cond_swap
+
+    move v2, v0
+
+    move v3, p1
+
+    goto :cond_range
+
+    :cond_swap
+    move v2, p1
+
+    move v3, v0
+
+    :cond_range
+    move v0, v2
+
+    :cond_loop
+    if-gt v0, v3, :cond_done
+
+    invoke-virtual {p0, v0}, Lcom/mycompany/app/web/WebTabAdapter;->H(I)Lcom/mycompany/app/web/WebTabAdapter$WebTabItem;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_next
+
+    iget v4, v2, Lcom/mycompany/app/web/WebTabAdapter$WebTabItem;->a:I
+
+    if-nez v4, :cond_next
+
+    const/4 v4, 0x1
+
+    iput-boolean v4, v2, Lcom/mycompany/app/web/WebTabAdapter$WebTabItem;->m:Z
+
+    invoke-virtual {p0, v0, v4}, Lcom/mycompany/app/web/WebTabAdapter;->A(IZ)V
+
+    :cond_next
+    add-int/lit8 v0, v0, 0x1
+
+    goto :cond_loop
+
+    :cond_done
+    iput p1, p0, Lcom/mycompany/app/web/WebTabAdapter;->selectionAnchor:I
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_single
+    invoke-virtual {p0, p1}, Lcom/mycompany/app/web/WebTabAdapter;->H(I)Lcom/mycompany/app/web/WebTabAdapter$WebTabItem;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_fail
+
+    iget v2, v0, Lcom/mycompany/app/web/WebTabAdapter$WebTabItem;->a:I
+
+    if-nez v2, :cond_fail
+
+    const/4 v1, 0x1
+
+    iput-boolean v1, v0, Lcom/mycompany/app/web/WebTabAdapter$WebTabItem;->m:Z
+
+    invoke-virtual {p0, p1, v1}, Lcom/mycompany/app/web/WebTabAdapter;->A(IZ)V
+
+    iput p1, p0, Lcom/mycompany/app/web/WebTabAdapter;->selectionAnchor:I
+
+    return v1
+
+    :cond_fail
+    return v1
 .end method

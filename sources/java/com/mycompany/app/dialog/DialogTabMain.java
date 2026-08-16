@@ -1527,6 +1527,18 @@ public class DialogTabMain extends DialogCast {
                                                 if (!dialogTabMain3.C0 && (webTabAdapter4 = tabGrid3.o) != null) {
                                                     if (!webTabAdapter4.u) {
                                                         dialogTabMain3.N(i10, true, tabGrid3.f14779a);
+                                                    } else {
+                                                        webTabAdapter4.selectRangeTo(i10);
+                                                        dialogTabMain3.M();
+                                                        AppCompatTextView appCompatTextView = dialogTabMain3.S;
+                                                        if (appCompatTextView != null) {
+                                                            appCompatTextView.setText(MainUtil.h3(tabGrid3.o.E(), tabGrid3.o.J()));
+                                                        }
+                                                        MyButtonCheck myButtonCheck = dialogTabMain3.T;
+                                                        if (myButtonCheck != null) {
+                                                            myButtonCheck.q(tabGrid3.o.N(), true);
+                                                        }
+                                                        return;
                                                     }
                                                     WebTabAdapter.WebTabItem H = tabGrid3.o.H(i10);
                                                     if (H != null && H.f19519a == 0 && (itemTouchHelper = tabGrid3.r) != null) {

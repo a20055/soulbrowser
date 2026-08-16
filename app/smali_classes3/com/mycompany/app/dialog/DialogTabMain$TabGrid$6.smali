@@ -735,7 +735,7 @@
 .end method
 
 .method public final e(Lcom/mycompany/app/web/WebTabAdapter$WebTabHolder;I)V
-    .locals 4
+    .locals 5
 
     .line 1
     iget-object v0, p0, Lcom/mycompany/app/dialog/DialogTabMain$TabGrid$6;->a:Lcom/mycompany/app/dialog/DialogTabMain$TabGrid;
@@ -766,11 +766,11 @@
 
     .line 14
     :cond_0
-    iget-boolean v2, v2, Lcom/mycompany/app/web/WebTabAdapter;->u:Z
+    iget-boolean v3, v2, Lcom/mycompany/app/web/WebTabAdapter;->u:Z
 
     .line 15
     .line 16
-    if-nez v2, :cond_1
+    if-nez v3, :cond_range
 
     .line 17
     .line 18
@@ -786,6 +786,53 @@
     .line 22
     .line 23
     .line 24
+    goto :cond_1
+
+    :cond_range
+    invoke-virtual {v2, p2}, Lcom/mycompany/app/web/WebTabAdapter;->selectRangeTo(I)Z
+
+    invoke-virtual {v1}, Lcom/mycompany/app/dialog/DialogTabMain;->M()V
+
+    iget-object p1, v1, Lcom/mycompany/app/dialog/DialogTabMain;->S:Landroidx/appcompat/widget/AppCompatTextView;
+
+    const/4 v3, 0x1
+
+    if-eqz p1, :cond_range_check
+
+    iget-object p2, v0, Lcom/mycompany/app/dialog/DialogTabMain$TabGrid;->o:Lcom/mycompany/app/web/WebTabAdapter;
+
+    invoke-virtual {p2}, Lcom/mycompany/app/web/WebTabAdapter;->E()I
+
+    move-result p2
+
+    iget-object v2, v0, Lcom/mycompany/app/dialog/DialogTabMain$TabGrid;->o:Lcom/mycompany/app/web/WebTabAdapter;
+
+    invoke-virtual {v2}, Lcom/mycompany/app/web/WebTabAdapter;->J()I
+
+    move-result v2
+
+    invoke-static {p2, v2}, Lcom/mycompany/app/main/MainUtil;->h3(II)Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-virtual {p1, p2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    :cond_range_check
+    iget-object p1, v1, Lcom/mycompany/app/dialog/DialogTabMain;->T:Lcom/mycompany/app/view/MyButtonCheck;
+
+    if-eqz p1, :cond_range_done
+
+    iget-object p2, v0, Lcom/mycompany/app/dialog/DialogTabMain$TabGrid;->o:Lcom/mycompany/app/web/WebTabAdapter;
+
+    invoke-virtual {p2}, Lcom/mycompany/app/web/WebTabAdapter;->N()Z
+
+    move-result p2
+
+    invoke-virtual {p1, p2, v3}, Lcom/mycompany/app/view/MyButtonCheck;->q(ZZ)V
+
+    :cond_range_done
+    return-void
+
     :cond_1
     iget-object v1, v0, Lcom/mycompany/app/dialog/DialogTabMain$TabGrid;->o:Lcom/mycompany/app/web/WebTabAdapter;
 

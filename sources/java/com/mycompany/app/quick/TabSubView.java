@@ -314,6 +314,15 @@ public class TabSubView extends FrameLayout {
                 if (!tabSubView2.P && (webTabAdapter2 = tabSubView2.D) != null) {
                     if (!webTabAdapter2.u) {
                         tabSubView2.m(i3, true);
+                    } else {
+                        webTabAdapter2.selectRangeTo(i3);
+                        tabSubView2.l();
+                        AppCompatTextView appCompatTextView = tabSubView2.s;
+                        if (appCompatTextView != null) {
+                            appCompatTextView.setText(MainUtil.h3(tabSubView2.D.E(), tabSubView2.D.J()));
+                            tabSubView2.t.q(tabSubView2.D.N(), true);
+                        }
+                        return;
                     }
                     WebTabAdapter.WebTabItem H = tabSubView2.D.H(i3);
                     if (H != null && H.f19519a == 0 && (itemTouchHelper = tabSubView2.H) != null) {

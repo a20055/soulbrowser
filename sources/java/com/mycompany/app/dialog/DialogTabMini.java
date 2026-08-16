@@ -1577,6 +1577,18 @@ public class DialogTabMini extends MyDialogBottom {
                                                 if (!dialogTabMini3.Z0 && (webTabAdapter4 = tabGrid3.m) != null) {
                                                     if (!webTabAdapter4.u) {
                                                         dialogTabMini3.a0(i9, true, tabGrid3.f14875a);
+                                                    } else {
+                                                        webTabAdapter4.selectRangeTo(i9);
+                                                        dialogTabMini3.Z();
+                                                        AppCompatTextView appCompatTextView = dialogTabMini3.m0;
+                                                        if (appCompatTextView != null) {
+                                                            appCompatTextView.setText(MainUtil.h3(tabGrid3.m.E(), tabGrid3.m.J()));
+                                                        }
+                                                        MyButtonCheck myButtonCheck = dialogTabMini3.n0;
+                                                        if (myButtonCheck != null) {
+                                                            myButtonCheck.q(tabGrid3.m.N(), true);
+                                                        }
+                                                        return;
                                                     }
                                                     WebTabAdapter.WebTabItem H = tabGrid3.m.H(i9);
                                                     if (H != null && H.f19519a == 0 && (itemTouchHelper = tabGrid3.p) != null) {

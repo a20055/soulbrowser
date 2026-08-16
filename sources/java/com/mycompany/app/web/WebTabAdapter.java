@@ -71,6 +71,7 @@ public class WebTabAdapter extends RecyclerView.Adapter<WebTabHolder> {
     public int s;
     public final boolean t;
     public boolean u;
+    public int selectionAnchor = -1;
     public int v;
     public int w;
     public WebTabListener x;
@@ -665,6 +666,7 @@ public class WebTabAdapter extends RecyclerView.Adapter<WebTabHolder> {
         if (this.u != z) {
             this.u = z;
             if (z) {
+                this.selectionAnchor = i;
                 WebTabItem H = H(i);
                 if (H != null && H.f19519a == 0) {
                     H.m = true;
@@ -679,6 +681,7 @@ public class WebTabAdapter extends RecyclerView.Adapter<WebTabHolder> {
                 }
                 return;
             }
+            this.selectionAnchor = -1;
             X(false, false);
         }
     }
@@ -926,8 +929,64 @@ public class WebTabAdapter extends RecyclerView.Adapter<WebTabHolder> {
         WebTabItem H = H(i);
         if (H != null && H.f19519a == 0) {
             H.m = !H.m;
+            if (H.m) {
+                this.selectionAnchor = i;
+            }
             A(i, true);
         }
+    }
+
+    private int findRangeAnchor(int toIndex) {
+        int anchor = this.selectionAnchor;
+        WebTabItem item = H(anchor);
+        if (item != null && item.f19519a == 0 && item.m) {
+            return anchor;
+        }
+        List list = this.k;
+        if (list == null) {
+            return -1;
+        }
+        int best = -1;
+        int bestDist = Integer.MAX_VALUE;
+        for (int i = 0; i < list.size(); i++) {
+            WebTabItem candidate = H(i);
+            if (candidate != null && candidate.f19519a == 0 && candidate.m) {
+                int dist = Math.abs(i - toIndex);
+                if (dist < bestDist) {
+                    bestDist = dist;
+                    best = i;
+                }
+            }
+        }
+        return best;
+    }
+
+    public final boolean selectRangeTo(int toIndex) {
+        if (!this.u) {
+            return false;
+        }
+        int from = findRangeAnchor(toIndex);
+        if (from < 0) {
+            WebTabItem item = H(toIndex);
+            if (item == null || item.f19519a != 0) {
+                return false;
+            }
+            item.m = true;
+            A(toIndex, true);
+            this.selectionAnchor = toIndex;
+            return true;
+        }
+        int lo = Math.min(from, toIndex);
+        int hi = Math.max(from, toIndex);
+        for (int i = lo; i <= hi; i++) {
+            WebTabItem item = H(i);
+            if (item != null && item.f19519a == 0) {
+                item.m = true;
+                A(i, true);
+            }
+        }
+        this.selectionAnchor = toIndex;
+        return true;
     }
 
     /* JADX WARN: Multi-variable type inference failed */
