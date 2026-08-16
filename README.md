@@ -33,7 +33,7 @@ but also extensively tested, both in emulator automatically and on a real phone 
 |  :new: Ads, trackers & in-app purchases removed  |         :new: Website-specific dark theme          |        :new: More display settings         |
 |:------------------------------------------------:|:--------------------------------------------------:|:------------------------------------------:|
 |        ![](./screenshots/1_purchase.webp)        |        ![](./screenshots/2_dark_theme.webp)        | ![](./screenshots/3_display_settings.webp) |
-|    :new: **Tab long-press menu improvements**    | :hammer_and_wrench: **YouTube Picture-in-Picture** |    :hammer_and_wrench: **JS downloads**    |
+| :new: **Tab & URL long-press menu improvements** | :hammer_and_wrench: **YouTube Picture-in-Picture** |    :hammer_and_wrench: **JS downloads**    |
 |     ![](./screenshots/4_tab_long_press.webp)     |       ![](./screenshots/5_YouTube_PiP.webp)        |   ![](./screenshots/6_JS_downloads.webp)   |
 
 ## Exclusive features
