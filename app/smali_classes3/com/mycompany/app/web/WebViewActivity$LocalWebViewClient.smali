@@ -753,6 +753,14 @@
 
     invoke-static {p1, p2, v1}, Lcom/mycompany/app/main/MainUtil;->I(Landroid/webkit/WebView;Ljava/lang/String;Z)V
 
+    # Replace Chromium's plain JSON <pre> view with Mozilla's JSON Viewer.
+    iget-object p1, v0, Lcom/mycompany/app/web/WebViewActivity;->I2:Lcom/mycompany/app/web/WebNestView;
+
+    if-eqz p1, :cond_json_done
+
+    invoke-static {p1}, Lcom/mycompany/app/web/JsonViewHelper;->inject(Landroid/webkit/WebView;)V
+
+    :cond_json_done
     return-void
 .end method
 
