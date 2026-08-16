@@ -154,6 +154,12 @@ It is unknown whether this bug was inherited from the official app (non-testable
 
 Repairing this has been attempted multiple times, without success.
 
+### Buggy WebView versions
+
+Some *Android System WebView* versions between 148 and 149 are known to cause [issues with long-press](https://forum.obsidian.md/t/android-long-pressing-items-in-sidebar-views-tabs-more-than-once-makes-the-app-freeze/114189), e.g. menus on images, links, image links, as well as text selection.
+
+In Soul, this translates into the inability to interact with pages (as if frozen) after using long-press twice, the wrong long-press menu appearing when clicking elements of different types, etc.
+
 ## Project structure
 
 | Path                 | Description                                                                              |
