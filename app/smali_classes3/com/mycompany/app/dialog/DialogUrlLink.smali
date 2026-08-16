@@ -81,6 +81,10 @@
 
 .field public c0:Ljava/lang/String;
 
+.field public d1:Ljava/lang/String;
+
+.field public e1:Z
+
 .field public d0:Ljava/lang/String;
 
 .field public e0:Ljava/lang/String;
@@ -2343,6 +2347,23 @@
 
     .line 24
     .line 25
+    iget-object v0, p0, Lcom/mycompany/app/dialog/DialogUrlLink;->d1:Ljava/lang/String;
+
+    # title, else alt (stored in d1); fall back to image URL when empty/missing.
+    if-eqz v0, :cond_image_url
+
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_image_url
+
+    :cond_image_caption
+    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    goto :goto_0
+
+    :cond_image_url
     iget-object v0, p0, Lcom/mycompany/app/dialog/DialogUrlLink;->g0:Ljava/lang/String;
 
     .line 26
@@ -2384,6 +2405,8 @@
     .line 45
     .line 46
     :goto_0
+    invoke-virtual {p0}, Lcom/mycompany/app/dialog/DialogUrlLink;->S()V
+
     iget-object p1, p0, Lcom/mycompany/app/view/MyDialogBottom;->i:Landroid/os/Handler;
 
     .line 47
@@ -2412,6 +2435,91 @@
     .line 59
     :cond_3
     :goto_1
+    return-void
+.end method
+
+.method public final S()V
+    .locals 5
+
+    iget-object v0, p0, Lcom/mycompany/app/dialog/DialogUrlLink;->d1:Ljava/lang/String;
+
+    if-nez v0, :cond_s_done
+
+    iget-boolean v0, p0, Lcom/mycompany/app/dialog/DialogUrlLink;->e1:Z
+
+    if-nez v0, :cond_s_done
+
+    iget-boolean v0, p0, Lcom/mycompany/app/dialog/DialogUrlLink;->l0:Z
+
+    if-eqz v0, :cond_s_done
+
+    iget-object v0, p0, Lcom/mycompany/app/dialog/DialogUrlLink;->f0:Ljava/lang/String;
+
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_s_done
+
+    iget-object v0, p0, Lcom/mycompany/app/dialog/DialogUrlLink;->a0:Lcom/mycompany/app/web/WebViewActivity;
+
+    if-eqz v0, :cond_s_done
+
+    const/4 v2, 0x0
+
+    iget-object v1, v0, Lcom/mycompany/app/web/WebViewActivity;->c7:Lcom/mycompany/app/dialog/DialogWebView;
+
+    if-eqz v1, :cond_s_main
+
+    iget-object v2, v1, Lcom/mycompany/app/dialog/DialogWebView;->J0:Lcom/mycompany/app/web/WebNestView;
+
+    :cond_s_main
+    if-nez v2, :cond_s_have
+
+    iget-object v2, v0, Lcom/mycompany/app/web/WebViewActivity;->I2:Lcom/mycompany/app/web/WebNestView;
+
+    if-eqz v2, :cond_s_done
+
+    :cond_s_have
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Lcom/mycompany/app/dialog/DialogUrlLink;->e1:Z
+
+    iget-object v0, p0, Lcom/mycompany/app/dialog/DialogUrlLink;->f0:Ljava/lang/String;
+
+    invoke-static {v0}, Lorg/json/JSONObject;->quote(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v3, "(function(){var src="
+
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, ";function cap(el){if(!el)return '';try{var t=(el.getAttribute('title')||'').trim();if(t)return t;return (el.getAttribute('alt')||'').trim();}catch(e){return '';}}function same(el){if(!el||!src)return false;try{if(el.currentSrc===src||el.src===src)return true;if((el.getAttribute('src')||'')===src)return true;}catch(e){}return false;}var n=document.querySelectorAll('img,input[type=image]'),i,el,h=null;for(i=0;i<n.length;i++){el=n[i];try{if(el.matches&&el.matches(':hover'))h=el;}catch(e){}if(same(el))return cap(el);}if(h)return cap(h);return '';})();"
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    new-instance v1, Lcom/mycompany/app/dialog/DialogUrlLink$40;
+
+    invoke-direct {v1, p0}, Lcom/mycompany/app/dialog/DialogUrlLink$40;-><init>(Lcom/mycompany/app/dialog/DialogUrlLink;)V
+
+    :try_start_s
+    invoke-virtual {v2, v0, v1}, Lcom/mycompany/app/web/WebNestView;->evaluateJavascript(Ljava/lang/String;Landroid/webkit/ValueCallback;)V
+    :try_end_s
+    .catch Ljava/lang/Exception; {:try_start_s .. :try_end_s} :catch_s
+
+    :catch_s
+    :cond_s_done
     return-void
 .end method
 
@@ -3971,6 +4079,12 @@
     .line 240
     .line 241
     iput-object v2, p0, Lcom/mycompany/app/dialog/DialogUrlLink;->j0:Ljava/lang/String;
+
+    iput-object v2, p0, Lcom/mycompany/app/dialog/DialogUrlLink;->d1:Ljava/lang/String;
+
+    const/4 v1, 0x0
+
+    iput-boolean v1, p0, Lcom/mycompany/app/dialog/DialogUrlLink;->e1:Z
 
     .line 242
     .line 243

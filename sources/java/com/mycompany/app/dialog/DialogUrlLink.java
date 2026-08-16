@@ -15,6 +15,7 @@ import android.text.TextUtils;
 import android.view.View;
 import android.view.ViewGroup;
 import android.webkit.URLUtil;
+import android.webkit.ValueCallback;
 import android.widget.AdapterView;
 import android.widget.ArrayAdapter;
 import android.widget.FrameLayout;
@@ -67,7 +68,9 @@ import com.mycompany.app.view.MyPopupAdapter;
 import com.mycompany.app.view.MyPopupMenu;
 import com.mycompany.app.view.MyProgressDrawable;
 import com.mycompany.app.view.MyRoundImage;
+import com.mycompany.app.web.WebNestView;
 import com.mycompany.app.web.WebViewActivity;
+import org.json.JSONObject;
 import com.nostra13.universalimageloader.core.DisplayImageOptions;
 import com.nostra13.universalimageloader.core.ImageLoader;
 import com.nostra13.universalimageloader.core.assist.FailReason;
@@ -114,6 +117,8 @@ public class DialogUrlLink extends MyDialogBottom {
     public int b1;
     public String c0;
     public String d0;
+    public String d1;
+    public boolean e1;
     public String e0;
     public String f0;
     public String g0;
@@ -1726,12 +1731,13 @@ public class DialogUrlLink extends MyDialogBottom {
             if (z) {
                 myRoundImage.setVisibility(8);
                 this.x0.setVisibility(0);
-                this.y0.setText(this.g0);
+                this.y0.setText(!TextUtils.isEmpty(this.d1) ? this.d1 : this.g0);
             } else {
                 myRoundImage.setVisibility(0);
                 this.x0.setVisibility(8);
                 this.y0.setText(this.d0);
             }
+            S();
             Handler handler = this.i;
             if (handler != null) {
                 handler.post(new Runnable() { // from class: com.mycompany.app.dialog.DialogUrlLink.19
@@ -1878,6 +1884,51 @@ public class DialogUrlLink extends MyDialogBottom {
                     }
                 });
             }
+        }
+    }
+
+    /** Load the long-pressed image's title, falling back to alt. */
+    public final void S() {
+        if (this.d1 != null || this.e1 || !this.l0 || TextUtils.isEmpty(this.f0) || this.a0 == null) {
+            return;
+        }
+        WebNestView webNestView = null;
+        DialogWebView dialogWebView = this.a0.c7;
+        if (dialogWebView != null) {
+            webNestView = dialogWebView.J0;
+        }
+        if (webNestView == null) {
+            webNestView = this.a0.I2;
+        }
+        if (webNestView == null) {
+            return;
+        }
+        this.e1 = true;
+        String js = "(function(){var src=" + JSONObject.quote(this.f0)
+                + ";function cap(el){if(!el)return '';try{var t=(el.getAttribute('title')||'').trim();if(t)return t;return (el.getAttribute('alt')||'').trim();}catch(e){return '';}}function same(el){if(!el||!src)return false;try{if(el.currentSrc===src||el.src===src)return true;if((el.getAttribute('src')||'')===src)return true;}catch(e){}return false;}var n=document.querySelectorAll('img,input[type=image]'),i,el,h=null;for(i=0;i<n.length;i++){el=n[i];try{if(el.matches&&el.matches(':hover'))h=el;}catch(e){}if(same(el))return cap(el);}if(h)return cap(h);return '';})();";
+        try {
+            webNestView.evaluateJavascript(js, new ValueCallback<String>() { // from class: com.mycompany.app.dialog.DialogUrlLink.40
+                @Override
+                public final void onReceiveValue(String str) {
+                    if (TextUtils.isEmpty(str) || "null".equals(str) || "undefined".equals(str)) {
+                        str = "";
+                    } else {
+                        str = MainUtil.X6(str);
+                        if (TextUtils.isEmpty(str)) {
+                            str = "";
+                        }
+                    }
+                    DialogUrlLink dialogUrlLink = DialogUrlLink.this;
+                    if (dialogUrlLink.v0 == null) {
+                        return;
+                    }
+                    dialogUrlLink.d1 = str;
+                    if (dialogUrlLink.x0 != null && dialogUrlLink.x0.getVisibility() == 0 && dialogUrlLink.y0 != null) {
+                        dialogUrlLink.y0.setText(TextUtils.isEmpty(str) ? dialogUrlLink.g0 : str);
+                    }
+                }
+            });
+        } catch (Exception unused) {
         }
     }
 
@@ -2315,6 +2366,8 @@ public class DialogUrlLink extends MyDialogBottom {
         this.h0 = null;
         this.i0 = null;
         this.j0 = null;
+        this.d1 = null;
+        this.e1 = false;
         this.y0 = null;
         this.C0 = null;
         this.D0 = null;
