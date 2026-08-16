@@ -1,7 +1,7 @@
 === Information
-- APK path: /app/soul-browser-2.0.2-2000002.apk
-- APK sum: 3186c1c3957ff876846ed82c843cb5e3ab2db5028a2c70443a5eaa5abdcb39ec
-- App version: 2.0.2
+- APK path: /app/soul-browser-2.0.0-rc.2-2000002.apk
+- APK sum: dcd22d4dcf26a8ab7bb869752f819a3f4bec0805b13cc879c8a59838975e09a2
+- App version: 2.0.0-rc.2
 - App version code: 2000002
 - App UID: 91DED14CF40849E27C614F4E2A9F1624D24A3229
 - App name: Soul2 Browser
