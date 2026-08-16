@@ -35,6 +35,8 @@ but also extensively tested, both in emulator automatically and on a real phone 
 |        ![](./screenshots/1_purchase.webp)        |        ![](./screenshots/2_dark_theme.webp)        | ![](./screenshots/3_display_settings.webp) |
 | :new: **Tab & URL long-press menu improvements** | :hammer_and_wrench: **YouTube Picture-in-Picture** |    :hammer_and_wrench: **JS downloads**    |
 |     ![](./screenshots/4_tab_long_press.webp)     |       ![](./screenshots/5_YouTube_PiP.webp)        |   ![](./screenshots/6_JS_downloads.webp)   |
+|             :new: **Eruda DevTools**             |         :new: **Image `title`/`alt` text**         |                                            |
+|        ![](./screenshots/7_DevTools.webp)        |     ![](./screenshots/8_image_title_text.webp)     |                                            |
 
 ## Exclusive features
 
@@ -111,6 +113,12 @@ The opposite, however, is not possible : the webview API does not allow having m
 
 **Tab homepage :** In the fashion of Zen Browser's pinned tabs, pin tabs to a specific homepage by long-pressing the new *Homepage* button, then simple-click it to automatically navigate back to it. [Implemented in `ef6d47f`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/ef6d47fc9d31152ca4e1187e83e3637a8ba93afc).
 
+### Tab list improvements
+
+**Copy multiple tab URLs :** copy a few or all tabs' URLs as a newline-separated list to the clipboard. [Implemented in `bef3fd9`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/bef3fd901b3101840deedc1c8b4c85acd4bec2bc).
+
+**Range selection :** select a tab, then long-press another, to automatically select all in between. [Implemented in `a445b61`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/a445b61e55ee296a58390445e0f848828c4d6aa2).
+
 ### Misc
 
 **Default tab group color :** was hard-coded to red, now customizable in settings. [Implemented in `a0499b3`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/a0499b37a5530a6f980e7a1f5e8a387d3889ccdb).
@@ -118,6 +126,14 @@ The opposite, however, is not possible : the webview API does not allow having m
 **Default image link long-press menu tab :** was hard-coded to whatever was last used, now customizable in settings. [Implemented in `afa8916`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/afa8916246d171161057bdc769646b3130ded8b6).
 
 **Full timestamps in history :** With hours, minutes and seconds. Implemented in [`04b85de`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/04b85de53a4fb0169c0e28968ef6bc5ef79a3e9f).
+
+**URL bar long-press items toggling & sorting :** same as tab bar. [Implemented in `977e078`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/977e07877f820e628533156f00b056b78c20a2d4).
+
+**Eruda DevTools :** knockoff element inspector, network logging & JS console, powered by [Eruda](https://github.com/liriliri/eruda). [Implemented in `0200adc`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/0200adc5a111e9648cf1d51c8738bef1e0637a62).
+
+**Advanced option to disable last state restoration :** prevents webapps from showing outdated information when loading after suspension or restart.  [Implemented in `c3f57ee`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/c3f57ee4ea46b0632f4f65ff36169b1c5ef7c361).
+
+**Image `title`/`alt` text on long-press ([#80](https://github.com/SoulBrowser/SoulBrowser/issues/80)) :** was hard-coded to the image's URL, now provides a more useful description when available. [Implemented in `101b5f2`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/101b5f21a0698e46a9f4972b32b3c0321f775657).
 
 ## Exclusive bugfixes
 
