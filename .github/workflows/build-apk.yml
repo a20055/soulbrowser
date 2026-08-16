@@ -47,13 +47,29 @@ jobs:
         run: |
           set -euo pipefail
           VERSION="$(tr -d '[:space:]' < VERSION)"
-          if [[ ! "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
-            echo "VERSION must be MAJOR.MINOR.PATCH, got: ${VERSION}" >&2
+          # Accept MAJOR.MINOR.PATCH or MAJOR.MINOR.PATCH-rc.N (N = 1..98).
+          if [[ ! "$VERSION" =~ ^([0-9]+)\.([0-9]+)\.([0-9]+)(-rc\.([0-9]+))?$ ]]; then
+            echo "VERSION must be MAJOR.MINOR.PATCH or MAJOR.MINOR.PATCH-rc.N, got: ${VERSION}" >&2
             exit 1
           fi
 
-          IFS=. read -r MAJOR MINOR PATCH <<< "$VERSION"
-          VERSION_CODE_BASE=$((MAJOR * 1000000 + MINOR * 1000 + PATCH))
+          MAJOR="${BASH_REMATCH[1]}"
+          MINOR="${BASH_REMATCH[2]}"
+          PATCH="${BASH_REMATCH[3]}"
+          RC="${BASH_REMATCH[5]:-}"
+
+          # Encode so X.Y.Z-rc.N < X.Y.Z, with room for patch/minor:
+          #   MAJOR*1_000_000 + MINOR*10_000 + PATCH*100 + (RC or 99)
+          VERSION_CODE_BASE=$((MAJOR * 1000000 + MINOR * 10000 + PATCH * 100))
+          if [[ -n "$RC" ]]; then
+            if (( 10#${RC} < 1 || 10#${RC} > 98 )); then
+              echo "RC number must be between 1 and 98, got: ${RC}" >&2
+              exit 1
+            fi
+            VERSION_CODE_BASE=$((VERSION_CODE_BASE + 10#${RC}))
+          else
+            VERSION_CODE_BASE=$((VERSION_CODE_BASE + 99))
+          fi
 
           if [[ "${{ github.ref }}" == "refs/heads/main" ]]; then
             VERSION_NAME="$VERSION"
