@@ -82,11 +82,15 @@
     return-void
 
     :cond_3
-    const-string p2, "https://git.kaki87.net/VibedByKaKi/soul-browser"
+    invoke-static {p1}, Lcom/mycompany/app/main/MainUtil;->c4(Landroid/content/Context;)Ljava/lang/String;
 
-    sget p4, Lnet/kaki87/soul2/R$string;->app_ver:I
+    move-result-object p3
 
-    invoke-virtual {p1, p2, p4, p3}, Lcom/mycompany/app/setting/SettingInfo;->P0(Ljava/lang/String;IZ)V
+    sget p4, Lnet/kaki87/soul2/R$string;->copied_clipboard:I
+
+    const-string p2, "Copied text"
+
+    invoke-static {p4, p1, p2, p3}, Lcom/mycompany/app/main/MainUtil;->s(ILandroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
 .end method
