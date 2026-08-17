@@ -35,8 +35,8 @@ but also extensively tested, both in emulator automatically and on a real phone 
 |        ![](./screenshots/1_purchase.webp)        |        ![](./screenshots/2_dark_theme.webp)        | ![](./screenshots/3_display_settings.webp) |
 | :new: **Tab & URL long-press menu improvements** | :hammer_and_wrench: **YouTube Picture-in-Picture** |    :hammer_and_wrench: **JS downloads**    |
 |     ![](./screenshots/4_tab_long_press.webp)     |       ![](./screenshots/5_YouTube_PiP.webp)        |   ![](./screenshots/6_JS_downloads.webp)   |
-|             :new: **Eruda DevTools**             |         :new: **Image `title`/`alt` text**         |                                            |
-|        ![](./screenshots/7_DevTools.webp)        |     ![](./screenshots/8_image_title_text.webp)     |                                            |
+|             :new: **Eruda DevTools**             |         :new: **Image `title`/`alt` text**         |         :new: **Cloudflare WARP**          |
+|        ![](./screenshots/7_DevTools.webp)        |     ![](./screenshots/8_image_title_text.webp)     | ![](./screenshots/9_Cloudflare_WARP.webp)  |
 
 ## Exclusive features
 
