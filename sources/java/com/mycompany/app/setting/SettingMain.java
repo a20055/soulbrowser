@@ -439,6 +439,7 @@ public class SettingMain extends SettingActivity {
         arrayList.addAll(arrayList23);
         ArrayList arrayList24 = new ArrayList();
         arrayList24.add(new SettingListAdapter.SettingItem(context, 33, 1, R.string.app_ver, 0, (String) null));
+        arrayList24.add(new SettingListAdapter.SettingItem(context, 33, 7, R.string.webview_ver, 0, (String) null));
         arrayList24.add(new SettingListAdapter.SettingItem(context, 33, 2, R.string.source_code, 0, (String) null));
         arrayList24.add(new SettingListAdapter.SettingItem(context, 33, 3, R.string.bug_tracker, 0, (String) null));
         arrayList24.add(new SettingListAdapter.SettingItem(context, 33, 4, R.string.license, 0, (String) null));

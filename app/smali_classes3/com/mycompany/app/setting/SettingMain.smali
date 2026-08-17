@@ -5381,6 +5381,16 @@
     .line 2789
     invoke-virtual {v8, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
+    new-instance v0, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
+
+    sget v4, Lnet/kaki87/soul2/R$string;->webview_ver:I
+
+    const/4 v3, 0x7
+
+    invoke-direct/range {v0 .. v6}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(Landroid/content/Context;IIIILjava/lang/String;)V
+
+    invoke-virtual {v8, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 2790
     .line 2791
     .line 2792

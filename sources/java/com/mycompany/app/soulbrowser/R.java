@@ -6905,6 +6905,7 @@ public final class R {
         public static int web_page = 0x7f12056b;
         public static int web_stream = 0x7f12056c;
         public static int web_title = 0x7f12056d;
+        public static int webview_ver = 0x7f1205a7;
         public static int website0 = 0x7f12056e;
         public static int website1 = 0x7f12056f;
         public static int website10 = 0x7f120570;

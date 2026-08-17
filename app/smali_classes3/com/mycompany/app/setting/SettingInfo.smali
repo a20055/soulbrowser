@@ -60,6 +60,21 @@
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
+    # WebView version (id=7)
+    new-instance v1, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
+
+    sget v4, Lnet/kaki87/soul2/R$string;->webview_ver:I
+
+    invoke-static {}, Lcom/mycompany/app/setting/SettingInfo;->R0()Ljava/lang/String;
+
+    move-result-object v5
+
+    const/4 v6, 0x7
+
+    invoke-direct {v1, v6, v4, v5, v2}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IILjava/lang/String;I)V
+
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     # Source code (id=2)
     new-instance v4, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
 
@@ -138,6 +153,64 @@
     invoke-virtual {v0, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     return-object v0
+.end method
+
+.method public static R0()Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v1, 0x1a
+
+    if-lt v0, v1, :cond_0
+
+    invoke-static {}, Landroidx/webkit/internal/ApiHelperForO;->a()Landroid/content/pm/PackageInfo;
+
+    move-result-object v0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-static {}, Landroidx/webkit/WebViewCompat;->a()Landroid/content/pm/PackageInfo;
+
+    move-result-object v0
+
+    :goto_0
+    if-eqz v0, :cond_1
+
+    iget-object v0, v0, Landroid/content/pm/PackageInfo;->versionName:Ljava/lang/String;
+
+    if-eqz v0, :cond_1
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-object v0
+
+    :catch_0
+    :cond_1
+    const-string v0, ""
+
+    return-object v0
+.end method
+
+.method public final S0()V
+    .locals 2
+
+    :try_start_0
+    new-instance v0, Landroid/content/Intent;
+
+    const-string v1, "android.settings.WEBVIEW_SETTINGS"
+
+    invoke-direct {v0, v1}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, v0}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
+    :try_end_0
+    .catch Landroid/content/ActivityNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    return-void
 .end method
 
 .method public final Q0(Ljava/lang/String;)V

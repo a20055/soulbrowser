@@ -1,10 +1,15 @@
 package com.mycompany.app.setting;
 
+import android.content.ActivityNotFoundException;
 import android.content.DialogInterface;
 import android.content.Intent;
+import android.content.pm.PackageInfo;
+import android.os.Build;
 import android.os.Bundle;
 import android.os.Handler;
 import android.view.View;
+import androidx.webkit.WebViewCompat;
+import androidx.webkit.internal.ApiHelperForO;
 import com.mycompany.app.dialog.DialogGreeting;
 import com.mycompany.app.dialog.DialogWebVie2;
 import com.mycompany.app.dialog.DialogWebView;
@@ -28,12 +33,36 @@ public class SettingInfo extends SettingActivity {
         ArrayList arrayList = new ArrayList();
         arrayList.add(new SettingListAdapter.SettingItem(0, true));
         arrayList.add(new SettingListAdapter.SettingItem(1, R.string.app_ver, MainUtil.c4(this.f1), 1));
+        arrayList.add(new SettingListAdapter.SettingItem(7, R.string.webview_ver, R0(), 0));
         arrayList.add(new SettingListAdapter.SettingItem(2, R.string.source_code, 0, 0, 0));
         arrayList.add(new SettingListAdapter.SettingItem(3, R.string.bug_tracker, 0, 0, 0));
         arrayList.add(new SettingListAdapter.SettingItem(4, R.string.license, 0, 0, 2));
         arrayList.add(new SettingListAdapter.SettingItem(5, false));
         arrayList.add(new SettingListAdapter.SettingItem(6, 0, getString(R.string.soul2_info_text), false, 3));
         return arrayList;
+    }
+
+    public static String R0() {
+        try {
+            PackageInfo packageInfo;
+            if (Build.VERSION.SDK_INT >= 26) {
+                packageInfo = ApiHelperForO.a();
+            } else {
+                packageInfo = WebViewCompat.a();
+            }
+            if (packageInfo != null && packageInfo.versionName != null) {
+                return packageInfo.versionName;
+            }
+        } catch (Exception unused) {
+        }
+        return "";
+    }
+
+    public final void S0() {
+        try {
+            startActivity(new Intent("android.settings.WEBVIEW_SETTINGS"));
+        } catch (ActivityNotFoundException | Exception unused) {
+        }
     }
 
     public final void Q0(String str) {
@@ -182,13 +211,16 @@ public class SettingInfo extends SettingActivity {
                                     SettingInfo settingInfo3 = SettingInfo.this;
                                     settingInfo3.getClass();
                                     if (i3 == 1) {
-                                        settingInfo3.P0("https://git.kaki87.net/VibedByKaKi/soul-browser", R.string.app_ver, true);
+                                        String c4 = MainUtil.c4(settingInfo3);
+                                        MainUtil.s(R.string.copied_clipboard, settingInfo3, "Copied text", c4);
                                     } else if (i3 == 2) {
                                         settingInfo3.P0("https://git.kaki87.net/VibedByKaKi/soul-browser", R.string.source_code, true);
                                     } else if (i3 == 3) {
                                         settingInfo3.P0("https://github.com/SoulBrowser/SoulBrowser/issues", R.string.bug_tracker, true);
                                     } else if (i3 == 4) {
                                         settingInfo3.startActivity(new Intent(settingInfo3.f1, (Class<?>) SettingInfoLicenseList.class));
+                                    } else if (i3 == 7) {
+                                        settingInfo3.S0();
                                     }
                                 }
                             });

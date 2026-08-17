@@ -2212,6 +2212,8 @@
 
 .field public static web_title:I = 0x7f12056d
 
+.field public static webview_ver:I = 0x7f1205a7
+
 .field public static website0:I = 0x7f12056e
 
 .field public static website1:I = 0x7f12056f

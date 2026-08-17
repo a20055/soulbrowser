@@ -48,6 +48,15 @@
 
     if-eq p2, p4, :cond_0
 
+    const/4 p4, 0x7
+
+    if-eq p2, p4, :cond_4
+
+    return-void
+
+    :cond_4
+    invoke-virtual {p1}, Lcom/mycompany/app/setting/SettingInfo;->S0()V
+
     return-void
 
     :cond_0

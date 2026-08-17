@@ -1393,6 +1393,7 @@ Please try again later."</string>
     <string name="web_page_dark_info">When set to Light, global web page display cannot be overriden for specific sites.</string>
     <string name="web_stream">(Web streaming)</string>
     <string name="web_title">Web</string>
+    <string name="webview_ver">WebView version</string>
     <string name="website0">https://developers.google.com/speed/public-dns</string>
     <string name="website1">https://cloudflare-dns.com</string>
     <string name="website10">https://faelix.net/ref/dns</string>
