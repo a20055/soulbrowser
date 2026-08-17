@@ -192,15 +192,15 @@ In Soul, this translates into the inability to interact with pages (as if frozen
 
 ## Project structure
 
-| Path                 | Description                                                                              |
-|----------------------|------------------------------------------------------------------------------------------|
-| `app/`               | Apktool decompilation (smali + resources). This is the buildable source.                 |
-| `sources/java/`      | JADX-decompiled Java sources for reference and readability.                              |
-| `sources/resources/` | JADX-extracted resources.                                                                |
-| `original-dex/`      | Original `classes2.dex` (Java 8+ desugar libs; apktool cannot recompile these reliably). |
-| `splits/`            | Split APK configs (native libs, density) from the original XAPK bundle.                  |
-| `scripts/build.sh`   | Local and CI build script.                                                               |
-| `native/soulamz/`    | Go wrapper around unofficial amz WARP HTTP proxy (built to `bundled-warp/`).             |
+| Path                    | Description                                                                                 |
+|-------------------------|---------------------------------------------------------------------------------------------|
+| `app/`                  | Apktool decompilation (smali + resources). This is the buildable source.                    |
+| `sources/java/`         | JADX-decompiled Java sources for reference and readability.                                 |
+| `sources/resources/`    | JADX-extracted resources.                                                                   |
+| `original-dex/`         | Original `classes2.dex` (Java 8+ desugar libs; apktool cannot recompile these reliably).    |
+| `splits/`               | Split APK configs (native libs, density) from the original XAPK bundle.                     |
+| `scripts/build.sh`      | Local and CI build script.                                                                  |
+| `native/soulamz/`       | Go wrapper around unofficial amz WARP HTTP proxy (built to `bundled-warp/`).                |
 | `sources/warp-runtime/` | Java helpers for WARP prefs, ProxyController, and settings UI (injected as `classes7.dex`). |
 
 ## Build
