@@ -99,6 +99,16 @@ Disable force-dark specifically for websites that are already dark (or look bad 
 
 The opposite, however, is not possible : the webview API does not allow having most websites light by default and a few exceptionally dark.
 
+### Cloudflare WARP
+
+Routes HTTP requests for page loading & file downloading through Cloudflare's VPN & DNS service, increases safety on public networks and bypasses ISP blocks.
+
+⚠️ Does not, however, reliably hide your IP (WebRTC, etc.), bypass geographic restrictions, nor even allow choosing the egress location.
+
+If using AdGuard or other VPN-level content blockers, whitelist Soul for use with WARP.
+
+Powered by [skye-z/amz](https://github.com/skye-z/amz). [Implemented in `d1ec2a8`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/d1ec2a89ea136a72499fc6f13e402e3db358d740).
+
 ### Page preview improvements
 
 **Links & image long-press menu :** was completely unavailable in preview mode, now is. [Implemented in `5f3e8d4`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/5f3e8d49c082209b38ae848ab029e8f511c1b307)
@@ -136,8 +146,6 @@ The opposite, however, is not possible : the webview API does not allow having m
 **Advanced option to disable last state restoration :** prevents webapps from showing outdated information when loading after suspension or restart.  [Implemented in `c3f57ee`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/c3f57ee4ea46b0632f4f65ff36169b1c5ef7c361).
 
 **Image `title`/`alt` text on long-press ([#80](https://github.com/SoulBrowser/SoulBrowser/issues/80)) :** was hard-coded to the image's URL, now provides a more useful description when available. [Implemented in `101b5f2`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/101b5f21a0698e46a9f4972b32b3c0321f775657).
-
-**Unofficial Cloudflare WARP (WebView-only) :** Settings → WARP routes page traffic through a local HTTP CONNECT proxy backed by [amz](https://github.com/skye-z/amz). Mutually exclusive with the built-in DNS VPN. Downloads and torrents are not proxied. Not affiliated with Cloudflare; the registration API may change. Rebuild the native helper with `./scripts/build-soulamz.sh` when needed.
 
 ## Exclusive bugfixes
 
