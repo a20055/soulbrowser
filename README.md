@@ -115,6 +115,8 @@ Powered by [skye-z/amz](https://github.com/skye-z/amz). [Implemented in `d1ec2a8
 
 **URL bar location :** was hard-coded at the top, can now be at the bottom, or even inline with icon-only *close* & *new tab* buttons. [Implemented in `0f2b1c0`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/0f2b1c0c220ba5dad6bbd7f907f6e115e3def571).
 
+**New tab without reload :** the Preview *New tab* button now keeps the existing WebView instead of opening the URL in a fresh tab.
+
 ### Tab bar long-press menu improvements
 
 **Items toggling & sorting :** toggle tab long-press menu items just like link/image long-press menu items. [Implemented in `862ec31`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/862ec3199560563accea16f3554dff1d1616ae35) [and `c258d50`](https://github.com/KaKi87/soul-browser/commit/c258d50e941e218beb26ef179ffeec5472a8e4ac).

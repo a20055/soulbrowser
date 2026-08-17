@@ -1917,22 +1917,18 @@ public class DialogWebView extends MyDialogBottom {
                                     WebNestView webNestView;
                                     DialogWebView dialogWebView3 = DialogWebView.this;
                                     DialogWebListener dialogWebListener = dialogWebView3.d0;
-                                    if (dialogWebListener != null && (webNestView = dialogWebView3.J0) != null) {
-                                        if (dialogWebView3.g0 != 1) {
-                                            dialogWebListener.a(3, dialogWebView3.i0, webNestView.getTitle());
-                                            return;
+                                    // Promote the Preview WebView into a tab instead of opening
+                                    // the URL again (which reloads the page).
+                                    if (dialogWebListener != null && (webNestView = dialogWebView3.J0) != null && !dialogWebView3.T0) {
+                                        dialogWebView3.T0 = true;
+                                        try {
+                                            dialogWebView3.I0.removeView(webNestView);
+                                            WebNestView webNestView2 = dialogWebView3.J0;
+                                            dialogWebView3.J0 = null;
+                                            dialogWebView3.d0.d(webNestView2, webNestView2.getUrl());
+                                        } catch (Exception unused) {
                                         }
-                                        if (!dialogWebView3.T0) {
-                                            dialogWebView3.T0 = true;
-                                            try {
-                                                dialogWebView3.I0.removeView(webNestView);
-                                                WebNestView webNestView2 = dialogWebView3.J0;
-                                                dialogWebView3.J0 = null;
-                                                dialogWebView3.d0.d(webNestView2, webNestView2.getUrl());
-                                            } catch (Exception unused) {
-                                            }
-                                            dialogWebView3.T0 = false;
-                                        }
+                                        dialogWebView3.T0 = false;
                                     }
                                 }
                             });

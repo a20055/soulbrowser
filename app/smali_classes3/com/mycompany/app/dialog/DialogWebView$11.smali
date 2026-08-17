@@ -30,7 +30,7 @@
 
 # virtual methods
 .method public final onClick(Landroid/view/View;)V
-    .locals 4
+    .locals 3
 
     .line 1
     iget-object p1, p0, Lcom/mycompany/app/dialog/DialogWebView$11;->c:Lcom/mycompany/app/dialog/DialogWebView;
@@ -41,7 +41,7 @@
 
     .line 4
     .line 5
-    if-eqz v0, :cond_3
+    if-eqz v0, :cond_2
 
     .line 6
     .line 7
@@ -57,54 +57,22 @@
 
     .line 12
     :cond_0
-    iget v2, p1, Lcom/mycompany/app/dialog/DialogWebView;->g0:I
+    iget-boolean v0, p1, Lcom/mycompany/app/dialog/DialogWebView;->T0:Z
 
     .line 13
     .line 14
-    const/4 v3, 0x1
+    if-eqz v0, :cond_1
 
     .line 15
-    if-eq v2, v3, :cond_1
-
     .line 16
-    .line 17
-    iget-object p1, p1, Lcom/mycompany/app/dialog/DialogWebView;->i0:Ljava/lang/String;
-
-    .line 18
-    .line 19
-    invoke-virtual {v1}, Lcom/mycompany/app/web/WebNestView;->getTitle()Ljava/lang/String;
-
-    .line 20
-    .line 21
-    .line 22
-    move-result-object v1
-
-    .line 23
-    const/4 v2, 0x3
-
-    .line 24
-    invoke-interface {v0, v2, p1, v1}, Lcom/mycompany/app/dialog/DialogWebView$DialogWebListener;->a(ILjava/lang/String;Ljava/lang/String;)V
-
-    .line 25
-    .line 26
-    .line 27
-    return-void
-
-    .line 28
-    :cond_1
-    iget-boolean v0, p1, Lcom/mycompany/app/dialog/DialogWebView;->T0:Z
-
-    .line 29
-    .line 30
-    if-eqz v0, :cond_2
-
-    .line 31
-    .line 32
     goto :goto_0
 
-    .line 33
-    :cond_2
-    iput-boolean v3, p1, Lcom/mycompany/app/dialog/DialogWebView;->T0:Z
+    .line 17
+    :cond_1
+    const/4 v0, 0x1
+
+    .line 18
+    iput-boolean v0, p1, Lcom/mycompany/app/dialog/DialogWebView;->T0:Z
 
     .line 34
     .line 35
@@ -156,7 +124,7 @@
 
     .line 56
     .line 57
-    :cond_3
+    :cond_2
     :goto_0
     return-void
 .end method
