@@ -400,6 +400,10 @@
     if-eqz p3, :cond_c
 
     .line 178
+    iget-object v0, v1, Lcom/mycompany/app/setting/CastActivity;->f1:Landroid/content/Context;
+
+    invoke-static {v0}, Lcom/mycompany/app/warp/WarpController;->disableIfNeeded(Landroid/content/Context;)V
+
     .line 179
     invoke-virtual {v1, v2, v2}, Lcom/mycompany/app/setting/SettingVpn;->S0(IZ)V
 

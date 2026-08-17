@@ -346,6 +346,26 @@
     .line 154
     return-void
 
+    :pswitch_warp
+    new-instance p2, Landroid/content/Intent;
+
+    iget-object v0, p1, Lcom/mycompany/app/setting/CastActivity;->f1:Landroid/content/Context;
+
+    const-class v1, Lcom/mycompany/app/warp/SettingWarp;
+
+    invoke-direct {p2, v0, v1}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
+    if-eqz p3, :cond_warp
+
+    invoke-virtual {p2, v5, v6}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Z)Landroid/content/Intent;
+
+    invoke-virtual {p2, v4, p4}, Landroid/content/Intent;->putExtra(Ljava/lang/String;I)Landroid/content/Intent;
+
+    :cond_warp
+    invoke-virtual {p1, p2}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
+
+    return-void
+
     .line 155
     :pswitch_6
     new-instance p2, Landroid/content/Intent;
@@ -1553,5 +1573,6 @@
         :pswitch_3
         :pswitch_2
         :pswitch_1
+        :pswitch_warp
     .end packed-switch
 .end method

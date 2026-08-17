@@ -5278,6 +5278,12 @@
     <public type="string" name="vpn_ip_guide_1" id="0x7f120563" />
     <public type="string" name="vpn_ip_guide_2" id="0x7f120564" />
     <public type="string" name="vpn_server" id="0x7f120565" />
+    <public type="string" name="warp" id="0x7f1205a1" />
+    <public type="string" name="warp_active" id="0x7f1205a2" />
+    <public type="string" name="warp_deactive" id="0x7f1205a3" />
+    <public type="string" name="warp_info" id="0x7f1205a4" />
+    <public type="string" name="warp_need_proxy_feature" id="0x7f1205a5" />
+    <public type="string" name="warp_ip" id="0x7f1205a6" />
     <public type="string" name="wait_retry" id="0x7f120566" />
     <public type="string" name="waiting" id="0x7f120567" />
     <public type="string" name="watermark_label_prefix" id="0x7f120568" />

@@ -189,6 +189,23 @@ else
   echo "warning: OCR runtime installer dex missing"
 fi
 
+WARP_DEX="${ROOT_DIR}/tools/warp-runtime/classes_warp.dex"
+if [[ ! -f "${WARP_DEX}" ]]; then
+  echo "Compiling WARP runtime..."
+  "${ROOT_DIR}/scripts/compile-warp-runtime.sh"
+fi
+if [[ -f "${WARP_DEX}" ]]; then
+  echo "Injecting WARP runtime dex (classes7.dex)..."
+  (
+    STAGE="$(mktemp -d)"
+    cp -f "${WARP_DEX}" "${STAGE}/classes7.dex"
+    (cd "${STAGE}" && zip -q -0 -j "${MERGED_APK}" classes7.dex)
+    rm -rf "${STAGE}"
+  )
+else
+  echo "warning: WARP runtime dex missing"
+fi
+
 if [[ -d "${SPLITS_DIR}" ]]; then
   echo "Merging native libraries from split APKs..."
   TMP_DIR="$(mktemp -d)"
@@ -210,6 +227,29 @@ if [[ -d "${SPLITS_DIR}" ]]; then
     echo "  warning: no native libraries found in splits/"
   fi
   rm -rf "${TMP_DIR}"
+fi
+
+BUNDLED_WARP_DIR="${ROOT_DIR}/bundled-warp"
+SOULAMZ_SO="${BUNDLED_WARP_DIR}/lib/arm64-v8a/libsoulamz.so"
+SOULAMZ_SRC="${ROOT_DIR}/native/soulamz/main.go"
+need_soulamz_build=0
+if [[ ! -f "${SOULAMZ_SO}" ]]; then
+  need_soulamz_build=1
+elif [[ -f "${SOULAMZ_SRC}" && "${SOULAMZ_SRC}" -nt "${SOULAMZ_SO}" ]]; then
+  need_soulamz_build=1
+fi
+if [[ "${need_soulamz_build}" -eq 1 ]]; then
+  if [[ -x "${ROOT_DIR}/scripts/build-soulamz.sh" ]] && command -v go >/dev/null 2>&1; then
+    echo "Building soulamz native binaries..."
+    "${ROOT_DIR}/scripts/build-soulamz.sh"
+  fi
+fi
+if [[ -d "${BUNDLED_WARP_DIR}/lib" ]]; then
+  echo "Merging soulamz native libraries..."
+  (cd "${BUNDLED_WARP_DIR}" && zip -q -r "${MERGED_APK}" lib/)
+  find "${BUNDLED_WARP_DIR}/lib" -type f -name 'libsoulamz.so' | sed 's|.*/lib/|    lib/|'
+else
+  echo "warning: bundled-warp/lib missing; WARP proxy binary will be unavailable"
 fi
 
 # Signing: prefer SOUL_* env vars (CI/release). Local builds fall back to a

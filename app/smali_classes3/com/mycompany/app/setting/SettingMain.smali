@@ -6498,7 +6498,7 @@
 
     .line 381
     .line 382
-    invoke-direct {v1, v6, v4, v5, v11}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIII)V
+    invoke-direct {v1, v6, v4, v5, v2}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIII)V
 
     .line 383
     .line 384
@@ -6506,6 +6506,18 @@
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 386
+    new-instance v1, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
+
+    sget v4, Lnet/kaki87/soul2/R$string;->warp:I
+
+    sget v5, Lnet/kaki87/soul2/R$drawable;->outline_vpn_key_dark_24:I
+
+    const/16 v6, 0x22
+
+    invoke-direct {v1, v6, v4, v5, v11}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIII)V
+
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 387
     .line 388
     new-instance v1, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
@@ -7174,11 +7186,23 @@
 
     .line 803
     .line 804
-    invoke-direct {v1, v6, v4, v5, v11}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIII)V
+    invoke-direct {v1, v6, v4, v5, v2}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIII)V
 
     .line 805
     .line 806
     .line 807
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    new-instance v1, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
+
+    sget v4, Lnet/kaki87/soul2/R$string;->warp:I
+
+    sget v5, Lnet/kaki87/soul2/R$drawable;->outline_vpn_key_black_24:I
+
+    const/16 v6, 0x22
+
+    invoke-direct {v1, v6, v4, v5, v11}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IIII)V
+
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 808

@@ -55,7 +55,7 @@
     .line 16
     .line 17
     .line 18
-    invoke-virtual {v4}, Ljava/net/URL;->openConnection()Ljava/net/URLConnection;
+    invoke-static {v4}, Lcom/mycompany/app/warp/WarpAppProxy;->open(Ljava/net/URL;)Ljava/net/URLConnection;
 
     .line 19
     .line 20

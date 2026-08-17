@@ -2182,6 +2182,18 @@
 
 .field public static vpn_server:I = 0x7f120565
 
+.field public static warp:I = 0x7f1205a1
+
+.field public static warp_active:I = 0x7f1205a2
+
+.field public static warp_deactive:I = 0x7f1205a3
+
+.field public static warp_info:I = 0x7f1205a4
+
+.field public static warp_need_proxy_feature:I = 0x7f1205a5
+
+.field public static warp_ip:I = 0x7f1205a6
+
 .field public static wait_retry:I = 0x7f120566
 
 .field public static waiting:I = 0x7f120567

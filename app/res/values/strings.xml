@@ -1377,6 +1377,12 @@ Please try again later."</string>
     <string name="vpn_ip_guide_1">Search results by domain.</string>
     <string name="vpn_ip_guide_2">"If it's not what you want, you can edit it yourself."</string>
     <string name="vpn_server">Server</string>
+    <string name="warp">WARP</string>
+    <string name="warp_active">WARP proxy is active</string>
+    <string name="warp_deactive">WARP is off</string>
+    <string name="warp_info">Routes Soul network traffic through an unofficial Cloudflare WARP HTTP proxy (WebView, downloads, and in-app HTTP). BitTorrent is not included. Other local VPNs (for example AdGuard) can block WARP; whitelist Soul from them if connection fails. Not affiliated with Cloudflare; the connection API may change.</string>
+    <string name="warp_need_proxy_feature">WebView PROXY_OVERRIDE is not available on this device</string>
+    <string name="warp_ip">IP address</string>
     <string name="wait_retry">"Loading…
 Please try again later."</string>
     <string name="waiting">Please wait.</string>

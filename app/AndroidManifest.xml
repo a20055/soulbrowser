@@ -159,6 +159,7 @@
         <activity android:configChanges="fontScale|keyboard|keyboardHidden|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:launchMode="singleTop" android:name="com.mycompany.app.setting.SettingVideoSub" android:windowSoftInputMode="adjustNothing"/>
         <activity android:configChanges="fontScale|keyboard|keyboardHidden|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:launchMode="singleTop" android:name="com.mycompany.app.setting.SettingVideoTap" android:windowSoftInputMode="adjustNothing"/>
         <activity android:configChanges="fontScale|keyboard|keyboardHidden|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:launchMode="singleTop" android:name="com.mycompany.app.setting.SettingVpn" android:windowSoftInputMode="adjustNothing"/>
+        <activity android:configChanges="fontScale|keyboard|keyboardHidden|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:exported="false" android:launchMode="singleTop" android:name="com.mycompany.app.warp.SettingWarp" android:windowSoftInputMode="adjustNothing"/>
         <activity android:configChanges="fontScale|keyboard|keyboardHidden|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:launchMode="singleTop" android:name="com.mycompany.app.setting.SettingWeb" android:windowSoftInputMode="adjustNothing"/>
         <activity android:configChanges="fontScale|keyboard|keyboardHidden|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:launchMode="singleTask" android:name="com.mycompany.app.lock.FingerActivity" android:theme="@style/TranslucentTheme" android:windowSoftInputMode="adjustNothing"/>
         <activity android:configChanges="fontScale|keyboard|keyboardHidden|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:launchMode="singleTask" android:name="com.mycompany.app.lock.PassActivity" android:windowSoftInputMode="adjustResize"/>
@@ -275,6 +276,8 @@
                 <action android:name="android.net.VpnService"/>
             </intent-filter>
         </service>
+        <service android:exported="false" android:foregroundServiceType="dataSync" android:name="com.mycompany.app.warp.WarpProxySvc"/>
+        <provider android:authorities="net.kaki87.soul2.warpinit" android:exported="false" android:initOrder="100" android:name="com.mycompany.app.warp.WarpInitProvider"/>
         <activity android:exported="true" android:launchMode="singleTask" android:name="com.mycompany.app.cast.ExpandedControlsActivity" android:theme="@style/Theme.CastVideosDark">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>

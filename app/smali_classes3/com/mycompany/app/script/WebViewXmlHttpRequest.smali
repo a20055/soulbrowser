@@ -845,7 +845,7 @@
 
     .line 49
     :try_start_1
-    invoke-virtual {v7}, Ljava/net/URL;->openConnection()Ljava/net/URLConnection;
+    invoke-static {v7}, Lcom/mycompany/app/warp/WarpAppProxy;->open(Ljava/net/URL;)Ljava/net/URLConnection;
 
     .line 50
     .line 51

@@ -137,6 +137,8 @@ The opposite, however, is not possible : the webview API does not allow having m
 
 **Image `title`/`alt` text on long-press ([#80](https://github.com/SoulBrowser/SoulBrowser/issues/80)) :** was hard-coded to the image's URL, now provides a more useful description when available. [Implemented in `101b5f2`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/101b5f21a0698e46a9f4972b32b3c0321f775657).
 
+**Unofficial Cloudflare WARP (WebView-only) :** Settings → WARP routes page traffic through a local HTTP CONNECT proxy backed by [amz](https://github.com/skye-z/amz). Mutually exclusive with the built-in DNS VPN. Downloads and torrents are not proxied. Not affiliated with Cloudflare; the registration API may change. Rebuild the native helper with `./scripts/build-soulamz.sh` when needed.
+
 ## Exclusive bugfixes
 
 ### YouTube Picture-in-Picture
@@ -188,6 +190,8 @@ In Soul, this translates into the inability to interact with pages (as if frozen
 | `original-dex/`      | Original `classes2.dex` (Java 8+ desugar libs; apktool cannot recompile these reliably). |
 | `splits/`            | Split APK configs (native libs, density) from the original XAPK bundle.                  |
 | `scripts/build.sh`   | Local and CI build script.                                                               |
+| `native/soulamz/`    | Go wrapper around unofficial amz WARP HTTP proxy (built to `bundled-warp/`).             |
+| `sources/warp-runtime/` | Java helpers for WARP prefs, ProxyController, and settings UI (injected as `classes7.dex`). |
 
 ## Build
 
@@ -205,8 +209,9 @@ The build script:
 2. Syncs `public.xml` resource IDs from the original `R` classes
 3. Rebuilds the base APK from `app/` using Apktool
 4. Injects the original `classes2.dex` desugar libraries
-5. Merges native libraries from ABI split APKs
-6. Signs the APK with apksigner (v1+v2+v3)
+5. Injects OCR / WARP helper dexes (`classes5`–`classes7`)
+6. Merges native libraries from ABI split APKs and `bundled-warp/`
+7. Signs the APK with apksigner (v1+v2+v3)
 
 Local builds sign with a generated `keystore/debug.keystore` (passwords `android` / alias `soulbrowser`) unless you set:
 

@@ -4829,7 +4829,7 @@ public class MainUtil {
         String str4;
         if (!TextUtils.isEmpty(str)) {
             try {
-                HttpURLConnection httpURLConnection = (HttpURLConnection) new URL(str).openConnection();
+                HttpURLConnection httpURLConnection = (HttpURLConnection) com.mycompany.app.warp.WarpAppProxy.open(new URL(str));
                 if (z2) {
                     httpURLConnection.setRequestMethod(HttpMethods.HEAD);
                 }

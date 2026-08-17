@@ -22210,7 +22210,7 @@
     .line 13
     .line 14
     .line 15
-    invoke-virtual {v0}, Ljava/net/URL;->openConnection()Ljava/net/URLConnection;
+    invoke-static {v0}, Lcom/mycompany/app/warp/WarpAppProxy;->open(Ljava/net/URL;)Ljava/net/URLConnection;
 
     .line 16
     .line 17
