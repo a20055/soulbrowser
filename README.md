@@ -18,17 +18,36 @@
 <!-- BEGIN INFO -->
 Soul2 Browser is a decompiled & modded source for [Soul Browser by SoulSoft](https://play.google.com/store/apps/details?id=com.mycompany.app.soulbrowser), which hasn't been updated since v1.4.85 on December 10th, 2025 (since exactly 7 months at "fork" time).
 
-It aims to fix long-standing bugs, add long-awaited features, i.e. make it comfortably usable past its creator's abandonment. Although the [original decompiled code](https://git.kaki87.net/VibedByKaKi/soul-browser/src/commit/550ddb041351ebcf37bfc5fb1d3143aaf178b310) and [the patches](https://git.kaki87.net/VibedByKaKi/soul-browser/commits/branch/main) are both source-available and welcome contributions, they cannot be open source for the simple reason that the original Soul Browser is proprietary, therefore any third-party redistribution (including this one) is illegal, despite the circumstances. Out of respect for the original developer, all changes to the project will remain minimal and faithful to the original works in terms of branding, architecture, interface, experience and features.
-
-The development will mainly address the bug reports & feature requests from [the official bug tracker](https://github.com/SoulBrowser/SoulBrowser/issues) and will be advertised there, requests for Soul2 in particular will also be welcomed there, with the hope that Soul's creator will eventually notice the continued interest shown by the community for their app, and decide to resume maintenance and backport the added improvements, at which point this modding project will have achieved its goal and be terminated.
-
-Think of this as [fanfic](https://en.wikipedia.org/wiki/Fan_fiction).
-
-The app is named Soul2 Browser (`net.kaki87.soul2`) for stable builds and Soul2⁺ Browser (`net.kaki87.soul2.testing`) for testing builds; both support configuration import/export in *Settings* -> *Backup* between each other and the official app.
+- Fixes long-standing bugs & add long-awaited features ;
+- Reports & requests welcome at [the official issue tracker](https://github.com/SoulBrowser/SoulBrowser/issues) ;
+- [Original decompiled code](https://git.kaki87.net/VibedByKaKi/soul-browser/src/commit/550ddb041351ebcf37bfc5fb1d3143aaf178b310) & [patches](https://git.kaki87.net/VibedByKaKi/soul-browser/commits/branch/main) both source-available and welcoming contributions ;
+- Out of respect for the original developer, all changes to the project will remain minimal and faithful to the original works in terms of branding, architecture, interface, experience and features.
+- App is named Soul2 Browser (`net.kaki87.soul2`) for stable builds and Soul2⁺ Browser (`net.kaki87.soul2.testing`) for testing builds; both support configuration import/export in *Settings* -> *Backup* between each other and the official app.
 <!-- END INFO -->
 
 **LLM usage disclosure** : the modding code mostly being [Smali](https://stackoverflow.com/tags/smali/info), i.e. the **assembly language** (barely readable layer above **bytecode**) for Android's "Java", a vast majority of it is LLM-generated,
 but also extensively tested, both in emulator automatically and on a real phone manually, not to mention I'm daily-driving it.
+
+<details>
+<summary>Q&A</summary>
+
+<table>
+<tr><td>
+
+Q: Why "source-available" ?<br>
+A: The repository cannot be open source for the simple reason that the original Soul Browser is proprietary, therefore any third-party redistribution (including this one) is illegal, despite the circumstances.
+
+</td></tr>
+<tr><td>
+
+Q: Why use Soul's bugtracker ?<br>
+A: The hope is Soul's creator will eventually notice the continued interest shown by the community for their app, and decide to resume maintenance and backport the added improvements, at which point this modding project will have achieved its goal and be terminated. Think of this as [fanfic](https://en.wikipedia.org/wiki/Fan_fiction).
+
+</table>
+</td></tr>
+
+</details>
+&nbsp;
 
 |  :new: Ads, trackers & in-app purchases removed  |         :new: Website-specific dark theme          |        :new: More display settings         |
 |:------------------------------------------------:|:--------------------------------------------------:|:------------------------------------------:|
@@ -42,7 +61,10 @@ but also extensively tested, both in emulator automatically and on a real phone 
 
 ### Privacy
 
-All tracking, advertising and in-app purchase services were removed, as per this summarized diff between [the official app's Exodus Privacy report](./exodus_privacy_report_v1.4.85-485.txt) & [the modded one's](./exodus_privacy_report_v2_latest.txt) :
+All tracking, advertising and in-app purchase services were removed, as per this summarized diff between [the official app's Exodus Privacy report](./exodus_privacy_report_v1.4.85-485.txt) & [the modded one's](./exodus_privacy_report_v2_latest.txt).
+
+<details>
+<summary>Diff</summary>
 
 ```diff
 --- v1.4.85
@@ -80,6 +102,8 @@ All tracking, advertising and in-app purchase services were removed, as per this
 - - Google AdMob
 - - OpenTelemetry (OpenCensus, OpenTracing)
 ```
+
+</details>
 
 [Implemented in `94e63e5`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/94e63e5973b587c33f5d41d55a92243e652efec7) [and `f4b02ef`](https://git.kaki87.net/VibedByKaKi/soul-browser/commit/f4b02ef19b6619a7671c1fd2c589f1591a3cd078).
 
