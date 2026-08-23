@@ -30,7 +30,7 @@
 
 # virtual methods
 .method public final run()V
-    .locals 10
+    .locals 11
 
     .line 1
     iget-object v0, p0, Lcom/mycompany/app/web/WebLauncher$1$1;->c:Lcom/mycompany/app/web/WebLauncher$1;
@@ -204,55 +204,105 @@
     .line 83
     .line 84
     .line 85
-    move-result-object v3
+    move-result-object v6
 
     .line 86
-    const-string v5, "text/plain"
+    if-eqz v6, :cond_share_text
 
     .line 87
+    const-string v7, "image/"
+
     .line 88
-    invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v6, v7}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
     .line 89
+    move-result v7
+
     .line 90
+    if-eqz v7, :cond_share_image
+
     .line 91
-    move-result v3
+    :cond_share_text
+    if-eqz v6, :cond_9
 
     .line 92
-    const/4 v5, 0x0
+    const-string v7, "text/"
 
     .line 93
-    if-eqz v3, :cond_9
+    invoke-virtual {v6, v7}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
     .line 94
+    move-result v7
+
     .line 95
-    invoke-virtual {v0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
+    if-eqz v7, :cond_share_get_text
 
     .line 96
+    const-string v7, "message/rfc822"
+
     .line 97
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
     .line 98
-    move-result-object v3
+    move-result v7
 
     .line 99
-    const-string v6, "android.intent.extra.TEXT"
+    if-eqz v7, :cond_share_get_text
 
     .line 100
+    goto :cond_9
+
     .line 101
-    invoke-virtual {v3, v6}, Landroid/content/Intent;->getStringExtra(Ljava/lang/String;)Ljava/lang/String;
+    :cond_share_image
+    invoke-virtual {v0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
 
     .line 102
-    .line 103
-    .line 104
     move-result-object v3
 
+    .line 103
+    const-string v5, "android.intent.extra.STREAM"
+
+    .line 104
+    invoke-virtual {v3, v5}, Landroid/content/Intent;->getParcelableExtra(Ljava/lang/String;)Landroid/os/Parcelable;
+
     .line 105
-    if-nez v3, :cond_2
+    move-result-object v3
 
     .line 106
+    check-cast v3, Landroid/net/Uri;
+
     .line 107
-    goto :goto_1
+    if-eqz v3, :cond_9
 
     .line 108
+    invoke-virtual {v0, v3, v6}, Lcom/mycompany/app/web/WebLauncher;->v0(Landroid/net/Uri;Ljava/lang/String;)V
+
+    .line 109
+    return-void
+
+    .line 110
+    :cond_share_get_text
+    invoke-virtual {v0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
+
+    .line 111
+    move-result-object v3
+
+    .line 112
+    const-string v5, "android.intent.extra.TEXT"
+
+    .line 113
+    invoke-virtual {v3, v5}, Landroid/content/Intent;->getStringExtra(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 114
+    move-result-object v3
+
+    .line 115
+    if-nez v3, :cond_2
+
+    .line 116
+    goto :goto_1
+
+    .line 117
     :cond_2
     invoke-virtual {v3}, Ljava/lang/String;->length()I
 
@@ -374,6 +424,8 @@
 
     .line 160
     :cond_9
+    const/4 v5, 0x0
+
     move-object v3, v5
 
     .line 161

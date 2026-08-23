@@ -8,6 +8,7 @@ import android.os.Handler;
 import com.mycompany.app.main.MainActivity;
 import com.mycompany.app.main.MainApp;
 import com.mycompany.app.main.MainUtil;
+import com.mycompany.app.main.image.MainImagePreview;
 
 /* loaded from: classes3.dex */
 public class WebLauncher extends MainActivity {
@@ -27,7 +28,7 @@ public class WebLauncher extends MainActivity {
                     handler.post(new Runnable() { // from class: com.mycompany.app.web.WebLauncher.1.1
                         @Override // java.lang.Runnable
                         public final void run() {
-                            String c3;
+                            String sharedText;
                             String str;
                             AnonymousClass1 anonymousClass1 = AnonymousClass1.this;
                             WebLauncher webLauncher2 = WebLauncher.this;
@@ -36,49 +37,58 @@ public class WebLauncher extends MainActivity {
                                 int i = WebLauncher.f1;
                                 webLauncher3.getClass();
                                 try {
-                                    String action = webLauncher3.getIntent().getAction();
-                                    boolean booleanExtra = webLauncher3.getIntent().getBooleanExtra("EXTRA_SOUL", false);
+                                    Intent intent = webLauncher3.getIntent();
+                                    String action = intent.getAction();
+                                    boolean booleanExtra = intent.getBooleanExtra("EXTRA_SOUL", false);
                                     if ("android.intent.action.WEB_SEARCH".equals(action)) {
-                                        webLauncher3.u0(MainUtil.q3(webLauncher3.getIntent().getStringExtra("query")), false, booleanExtra);
+                                        webLauncher3.u0(MainUtil.q3(intent.getStringExtra("query")), false, booleanExtra);
                                         return;
                                     }
                                     if ("android.intent.action.SEND".equals(action)) {
-                                        if ("text/plain".equals(webLauncher3.getIntent().getType())) {
-                                            str = webLauncher3.getIntent().getStringExtra("android.intent.extra.TEXT");
-                                            if (str != null) {
-                                                int length = str.length();
+                                        String type = intent.getType();
+                                        if (type != null && type.startsWith("image/")) {
+                                            Uri stream = intent.getParcelableExtra(Intent.EXTRA_STREAM);
+                                            if (stream != null) {
+                                                webLauncher3.v0(stream, type);
+                                                return;
+                                            }
+                                        }
+                                        sharedText = null;
+                                        if (type != null && (type.startsWith("text/") || "message/rfc822".equals(type))) {
+                                            sharedText = intent.getStringExtra(Intent.EXTRA_TEXT);
+                                            if (sharedText != null) {
+                                                int length = sharedText.length();
                                                 int i2 = 8;
                                                 if (length >= 8) {
-                                                    int indexOf = str.indexOf("https://");
+                                                    int indexOf = sharedText.indexOf("https://");
                                                     if (indexOf == -1) {
-                                                        str.indexOf("http://");
+                                                        indexOf = sharedText.indexOf("http://");
                                                         if (indexOf != -1) {
                                                             i2 = 7;
                                                         }
                                                     }
                                                     int i3 = i2 + indexOf;
-                                                    if (i3 < length) {
-                                                        int indexOf2 = str.indexOf(32, i3);
+                                                    if (indexOf != -1 && i3 < length) {
+                                                        int indexOf2 = sharedText.indexOf(32, i3);
                                                         if (indexOf2 > indexOf && indexOf2 < length) {
-                                                            str = str.substring(indexOf, indexOf2);
+                                                            sharedText = sharedText.substring(indexOf, indexOf2);
+                                                        } else {
+                                                            sharedText = sharedText.substring(indexOf);
                                                         }
-                                                        str = str.substring(indexOf);
                                                     }
                                                 }
                                             }
-                                        } else {
-                                            str = null;
                                         }
-                                        webLauncher3.u0(MainUtil.q4(null, str), false, booleanExtra);
+                                        webLauncher3.u0(MainUtil.q4(null, sharedText), false, booleanExtra);
                                         return;
                                     }
-                                    Uri data = webLauncher3.getIntent().getData();
+                                    Uri data = intent.getData();
                                     if (data != null) {
-                                        c3 = data.toString();
+                                        str = data.toString();
                                     } else {
-                                        c3 = WebViewActivity.c3();
+                                        str = WebViewActivity.c3();
                                     }
-                                    webLauncher3.u0(c3, true, booleanExtra);
+                                    webLauncher3.u0(str, true, booleanExtra);
                                 } catch (Exception unused) {
                                     webLauncher3.u0(WebViewActivity.c3(), true, false);
                                 }
@@ -88,6 +98,15 @@ public class WebLauncher extends MainActivity {
                 }
             }
         });
+    }
+
+    public final void v0(Uri uri, String type) {
+        Intent intent = new Intent(Intent.ACTION_VIEW);
+        intent.setDataAndType(uri, type);
+        intent.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+        intent.setClass(this, MainImagePreview.class);
+        startActivity(intent);
+        finish();
     }
 
     public final void u0(String str, boolean z, boolean z2) {
