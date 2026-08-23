@@ -112,6 +112,12 @@
 
 .field public x0:Lcom/mycompany/app/view/MyButtonCheck;
 
+.field public a1:Lcom/mycompany/app/view/MyLineFrame;
+
+.field public b1:Landroidx/appcompat/widget/AppCompatTextView;
+
+.field public c1:Lcom/mycompany/app/view/MyButtonCheck;
+
 .field public y0:Lcom/mycompany/app/view/MyRoundItem;
 
 .field public z0:Landroidx/appcompat/widget/AppCompatTextView;
@@ -2312,6 +2318,8 @@
 
     .line 964
     :cond_3
+    invoke-static {v0}, Lcom/mycompany/app/dialog/DialogBackupSave;->Q(Lcom/mycompany/app/dialog/DialogBackupSave;)V
+
     new-instance v2, Lcom/mycompany/app/dialog/DialogBackupSave$2;
 
     .line 965
@@ -2326,6 +2334,135 @@
     .line 970
     .line 971
     .line 972
+    return-void
+.end method
+
+
+.method public static Q(Lcom/mycompany/app/dialog/DialogBackupSave;)V
+    .locals 9
+
+    if-nez p0, :cond_ok
+
+    return-void
+
+    :cond_ok
+    iget-object v0, p0, Lcom/mycompany/app/dialog/DialogBackupSave;->c0:Landroid/content/Context;
+
+    iget-object v1, p0, Lcom/mycompany/app/dialog/DialogBackupSave;->f0:Landroidx/core/widget/NestedScrollView;
+
+    iget-object v2, p0, Lcom/mycompany/app/dialog/DialogBackupSave;->v0:Lcom/mycompany/app/view/MyRoundItem;
+
+    if-eqz v0, :cond_done
+
+    if-eqz v1, :cond_done
+
+    if-nez v2, :cond_build
+
+    goto :goto_done
+
+    :cond_build
+    const/4 v3, 0x0
+
+    invoke-virtual {v1, v3}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v1
+
+    instance-of v4, v1, Landroid/widget/LinearLayout;
+
+    if-nez v4, :cond_ll
+
+    goto :goto_done
+
+    :cond_ll
+    check-cast v1, Landroid/widget/LinearLayout;
+
+    invoke-virtual {v1, v2}, Landroid/view/ViewGroup;->indexOfChild(Landroid/view/View;)I
+
+    move-result v2
+
+    if-gez v2, :cond_idx
+
+    goto :goto_done
+
+    :cond_idx
+    const/high16 v4, 0x42500000    # 52.0f
+
+    invoke-static {v0, v4}, Lcom/mycompany/app/main/MainUtil;->G(Landroid/content/Context;F)F
+
+    move-result v4
+
+    float-to-int v4, v4
+
+    new-instance v5, Lcom/mycompany/app/view/MyLineFrame;
+
+    invoke-direct {v5, v0}, Lcom/mycompany/app/view/MyLineFrame;-><init>(Landroid/content/Context;)V
+
+    sget v6, Lcom/mycompany/app/main/MainApp;->E1:I
+
+    sget v7, Lcom/mycompany/app/main/MainApp;->F1:I
+
+    invoke-virtual {v5, v6, v3, v7, v3}, Landroid/view/View;->setPaddingRelative(IIII)V
+
+    sget v6, Lcom/mycompany/app/main/MainApp;->E1:I
+
+    invoke-virtual {v5, v6}, Lcom/mycompany/app/view/MyLineFrame;->a(I)V
+
+    const/4 v6, 0x0
+
+    const/4 v7, 0x1
+
+    const/high16 v8, 0x41800000    # 16.0f
+
+    invoke-static {v0, v6, v7, v8}, Lcom/google/android/gms/internal/mlkit_vision_text_common/a;->j(Landroid/content/Context;Landroid/util/AttributeSet;IF)Landroidx/appcompat/widget/AppCompatTextView;
+
+    move-result-object v6
+
+    sget v7, Lnet/kaki87/soul2/R$string;->website_data:I
+
+    const/4 v8, -0x2
+
+    invoke-static {v6, v7, v8, v8}, Lcom/google/android/gms/internal/mlkit_vision_text_common/a;->d(Landroidx/appcompat/widget/AppCompatTextView;III)Landroid/widget/FrameLayout$LayoutParams;
+
+    move-result-object v7
+
+    const v8, 0x800013
+
+    iput v8, v7, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
+
+    invoke-virtual {v5, v6, v7}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    new-instance v7, Lcom/mycompany/app/view/MyButtonCheck;
+
+    invoke-direct {v7, v0}, Lcom/mycompany/app/view/MyButtonCheck;-><init>(Landroid/content/Context;)V
+
+    new-instance v0, Landroid/widget/FrameLayout$LayoutParams;
+
+    sget v8, Lcom/mycompany/app/main/MainApp;->g1:I
+
+    invoke-direct {v0, v8, v8}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
+
+    const v8, 0x800015
+
+    iput v8, v0, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
+
+    invoke-virtual {v5, v7, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    new-instance v0, Landroid/widget/LinearLayout$LayoutParams;
+
+    const/4 v3, -0x1
+
+    invoke-direct {v0, v3, v4}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
+
+    invoke-virtual {v1, v5, v2, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V
+
+    iput-object v5, p0, Lcom/mycompany/app/dialog/DialogBackupSave;->a1:Lcom/mycompany/app/view/MyLineFrame;
+
+    iput-object v6, p0, Lcom/mycompany/app/dialog/DialogBackupSave;->b1:Landroidx/appcompat/widget/AppCompatTextView;
+
+    iput-object v7, p0, Lcom/mycompany/app/dialog/DialogBackupSave;->c1:Lcom/mycompany/app/view/MyButtonCheck;
+
+    :cond_done
+    :goto_done
     return-void
 .end method
 
@@ -2580,6 +2717,15 @@
     .line 122
     if-nez v2, :cond_4
 
+    iget-object v2, p0, Lcom/mycompany/app/dialog/DialogBackupSave;->c1:Lcom/mycompany/app/view/MyButtonCheck;
+
+    if-eqz v2, :cond_web_empty
+
+    iget-boolean v2, v2, Lcom/mycompany/app/view/MyButtonCheck;->D:Z
+
+    if-nez v2, :cond_4
+
+    :cond_web_empty
     .line 123
     .line 124
     iget-object v0, p0, Lcom/mycompany/app/dialog/DialogBackupSave;->g0:Lcom/mycompany/app/view/MyLineFrame;
@@ -7694,6 +7840,26 @@
     .line 149
     .line 150
     :cond_f
+    iget-object v1, p0, Lcom/mycompany/app/dialog/DialogBackupSave;->c1:Lcom/mycompany/app/view/MyButtonCheck;
+
+    if-eqz v1, :cond_f_web
+
+    invoke-virtual {v1}, Lcom/mycompany/app/view/MyButtonCheck;->l()V
+
+    iput-object v0, p0, Lcom/mycompany/app/dialog/DialogBackupSave;->c1:Lcom/mycompany/app/view/MyButtonCheck;
+
+    :cond_f_web
+    iget-object v1, p0, Lcom/mycompany/app/dialog/DialogBackupSave;->a1:Lcom/mycompany/app/view/MyLineFrame;
+
+    if-eqz v1, :cond_f_web2
+
+    invoke-virtual {v1}, Lcom/mycompany/app/view/MyLineFrame;->g()V
+
+    iput-object v0, p0, Lcom/mycompany/app/dialog/DialogBackupSave;->a1:Lcom/mycompany/app/view/MyLineFrame;
+
+    :cond_f_web2
+    iput-object v0, p0, Lcom/mycompany/app/dialog/DialogBackupSave;->b1:Landroidx/appcompat/widget/AppCompatTextView;
+
     iget-object v1, p0, Lcom/mycompany/app/dialog/DialogBackupSave;->y0:Lcom/mycompany/app/view/MyRoundItem;
 
     .line 151

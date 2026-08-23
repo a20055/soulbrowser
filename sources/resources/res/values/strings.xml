@@ -302,6 +302,7 @@
     <string name="control_volume">Volume control</string>
     <string name="cookie">Cookie</string>
     <string name="cookie_info">Information created during web browsing (e.g. login information)</string>
+    <string name="website_data">Website data</string>
     <string name="copied_clipboard">Copied to clipboard</string>
     <string name="copied_text">Copied text</string>
     <string name="copy_img_url">Copy image URL</string>

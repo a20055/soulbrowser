@@ -5303,6 +5303,7 @@
     <public type="string" name="web_stream" id="0x7f12056c" />
     <public type="string" name="web_title" id="0x7f12056d" />
     <public type="string" name="webview_ver" id="0x7f1205a7" />
+    <public type="string" name="website_data" id="0x7f1205a8" />
     <public type="string" name="website0" id="0x7f12056e" />
     <public type="string" name="website1" id="0x7f12056f" />
     <public type="string" name="website10" id="0x7f120570" />

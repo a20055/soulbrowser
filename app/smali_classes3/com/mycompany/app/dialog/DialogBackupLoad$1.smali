@@ -1410,6 +1410,8 @@
 
     .line 711
     :cond_1
+    invoke-static {v1}, Lcom/mycompany/app/dialog/DialogBackupLoad;->Q(Lcom/mycompany/app/dialog/DialogBackupLoad;)V
+
     new-instance v2, Lcom/mycompany/app/dialog/DialogBackupLoad$2;
 
     .line 712

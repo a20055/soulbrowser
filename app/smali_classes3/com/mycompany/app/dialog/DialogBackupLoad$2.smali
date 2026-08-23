@@ -122,6 +122,14 @@
     .line 47
     invoke-virtual {v1, v2}, Landroid/widget/TextView;->setTextColor(I)V
 
+    iget-object v1, v0, Lcom/mycompany/app/dialog/DialogBackupLoad;->b1:Landroidx/appcompat/widget/AppCompatTextView;
+
+    if-eqz v1, :cond_web_txt_dark
+
+    invoke-virtual {v1, v2}, Landroid/widget/TextView;->setTextColor(I)V
+
+    :cond_web_txt_dark
+
     .line 48
     .line 49
     .line 50
@@ -186,6 +194,16 @@
     .line 81
     .line 82
     invoke-virtual {v1, v3}, Landroid/view/View;->setBackgroundResource(I)V
+
+    iget-object v1, v0, Lcom/mycompany/app/dialog/DialogBackupLoad;->a1:Lcom/mycompany/app/view/MyLineFrame;
+
+    if-eqz v1, :cond_web_bg_dark
+
+    sget v3, Lnet/kaki87/soul2/R$drawable;->selector_normal_dark:I
+
+    invoke-virtual {v1, v3}, Landroid/view/View;->setBackgroundResource(I)V
+
+    :cond_web_bg_dark
 
     .line 83
     .line 84
@@ -401,6 +419,16 @@
     .line 198
     invoke-virtual {v1, v2}, Lcom/mycompany/app/view/MyButtonCheck;->setBgPreColor(I)V
 
+    iget-object v1, v0, Lcom/mycompany/app/dialog/DialogBackupLoad;->c1:Lcom/mycompany/app/view/MyButtonCheck;
+
+    if-eqz v1, :cond_web_theme_6777
+
+    invoke-virtual {v1, v3, v4}, Lcom/mycompany/app/view/MyButtonCheck;->p(II)V
+
+    invoke-virtual {v1, v2}, Lcom/mycompany/app/view/MyButtonCheck;->setBgPreColor(I)V
+
+    :cond_web_theme_6777
+
     .line 199
     .line 200
     .line 201
@@ -463,6 +491,14 @@
     .line 231
     .line 232
     invoke-virtual {v1, v2}, Landroid/widget/TextView;->setTextColor(I)V
+
+    iget-object v1, v0, Lcom/mycompany/app/dialog/DialogBackupLoad;->b1:Landroidx/appcompat/widget/AppCompatTextView;
+
+    if-eqz v1, :cond_web_txt_light
+
+    invoke-virtual {v1, v2}, Landroid/widget/TextView;->setTextColor(I)V
+
+    :cond_web_txt_light
 
     .line 233
     .line 234
@@ -528,6 +564,16 @@
     .line 266
     .line 267
     invoke-virtual {v1, v3}, Landroid/view/View;->setBackgroundResource(I)V
+
+    iget-object v1, v0, Lcom/mycompany/app/dialog/DialogBackupLoad;->a1:Lcom/mycompany/app/view/MyLineFrame;
+
+    if-eqz v1, :cond_web_bg_light
+
+    sget v3, Lnet/kaki87/soul2/R$drawable;->selector_normal:I
+
+    invoke-virtual {v1, v3}, Landroid/view/View;->setBackgroundResource(I)V
+
+    :cond_web_bg_light
 
     .line 268
     .line 269
@@ -748,6 +794,16 @@
     .line 386
     invoke-virtual {v1, v2}, Lcom/mycompany/app/view/MyButtonCheck;->setBgPreColor(I)V
 
+    iget-object v1, v0, Lcom/mycompany/app/dialog/DialogBackupLoad;->c1:Lcom/mycompany/app/view/MyButtonCheck;
+
+    if-eqz v1, :cond_web_theme_light
+
+    invoke-virtual {v1, v3, v4}, Lcom/mycompany/app/view/MyButtonCheck;->p(II)V
+
+    invoke-virtual {v1, v2}, Lcom/mycompany/app/view/MyButtonCheck;->setBgPreColor(I)V
+
+    :cond_web_theme_light
+
     .line 387
     .line 388
     .line 389
@@ -809,6 +865,13 @@
     .line 418
     invoke-virtual {v1, v2, v3}, Lcom/mycompany/app/view/MyButtonCheck;->q(ZZ)V
 
+    iget-object v1, v0, Lcom/mycompany/app/dialog/DialogBackupLoad;->c1:Lcom/mycompany/app/view/MyButtonCheck;
+
+    if-eqz v1, :cond_web_q
+
+    invoke-virtual {v1, v2, v3}, Lcom/mycompany/app/view/MyButtonCheck;->q(ZZ)V
+
+    :cond_web_q
     .line 419
     .line 420
     .line 421
@@ -1038,6 +1101,28 @@
     .line 545
     invoke-virtual {v1, v2}, Lcom/mycompany/app/view/MyButtonCheck;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
+    iget-object v1, v0, Lcom/mycompany/app/dialog/DialogBackupLoad;->a1:Lcom/mycompany/app/view/MyLineFrame;
+
+    if-eqz v1, :cond_web_click
+
+    new-instance v2, Lcom/mycompany/app/dialog/DialogBackupLoad$WebClick;
+
+    invoke-direct {v2, v0}, Lcom/mycompany/app/dialog/DialogBackupLoad$WebClick;-><init>(Lcom/mycompany/app/dialog/DialogBackupLoad;)V
+
+    invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    :cond_web_click
+    iget-object v1, v0, Lcom/mycompany/app/dialog/DialogBackupLoad;->c1:Lcom/mycompany/app/view/MyButtonCheck;
+
+    if-eqz v1, :cond_web_click2
+
+    new-instance v2, Lcom/mycompany/app/dialog/DialogBackupLoad$WebClick;
+
+    invoke-direct {v2, v0}, Lcom/mycompany/app/dialog/DialogBackupLoad$WebClick;-><init>(Lcom/mycompany/app/dialog/DialogBackupLoad;)V
+
+    invoke-virtual {v1, v2}, Lcom/mycompany/app/view/MyButtonCheck;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    :cond_web_click2
     .line 546
     .line 547
     .line 548

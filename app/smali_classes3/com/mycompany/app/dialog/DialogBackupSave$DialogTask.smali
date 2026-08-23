@@ -288,6 +288,17 @@
     .line 119
     .line 120
     :cond_9
+    iget-object p3, p1, Lcom/mycompany/app/dialog/DialogBackupSave;->c1:Lcom/mycompany/app/view/MyButtonCheck;
+
+    if-eqz p3, :cond_9b
+
+    iget-boolean p3, p3, Lcom/mycompany/app/view/MyButtonCheck;->D:Z
+
+    if-eqz p3, :cond_9b
+
+    add-int/lit8 v1, v1, 0x1
+
+    :cond_9b
     add-int/lit8 v1, v1, 0x5
 
     .line 121
@@ -1217,6 +1228,48 @@
     .line 384
     :cond_1e
     :try_start_c
+    iget-object v9, v1, Lcom/mycompany/app/dialog/DialogBackupSave;->c1:Lcom/mycompany/app/view/MyButtonCheck;
+
+    if-eqz v9, :cond_1e_web
+
+    iget-boolean v9, v9, Lcom/mycompany/app/view/MyButtonCheck;->D:Z
+
+    if-nez v9, :cond_1e_do
+
+    goto :goto_1e_web
+
+    :cond_1e_do
+    invoke-static {v2, v4}, Lcom/mycompany/app/dialog/BackupWebData;->a(Landroid/content/Context;Ljava/lang/String;)Ljava/io/File;
+
+    move-result-object v9
+
+    if-eqz v9, :cond_1e_miss
+
+    invoke-virtual {v8, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :goto_1e_ok
+
+    :cond_1e_miss
+    iget v9, v1, Lcom/mycompany/app/dialog/DialogBackupSave;->P0:I
+
+    add-int/2addr v9, v10
+
+    iput v9, v1, Lcom/mycompany/app/dialog/DialogBackupSave;->P0:I
+
+    :goto_1e_ok
+    invoke-virtual {v1}, Lcom/mycompany/app/dialog/DialogBackupSave;->H()Z
+
+    move-result v9
+
+    if-eqz v9, :cond_1e_n
+
+    goto/16 :goto_13
+
+    :cond_1e_n
+    invoke-virtual {v1}, Lcom/mycompany/app/dialog/DialogBackupSave;->N()V
+
+    :cond_1e_web
+    :goto_1e_web
     invoke-virtual {v8}, Ljava/util/ArrayList;->isEmpty()Z
 
     .line 385

@@ -98,6 +98,12 @@
 
 .field public w0:Lcom/mycompany/app/view/MyButtonCheck;
 
+.field public a1:Lcom/mycompany/app/view/MyLineFrame;
+
+.field public b1:Landroidx/appcompat/widget/AppCompatTextView;
+
+.field public c1:Lcom/mycompany/app/view/MyButtonCheck;
+
 .field public x0:Landroid/widget/FrameLayout;
 
 .field public y0:Landroidx/appcompat/widget/AppCompatTextView;
@@ -238,14 +244,33 @@
 
     .line 25
     .line 26
+    iget-object v5, p0, Lcom/mycompany/app/dialog/DialogBackupLoad;->J0:Ljava/lang/String;
+
+    invoke-static {v5}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_j0_ready
+
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+
+    iget-object v6, p0, Lcom/mycompany/app/dialog/DialogBackupLoad;->I0:Ljava/lang/String;
+
+    const-string v7, "2"
+
+    invoke-static {v5, v6, v7}, Landroid/support/v4/media/a;->p(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v5
+
+    iput-object v5, p0, Lcom/mycompany/app/dialog/DialogBackupLoad;->J0:Ljava/lang/String;
+
+    :cond_j0_ready
     invoke-static {p1}, Lcom/mycompany/app/main/MainUtil;->D2(I)Ljava/lang/String;
 
-    .line 27
-    .line 28
-    .line 29
     move-result-object p1
 
-    .line 30
     iput-object p1, v2, Lcom/mycompany/app/compress/Compress;->g:Ljava/lang/String;
 
     .line 31
@@ -594,6 +619,18 @@
 
     .line 193
     :cond_b
+    :try_start_close_out
+    invoke-virtual {v4}, Ljava/io/OutputStream;->close()V
+    :try_end_close_out
+    .catch Ljava/lang/Exception; {:try_start_close_out .. :try_end_close_out} :catch_close_out
+
+    :catch_close_out
+    :try_start_close_in
+    invoke-virtual {v6}, Ljava/io/InputStream;->close()V
+    :try_end_close_in
+    .catch Ljava/lang/Exception; {:try_start_close_in .. :try_end_close_in} :catch_close_in
+
+    :catch_close_in
     const/4 v3, 0x1
 
     .line 194
@@ -621,6 +658,141 @@
     :cond_e
     :goto_3
     return v1
+.end method
+
+
+.method public static Q(Lcom/mycompany/app/dialog/DialogBackupLoad;)V
+    .locals 9
+
+    if-nez p0, :cond_ok
+
+    return-void
+
+    :cond_ok
+    iget-object v0, p0, Lcom/mycompany/app/dialog/DialogBackupLoad;->a0:Landroid/content/Context;
+
+    iget-object v1, p0, Lcom/mycompany/app/dialog/DialogBackupLoad;->e0:Landroidx/core/widget/NestedScrollView;
+
+    iget-object v2, p0, Lcom/mycompany/app/dialog/DialogBackupLoad;->u0:Lcom/mycompany/app/view/MyRoundItem;
+
+    if-eqz v0, :cond_done
+
+    if-eqz v1, :cond_done
+
+    if-nez v2, :cond_build
+
+    goto :goto_done
+
+    :cond_build
+    const/4 v3, 0x0
+
+    invoke-virtual {v1, v3}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v1
+
+    instance-of v4, v1, Landroid/widget/LinearLayout;
+
+    if-nez v4, :cond_ll
+
+    goto :goto_done
+
+    :cond_ll
+    check-cast v1, Landroid/widget/LinearLayout;
+
+    invoke-virtual {v1, v2}, Landroid/view/ViewGroup;->indexOfChild(Landroid/view/View;)I
+
+    move-result v2
+
+    if-gez v2, :cond_idx
+
+    goto :goto_done
+
+    :cond_idx
+    const/high16 v4, 0x42500000    # 52.0f
+
+    invoke-static {v0, v4}, Lcom/mycompany/app/main/MainUtil;->G(Landroid/content/Context;F)F
+
+    move-result v4
+
+    float-to-int v4, v4
+
+    new-instance v5, Lcom/mycompany/app/view/MyLineFrame;
+
+    invoke-direct {v5, v0}, Lcom/mycompany/app/view/MyLineFrame;-><init>(Landroid/content/Context;)V
+
+    sget v6, Lcom/mycompany/app/main/MainApp;->E1:I
+
+    sget v7, Lcom/mycompany/app/main/MainApp;->F1:I
+
+    invoke-virtual {v5, v6, v3, v7, v3}, Landroid/view/View;->setPaddingRelative(IIII)V
+
+    sget v6, Lcom/mycompany/app/main/MainApp;->E1:I
+
+    invoke-virtual {v5, v6}, Lcom/mycompany/app/view/MyLineFrame;->a(I)V
+
+    const/4 v6, 0x0
+
+    const/4 v7, 0x1
+
+    const/high16 v8, 0x41800000    # 16.0f
+
+    invoke-static {v0, v6, v7, v8}, Lcom/google/android/gms/internal/mlkit_vision_text_common/a;->j(Landroid/content/Context;Landroid/util/AttributeSet;IF)Landroidx/appcompat/widget/AppCompatTextView;
+
+    move-result-object v6
+
+    sget v7, Lnet/kaki87/soul2/R$string;->website_data:I
+
+    const/4 v8, -0x2
+
+    invoke-static {v6, v7, v8, v8}, Lcom/google/android/gms/internal/mlkit_vision_text_common/a;->d(Landroidx/appcompat/widget/AppCompatTextView;III)Landroid/widget/FrameLayout$LayoutParams;
+
+    move-result-object v7
+
+    const v8, 0x800013
+
+    iput v8, v7, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
+
+    invoke-virtual {v5, v6, v7}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    new-instance v7, Lcom/mycompany/app/view/MyButtonCheck;
+
+    invoke-direct {v7, v0}, Lcom/mycompany/app/view/MyButtonCheck;-><init>(Landroid/content/Context;)V
+
+    new-instance v0, Landroid/widget/FrameLayout$LayoutParams;
+
+    sget v8, Lcom/mycompany/app/main/MainApp;->g1:I
+
+    invoke-direct {v0, v8, v8}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
+
+    const v8, 0x800015
+
+    iput v8, v0, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
+
+    invoke-virtual {v5, v7, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    const/4 v0, 0x1
+
+    const/4 v3, 0x0
+
+    invoke-virtual {v7, v0, v3}, Lcom/mycompany/app/view/MyButtonCheck;->q(ZZ)V
+
+    new-instance v0, Landroid/widget/LinearLayout$LayoutParams;
+
+    const/4 v3, -0x1
+
+    invoke-direct {v0, v3, v4}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
+
+    invoke-virtual {v1, v5, v2, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V
+
+    iput-object v5, p0, Lcom/mycompany/app/dialog/DialogBackupLoad;->a1:Lcom/mycompany/app/view/MyLineFrame;
+
+    iput-object v6, p0, Lcom/mycompany/app/dialog/DialogBackupLoad;->b1:Landroidx/appcompat/widget/AppCompatTextView;
+
+    iput-object v7, p0, Lcom/mycompany/app/dialog/DialogBackupLoad;->c1:Lcom/mycompany/app/view/MyButtonCheck;
+
+    :cond_done
+    :goto_done
+    return-void
 .end method
 
 .method public static C(Lcom/mycompany/app/dialog/DialogBackupLoad;Landroid/content/Context;[Ljava/io/File;Z)V
@@ -5727,6 +5899,26 @@
     .line 138
     .line 139
     :cond_e
+    iget-object v0, p0, Lcom/mycompany/app/dialog/DialogBackupLoad;->c1:Lcom/mycompany/app/view/MyButtonCheck;
+
+    if-eqz v0, :cond_e_web
+
+    invoke-virtual {v0}, Lcom/mycompany/app/view/MyButtonCheck;->l()V
+
+    iput-object v1, p0, Lcom/mycompany/app/dialog/DialogBackupLoad;->c1:Lcom/mycompany/app/view/MyButtonCheck;
+
+    :cond_e_web
+    iget-object v0, p0, Lcom/mycompany/app/dialog/DialogBackupLoad;->a1:Lcom/mycompany/app/view/MyLineFrame;
+
+    if-eqz v0, :cond_e_web2
+
+    invoke-virtual {v0}, Lcom/mycompany/app/view/MyLineFrame;->g()V
+
+    iput-object v1, p0, Lcom/mycompany/app/dialog/DialogBackupLoad;->a1:Lcom/mycompany/app/view/MyLineFrame;
+
+    :cond_e_web2
+    iput-object v1, p0, Lcom/mycompany/app/dialog/DialogBackupLoad;->b1:Landroidx/appcompat/widget/AppCompatTextView;
+
     iget-object v0, p0, Lcom/mycompany/app/dialog/DialogBackupLoad;->z0:Lcom/mycompany/app/view/MyProgressBar;
 
     .line 140

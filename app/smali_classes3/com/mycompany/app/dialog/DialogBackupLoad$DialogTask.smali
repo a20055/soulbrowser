@@ -2514,7 +2514,8 @@
 
     .line 1054
     .line 1055
-    goto :goto_24
+    # Mode 2 still extracts J0; always attempt website-data restore.
+    goto/16 :cond_77
 
     .line 1056
     :cond_41
@@ -2704,10 +2705,13 @@
 
     .line 1140
     :cond_48
-    const/4 v4, 0x1
+    # After mode-2 pref restore, run website-data restore (was skipped when D2(2) succeeded).
+    goto/16 :cond_77
 
     .line 1141
     :goto_24
+    const/4 v4, 0x1
+
     iput-boolean v4, v1, Lcom/mycompany/app/dialog/DialogBackupLoad$DialogTask;->h:Z
 
     .line 1142
@@ -2728,7 +2732,7 @@
 
     .line 1149
     .line 1150
-    goto/16 :goto_46
+    goto/16 :cond_77
 
     .line 1151
     .line 1152
@@ -4352,6 +4356,88 @@
     .line 1853
     .line 1854
     :cond_77
+    iget-object v0, v2, Lcom/mycompany/app/dialog/DialogBackupLoad;->J0:Ljava/lang/String;
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v5, "import:J0="
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v4}, Lcom/mycompany/app/dialog/BackupWebData;->n(Ljava/lang/String;)V
+
+    invoke-static {v0}, Lcom/mycompany/app/dialog/BackupWebData;->c(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-eqz v4, :import_skip_nozip
+
+    const-string v4, "import:zip-present"
+
+    invoke-static {v4}, Lcom/mycompany/app/dialog/BackupWebData;->n(Ljava/lang/String;)V
+
+    iget-object v4, v2, Lcom/mycompany/app/dialog/DialogBackupLoad;->c1:Lcom/mycompany/app/view/MyButtonCheck;
+
+    # No checkbox widget -> restore. Checked -> restore. Unchecked -> skip.
+    if-eqz v4, :cond_77_do
+
+    iget-boolean v4, v4, Lcom/mycompany/app/view/MyButtonCheck;->D:Z
+
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v6, "import:web-check="
+
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-static {v5}, Lcom/mycompany/app/dialog/BackupWebData;->n(Ljava/lang/String;)V
+
+    if-nez v4, :cond_77_do
+
+    const-string v4, "import:skip-unchecked"
+
+    invoke-static {v4}, Lcom/mycompany/app/dialog/BackupWebData;->n(Ljava/lang/String;)V
+
+    goto :goto_77_web
+
+    :import_skip_nozip
+    const-string v4, "import:skip-no-zip"
+
+    invoke-static {v4}, Lcom/mycompany/app/dialog/BackupWebData;->n(Ljava/lang/String;)V
+
+    goto :goto_77_web
+
+    :cond_77_do
+    const-string v4, "import:restore-start"
+
+    invoke-static {v4}, Lcom/mycompany/app/dialog/BackupWebData;->n(Ljava/lang/String;)V
+
+    iget-object v4, v2, Lcom/mycompany/app/dialog/DialogBackupLoad;->a0:Landroid/content/Context;
+
+    invoke-static {v4, v0}, Lcom/mycompany/app/dialog/BackupWebData;->b(Landroid/content/Context;Ljava/lang/String;)Z
+
+    move-result v5
+
+    iput-boolean v5, v2, Lcom/mycompany/app/dialog/DialogBackupLoad;->L0:Z
+
+    invoke-virtual {v2}, Lcom/mycompany/app/dialog/DialogBackupLoad;->N()V
+
+    :goto_77_web
     const/4 v4, 0x1
 
     .line 1855

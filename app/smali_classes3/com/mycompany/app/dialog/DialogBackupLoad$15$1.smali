@@ -159,6 +159,15 @@
     .line 60
     if-nez v3, :cond_3
 
+    iget-object v3, v0, Lcom/mycompany/app/dialog/DialogBackupLoad;->c1:Lcom/mycompany/app/view/MyButtonCheck;
+
+    if-eqz v3, :cond_web_empty
+
+    iget-boolean v3, v3, Lcom/mycompany/app/view/MyButtonCheck;->D:Z
+
+    if-nez v3, :cond_3
+
+    :cond_web_empty
     .line 61
     .line 62
     iget-object v1, v0, Lcom/mycompany/app/dialog/DialogBackupLoad;->f0:Lcom/mycompany/app/view/MyLineFrame;
@@ -174,7 +183,7 @@
 
     .line 68
     .line 69
-    sget v3, Lnet/kaki87/soul2/R$string;->backup_target:I
+    sget v3, Lnet/kaki87/soul2/testing/R$string;->backup_target:I
 
     .line 70
     .line 71
@@ -237,6 +246,8 @@
     .line 98
     :cond_5
     :goto_0
+    invoke-static {}, Lcom/mycompany/app/main/MainUtil;->quietKillProcess()V
+
     invoke-virtual {v0}, Lcom/mycompany/app/dialog/DialogBackupLoad;->dismiss()V
 
     .line 99
