@@ -33,6 +33,7 @@ public class SettingInfo extends SettingActivity {
         ArrayList arrayList = new ArrayList();
         arrayList.add(new SettingListAdapter.SettingItem(0, true));
         arrayList.add(new SettingListAdapter.SettingItem(1, R.string.app_ver, MainUtil.c4(this.f1), 1));
+        arrayList.add(new SettingListAdapter.SettingItem(8, R.string.build_date, getString(R.string.build_date_value), 0));
         arrayList.add(new SettingListAdapter.SettingItem(7, R.string.webview_ver, R0(), 0));
         arrayList.add(new SettingListAdapter.SettingItem(2, R.string.source_code, 0, 0, 0));
         arrayList.add(new SettingListAdapter.SettingItem(3, R.string.bug_tracker, 0, 0, 0));
@@ -213,6 +214,9 @@ public class SettingInfo extends SettingActivity {
                                     if (i3 == 1) {
                                         String c4 = MainUtil.c4(settingInfo3);
                                         MainUtil.s(R.string.copied_clipboard, settingInfo3, "Copied text", c4);
+                                    } else if (i3 == 8) {
+                                        String buildDate = settingInfo3.getString(R.string.build_date_value);
+                                        MainUtil.s(R.string.copied_clipboard, settingInfo3, "Copied text", buildDate);
                                     } else if (i3 == 2) {
                                         settingInfo3.P0("https://git.kaki87.net/VibedByKaKi/soul-browser", R.string.source_code, true);
                                     } else if (i3 == 3) {

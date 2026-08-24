@@ -2212,6 +2212,10 @@
 
 .field public static web_title:I = 0x7f12056d
 
+.field public static build_date:I = 0x7f1205a9
+
+.field public static build_date_value:I = 0x7f1205aa
+
 .field public static webview_ver:I = 0x7f1205a7
 .field public static website_data:I = 0x7f1205a8
 

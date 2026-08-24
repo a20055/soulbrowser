@@ -52,10 +52,29 @@
 
     if-eq p2, p4, :cond_4
 
+    const/16 p4, 0x8
+
+    if-eq p2, p4, :cond_5
+
     return-void
 
     :cond_4
     invoke-virtual {p1}, Lcom/mycompany/app/setting/SettingInfo;->S0()V
+
+    return-void
+
+    :cond_5
+    sget p4, Lnet/kaki87/soul2/R$string;->build_date_value:I
+
+    invoke-virtual {p1, p4}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object p3
+
+    sget p4, Lnet/kaki87/soul2/R$string;->copied_clipboard:I
+
+    const-string p2, "Copied text"
+
+    invoke-static {p4, p1, p2, p3}, Lcom/mycompany/app/main/MainUtil;->s(ILandroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
 

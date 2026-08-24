@@ -60,6 +60,23 @@
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
+    # Build date (id=8)
+    new-instance v1, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
+
+    sget v4, Lnet/kaki87/soul2/R$string;->build_date:I
+
+    sget v6, Lnet/kaki87/soul2/R$string;->build_date_value:I
+
+    invoke-virtual {p0, v6}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v5
+
+    const/16 v6, 0x8
+
+    invoke-direct {v1, v6, v4, v5, v2}, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;-><init>(IILjava/lang/String;I)V
+
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     # WebView version (id=7)
     new-instance v1, Lcom/mycompany/app/setting/SettingListAdapter$SettingItem;
 

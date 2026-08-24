@@ -1370,6 +1370,7 @@
     <string name="web_page">Web page</string>
     <string name="web_stream">(Web streaming)</string>
     <string name="web_title">Web</string>
+    <string name="build_date">Build date</string>
     <string name="webview_ver">WebView version</string>
     <string name="website0">https://developers.google.com/speed/public-dns</string>
     <string name="website1">https://cloudflare-dns.com</string>

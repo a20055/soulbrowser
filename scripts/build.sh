@@ -123,12 +123,42 @@ else:
 PY
 }
 
+set_build_date() {
+  local build_date_xml="${APP_DIR}/res/values/build_date.xml"
+  local date_value
+  date_value="$(date -u +"%Y-%m-%d %H:%M UTC")"
+  python3 - "$build_date_xml" "$date_value" <<'PY'
+import re
+import sys
+from pathlib import Path
+
+path = Path(sys.argv[1])
+value = sys.argv[2]
+text = path.read_text(encoding="utf-8")
+updated, n = re.subn(
+    r'(<string name="build_date_value">)(.*?)(</string>)',
+    lambda m: f"{m.group(1)}{value}{m.group(3)}",
+    text,
+    count=1,
+)
+if n != 1:
+    raise SystemExit(f"error: could not update build_date_value in {path}")
+if updated != text:
+    path.write_text(updated, encoding="utf-8")
+    print(f"Set build_date_value to {value}")
+else:
+    print(f"build_date_value already {value}")
+PY
+}
+
 PACKAGE_ID="$(detect_package_id)"
 APP_NAME="$(detect_app_name)"
 echo "Setting application ID to ${PACKAGE_ID}..."
 python3 "${ROOT_DIR}/scripts/set-package-id.py" --to "${PACKAGE_ID}"
 echo "Setting app name to ${APP_NAME}..."
 set_app_name "${APP_NAME}"
+echo "Setting build date..."
+set_build_date
 
 echo "Extracting Information text from README.md..."
 python3 "${ROOT_DIR}/scripts/prepare-info-string.py"
