@@ -30,7 +30,7 @@
 
 # virtual methods
 .method public final a(ILjava/lang/String;Ljava/lang/String;)V
-    .locals 1
+    .locals 2
 
     .line 1
     sget v0, Lcom/mycompany/app/web/WebViewActivity;->Fo:I
@@ -41,21 +41,37 @@
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Lcom/mycompany/app/web/WebViewActivity;->K4()V
+    const/4 v1, 0x7
 
     .line 6
+    if-eq p1, v1, :cond_skip_dismiss
+
     .line 7
     .line 8
-    invoke-virtual {v0}, Lcom/mycompany/app/web/WebViewActivity;->R3()V
+    const/16 v1, 0x8
 
     .line 9
     .line 10
-    .line 11
-    invoke-virtual {v0, p1, p2, p3}, Lcom/mycompany/app/web/WebViewActivity;->g6(ILjava/lang/String;Ljava/lang/String;)V
+    if-eq p1, v1, :cond_skip_dismiss
 
+    .line 11
     .line 12
+    invoke-virtual {v0}, Lcom/mycompany/app/web/WebViewActivity;->K4()V
+
     .line 13
     .line 14
+    .line 15
+    invoke-virtual {v0}, Lcom/mycompany/app/web/WebViewActivity;->R3()V
+
+    .line 16
+    .line 17
+    .line 18
+    :cond_skip_dismiss
+    invoke-virtual {v0, p1, p2, p3}, Lcom/mycompany/app/web/WebViewActivity;->g6(ILjava/lang/String;Ljava/lang/String;)V
+
+    .line 19
+    .line 20
+    .line 21
     return-void
 .end method
 

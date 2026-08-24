@@ -18496,8 +18496,10 @@ public class WebViewActivity extends MainActivity {
             public final void a(int i2, String str3, String str4) {
                 int i3 = WebViewActivity.Fo;
                 WebViewActivity webViewActivity = WebViewActivity.this;
-                webViewActivity.K4();
-                webViewActivity.R3();
+                if (i2 != 7 && i2 != 8) {
+                    webViewActivity.K4();
+                    webViewActivity.R3();
+                }
                 webViewActivity.g6(i2, str3, str4);
             }
 
