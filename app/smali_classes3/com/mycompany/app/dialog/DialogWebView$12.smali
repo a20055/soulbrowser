@@ -349,24 +349,6 @@
     :goto_1
     new-instance v0, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;
 
-    .line 159
-    .line 160
-    aget v4, v1, v3
-
-    .line 161
-    .line 162
-    invoke-direct {v0, v3, v4}, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;-><init>(II)V
-
-    .line 163
-    .line 164
-    .line 165
-    invoke-virtual {v8, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 166
-    .line 167
-    .line 168
-    new-instance v0, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;
-
     .line 169
     .line 170
     const/4 v3, 0x7

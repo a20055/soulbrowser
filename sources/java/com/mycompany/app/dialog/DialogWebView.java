@@ -1983,7 +1983,6 @@ public class DialogWebView extends MyDialogBottom {
                                             } else {
                                                 arrayList.add(new MyPopupAdapter.PopMenuItem(6, iArr[6]));
                                             }
-                                            arrayList.add(new MyPopupAdapter.PopMenuItem(6, iArr[6]));
                                             arrayList.add(new MyPopupAdapter.PopMenuItem(7, iArr[7]));
                                             arrayList.add(new MyPopupAdapter.PopMenuItem(8, iArr[8]));
                                             arrayList.add(new MyPopupAdapter.PopMenuItem(101, R.string.block_area));
