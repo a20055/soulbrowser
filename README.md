@@ -1,6 +1,7 @@
 # Soul2 Browser
 
 [![](https://shields.kaki87.net/badge/git.kaki87.net%2FVibedByKaKi%2Fsoul--browser-code-green?style=flat&logo=forgejo)](https://git.kaki87.net/VibedByKaKi/soul-browser)
+[![](https://shields.kaki87.net/endpoint?label=downloads&color=blue&url=https%3A%2F%2Fapi.kaki87.net%2Fforgejo_downloads%2FVibedByKaKi%2Fsoul-browser%3Fglob%3Dsoul-browser-*.apk%26format%3Dshields.io)](https://github.com/KaKi87/soul-browser-i18n)
 [![](https://shields.kaki87.net/gitea/stars/VibedByKaKi/soul-browser?logo=forgejo&gitea_url=https%3A%2F%2Fgit.kaki87.net)](https://git.kaki87.net/VibedByKaKi/soul-browser)
 
 [![](https://shields.kaki87.net/badge/github.com%2FSoulBrowser%2FSoulBrowser-bugtracker-blue?style=flat&logo=github)](https://github.com/SoulBrowser/SoulBrowser/issues)
