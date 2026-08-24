@@ -68,6 +68,16 @@ def md_inline_to_html(text: str) -> str:
     return text
 
 
+def paragraph_to_html(para: str) -> str:
+    """Convert one INFO paragraph to HTML."""
+    lines = [line.strip() for line in para.splitlines() if line.strip()]
+    if len(lines) > 1 and all(re.match(r"^-\s+", line) for line in lines):
+        items = [md_inline_to_html(re.sub(r"^-\s+", "", line)) for line in lines]
+        return "<br/>".join(f"&#8226; {item}" for item in items)
+    flat = re.sub(r"\s*\n\s*", " ", para).strip()
+    return md_inline_to_html(flat)
+
+
 def extract_info(readme_text: str) -> str:
     begin_idx = readme_text.find(BEGIN)
     end_idx = readme_text.find(END)
@@ -80,10 +90,7 @@ def extract_info(readme_text: str) -> str:
 
     body = readme_text[begin_idx + len(BEGIN) : end_idx].strip("\n")
     paragraphs = [p.strip() for p in re.split(r"\n\s*\n", body) if p.strip()]
-    html_paras = []
-    for para in paragraphs:
-        flat = re.sub(r"\s*\n\s*", " ", para).strip()
-        html_paras.append(md_inline_to_html(flat))
+    html_paras = [paragraph_to_html(para) for para in paragraphs]
     return "<br/><br/>".join(html_paras)
 
 
