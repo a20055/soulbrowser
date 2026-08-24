@@ -56,7 +56,9 @@
 
     .line 10
     .line 11
-    iget-object v1, v0, Lcom/mycompany/app/view/MyPopupMenu;->k:Lcom/mycompany/app/view/MyPopupList;
+    invoke-virtual {v0}, Lcom/mycompany/app/view/MyPopupMenu;->g()Landroid/view/View;
+
+    move-result-object v1
 
     .line 12
     .line 13
@@ -78,7 +80,9 @@
     .line 19
     .line 20
     .line 21
-    iget-object v0, v0, Lcom/mycompany/app/view/MyPopupMenu;->k:Lcom/mycompany/app/view/MyPopupList;
+    invoke-virtual {v0}, Lcom/mycompany/app/view/MyPopupMenu;->g()Landroid/view/View;
+
+    move-result-object v0
 
     .line 22
     .line 23

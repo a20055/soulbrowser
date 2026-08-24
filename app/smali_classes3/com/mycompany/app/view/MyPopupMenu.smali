@@ -71,6 +71,18 @@
 # When true, popup items forward long-press to MyPopupListener with id+1000
 .field public C:Z
 
+# Optional header above the item list (favicon / title / action)
+.field public D:Landroid/view/View;
+
+# Header height in px when D is set
+.field public E:I
+
+# Root content view used for show/hide animation (list or header+list)
+.field public F:Landroid/view/View;
+
+# Extra string included in popup width measurement (e.g. header title)
+.field public G:Ljava/lang/String;
+
 
 # direct methods
 .method public constructor <init>(Lcom/mycompany/app/main/MainActivity;Landroid/view/View;Landroid/view/View;Ljava/util/ArrayList;ZLcom/mycompany/app/view/MyPopupMenu$MyPopupListener;)V
@@ -177,70 +189,31 @@
 .method public static c(Lcom/mycompany/app/view/MyPopupMenu;F)V
     .locals 1
 
-    .line 1
-    iget-object v0, p0, Lcom/mycompany/app/view/MyPopupMenu;->k:Lcom/mycompany/app/view/MyPopupList;
+    invoke-virtual {p0}, Lcom/mycompany/app/view/MyPopupMenu;->g()Landroid/view/View;
 
-    .line 2
-    .line 3
+    move-result-object v0
+
     if-nez v0, :cond_0
 
-    .line 4
-    .line 5
     goto :goto_0
 
-    .line 6
     :cond_0
     invoke-virtual {v0, p1}, Landroid/view/View;->setAlpha(F)V
 
-    .line 7
-    .line 8
-    .line 9
-    iget-object v0, p0, Lcom/mycompany/app/view/MyPopupMenu;->k:Lcom/mycompany/app/view/MyPopupList;
-
-    .line 10
-    .line 11
     invoke-virtual {v0, p1}, Landroid/view/View;->setScaleX(F)V
 
-    .line 12
-    .line 13
-    .line 14
-    iget-object v0, p0, Lcom/mycompany/app/view/MyPopupMenu;->k:Lcom/mycompany/app/view/MyPopupList;
-
-    .line 15
-    .line 16
     invoke-virtual {v0, p1}, Landroid/view/View;->setScaleY(F)V
 
-    .line 17
-    .line 18
-    .line 19
-    iget-object p1, p0, Lcom/mycompany/app/view/MyPopupMenu;->k:Lcom/mycompany/app/view/MyPopupList;
+    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
 
-    .line 20
-    .line 21
-    invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
-
-    .line 22
-    .line 23
-    .line 24
     move-result p1
 
-    .line 25
     if-eqz p1, :cond_1
 
-    .line 26
-    .line 27
-    iget-object p0, p0, Lcom/mycompany/app/view/MyPopupMenu;->k:Lcom/mycompany/app/view/MyPopupList;
-
-    .line 28
-    .line 29
     const/4 p1, 0x0
 
-    .line 30
-    invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {v0, p1}, Landroid/view/View;->setVisibility(I)V
 
-    .line 31
-    .line 32
-    .line 33
     :cond_1
     :goto_0
     return-void
@@ -248,6 +221,130 @@
 
 
 # virtual methods
+.method public final f(Lcom/mycompany/app/view/MyPopupList;)Landroid/view/View;
+    .locals 5
+
+    if-nez p1, :cond_null
+
+    const/4 p1, 0x0
+
+    return-object p1
+
+    :cond_null
+    iget-object v0, p0, Lcom/mycompany/app/view/MyPopupMenu;->D:Landroid/view/View;
+
+    if-eqz v0, :cond_plain
+
+    iget-object v0, p0, Lcom/mycompany/app/view/MyPopupMenu;->a:Lcom/mycompany/app/main/MainActivity;
+
+    if-nez v0, :cond_wrap
+
+    :cond_plain
+    iput-object p1, p0, Lcom/mycompany/app/view/MyPopupMenu;->F:Landroid/view/View;
+
+    return-object p1
+
+    :cond_wrap
+    new-instance v1, Landroid/widget/LinearLayout;
+
+    invoke-direct {v1, v0}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
+
+    const/4 v2, 0x1
+
+    invoke-virtual {v1, v2}, Landroid/widget/LinearLayout;->setOrientation(I)V
+
+    iget v2, p0, Lcom/mycompany/app/view/MyPopupMenu;->E:I
+
+    if-lez v2, :cond_h
+
+    goto :goto_h
+
+    :cond_h
+    const/high16 v2, 0x42900000    # 72.0f
+
+    invoke-static {v0, v2}, Lcom/mycompany/app/main/MainUtil;->G(Landroid/content/Context;F)F
+
+    move-result v0
+
+    float-to-int v2, v0
+
+    iput v2, p0, Lcom/mycompany/app/view/MyPopupMenu;->E:I
+
+    :goto_h
+    new-instance v0, Landroid/widget/LinearLayout$LayoutParams;
+
+    const/4 v3, -0x1
+
+    invoke-direct {v0, v3, v2}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
+
+    iget-object v2, p0, Lcom/mycompany/app/view/MyPopupMenu;->D:Landroid/view/View;
+
+    invoke-virtual {v1, v2, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
+
+    const/4 v2, 0x0
+
+    invoke-virtual {p1, v2}, Landroid/view/View;->setElevation(F)V
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->setClipToOutline(Z)V
+
+    const/4 v2, 0x0
+
+    invoke-virtual {p1, v2}, Landroid/view/View;->setOutlineProvider(Landroid/view/ViewOutlineProvider;)V
+
+    invoke-virtual {p1, v2}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
+
+    new-instance v2, Landroid/widget/LinearLayout$LayoutParams;
+
+    invoke-direct {v2, v3, v0}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
+
+    const/high16 v4, 0x3f800000    # 1.0f
+
+    iput v4, v2, Landroid/widget/LinearLayout$LayoutParams;->weight:F
+
+    invoke-virtual {v1, p1, v2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    iget-object p1, p0, Lcom/mycompany/app/view/MyPopupMenu;->a:Lcom/mycompany/app/main/MainActivity;
+
+    const/high16 v2, 0x40000000    # 2.0f
+
+    invoke-static {p1, v2}, Lcom/mycompany/app/main/MainUtil;->G(Landroid/content/Context;F)F
+
+    move-result p1
+
+    invoke-virtual {v1, p1}, Landroid/view/View;->setElevation(F)V
+
+    sget p1, Lcom/mycompany/app/main/MainApp;->G1:I
+
+    invoke-virtual {v1, v0, v0, v0, p1}, Landroid/view/View;->setPadding(IIII)V
+
+    const/4 p1, 0x4
+
+    invoke-virtual {v1, p1}, Landroid/view/View;->setVisibility(I)V
+
+    iput-object v1, p0, Lcom/mycompany/app/view/MyPopupMenu;->F:Landroid/view/View;
+
+    return-object v1
+.end method
+
+.method public final g()Landroid/view/View;
+    .locals 1
+
+    iget-object v0, p0, Lcom/mycompany/app/view/MyPopupMenu;->F:Landroid/view/View;
+
+    if-eqz v0, :cond_f
+
+    return-object v0
+
+    :cond_f
+    iget-object v0, p0, Lcom/mycompany/app/view/MyPopupMenu;->k:Lcom/mycompany/app/view/MyPopupList;
+
+    return-object v0
+.end method
+
 .method public final a()V
     .locals 2
 
@@ -360,19 +457,26 @@
     .line 52
     iput-object v1, p0, Lcom/mycompany/app/view/MyPopupMenu;->j:Landroid/widget/FrameLayout;
 
-    .line 53
-    .line 54
+    iput-object v1, p0, Lcom/mycompany/app/view/MyPopupMenu;->D:Landroid/view/View;
+
+    iput-object v1, p0, Lcom/mycompany/app/view/MyPopupMenu;->F:Landroid/view/View;
+
+    iput-object v1, p0, Lcom/mycompany/app/view/MyPopupMenu;->G:Ljava/lang/String;
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Lcom/mycompany/app/view/MyPopupMenu;->E:I
+
     return-void
 .end method
 
 .method public final b()V
     .locals 3
 
-    .line 1
-    iget-object v0, p0, Lcom/mycompany/app/view/MyPopupMenu;->k:Lcom/mycompany/app/view/MyPopupList;
+    invoke-virtual {p0}, Lcom/mycompany/app/view/MyPopupMenu;->g()Landroid/view/View;
 
-    .line 2
-    .line 3
+    move-result-object v0
+
     if-nez v0, :cond_0
 
     .line 4
@@ -441,20 +545,10 @@
     .line 32
     invoke-virtual {v0, v1}, Landroid/view/View;->setPivotX(F)V
 
-    .line 33
-    .line 34
-    .line 35
-    iget-object v0, p0, Lcom/mycompany/app/view/MyPopupMenu;->k:Lcom/mycompany/app/view/MyPopupList;
-
-    .line 36
-    .line 37
     iget v1, p0, Lcom/mycompany/app/view/MyPopupMenu;->s:I
 
-    .line 38
-    .line 39
     int-to-float v1, v1
 
-    .line 40
     invoke-virtual {v0, v1}, Landroid/view/View;->setPivotY(F)V
 
     .line 41

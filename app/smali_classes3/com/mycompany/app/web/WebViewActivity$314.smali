@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/mycompany/app/view/MyPopupMenu$MyPopupListener;
+.implements Lcom/mycompany/app/dialog/DialogTabPress$TabActionHandler;
 
 
 # instance fields
@@ -47,27 +47,17 @@
 
 
 # virtual methods
-.method public final a()V
+.method public final onDismiss()V
     .locals 1
 
-    .line 1
-    sget v0, Lcom/mycompany/app/web/WebViewActivity;->Fo:I
-
-    .line 2
-    .line 3
     iget-object v0, p0, Lcom/mycompany/app/web/WebViewActivity$314;->d:Lcom/mycompany/app/web/WebViewActivity;
 
-    .line 4
-    .line 5
     invoke-virtual {v0}, Lcom/mycompany/app/web/WebViewActivity;->W4()V
 
-    .line 6
-    .line 7
-    .line 8
     return-void
 .end method
 
-.method public final b(Landroid/view/View;I)Z
+.method public final onAction(Landroid/view/View;I)Z
     .locals 6
 
     .line 1

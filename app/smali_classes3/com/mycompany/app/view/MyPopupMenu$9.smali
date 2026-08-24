@@ -54,26 +54,18 @@
     .line 9
     iput-object v0, p1, Lcom/mycompany/app/view/MyPopupMenu;->t:Landroid/animation/ValueAnimator;
 
-    .line 10
-    .line 11
-    iget-object p1, p1, Lcom/mycompany/app/view/MyPopupMenu;->k:Lcom/mycompany/app/view/MyPopupList;
+    invoke-virtual {p1}, Lcom/mycompany/app/view/MyPopupMenu;->g()Landroid/view/View;
 
-    .line 12
-    .line 13
+    move-result-object p1
+
     if-nez p1, :cond_1
 
-    .line 14
-    .line 15
     :goto_0
     return-void
 
-    .line 16
     :cond_1
     invoke-virtual {p1}, Landroid/view/View;->invalidate()V
 
-    .line 17
-    .line 18
-    .line 19
     return-void
 .end method
 

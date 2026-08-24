@@ -297,13 +297,31 @@
 
     .line 121
     :cond_b
+    iget-object v8, v1, Lcom/mycompany/app/view/MyPopupMenu;->G:Ljava/lang/String;
+
+    if-nez v8, :cond_g0
+
+    goto :cond_g1
+
+    :cond_g0
+    invoke-virtual {v8}, Ljava/lang/String;->length()I
+
+    move-result v11
+
+    if-gt v11, v12, :cond_g2
+
+    goto :cond_g1
+
+    :cond_g2
+    move-object v5, v8
+
+    move v12, v11
+
+    :cond_g1
     if-nez v12, :cond_c
 
-    .line 122
-    .line 123
     goto :goto_2
 
-    .line 124
     :cond_c
     new-instance v8, Landroid/graphics/Rect;
 
@@ -664,15 +682,67 @@
     .line 286
     invoke-virtual {v9}, Ljava/util/ArrayList;->size()I
 
-    .line 287
-    .line 288
-    .line 289
     move-result v9
 
-    .line 290
     mul-int/2addr v9, v5
 
-    .line 291
+    iget-object v10, v1, Lcom/mycompany/app/view/MyPopupMenu;->D:Landroid/view/View;
+
+    if-eqz v10, :cond_normal_pos
+
+    iget v5, v1, Lcom/mycompany/app/view/MyPopupMenu;->E:I
+
+    if-lez v5, :cond_hadd
+
+    iget-object v10, v1, Lcom/mycompany/app/view/MyPopupMenu;->a:Lcom/mycompany/app/main/MainActivity;
+
+    const/high16 v5, 0x42900000    # 72.0f
+
+    invoke-static {v10, v5}, Lcom/mycompany/app/main/MainUtil;->G(Landroid/content/Context;F)F
+
+    move-result v5
+
+    float-to-int v5, v5
+
+    iput v5, v1, Lcom/mycompany/app/view/MyPopupMenu;->E:I
+
+    :cond_hadd
+    add-int/2addr v9, v5
+
+    sget v5, Lcom/mycompany/app/main/MainApp;->G1:I
+
+    add-int/2addr v9, v5
+
+    move v7, v13
+
+    const/4 v5, 0x0
+
+    move v10, v13
+
+    move v8, v9
+
+    sub-int v11, v14, v8
+
+    if-gez v11, :cond_sheet_ok
+
+    const/4 v11, 0x0
+
+    move v8, v14
+
+    :cond_sheet_ok
+    move v12, v14
+
+    move v9, v11
+
+    div-int/lit8 v15, v13, 0x2
+
+    iput v15, v1, Lcom/mycompany/app/view/MyPopupMenu;->r:I
+
+    iput v8, v1, Lcom/mycompany/app/view/MyPopupMenu;->s:I
+
+    goto :goto_sheet_lp
+
+    :cond_normal_pos
     if-eqz v6, :cond_15
 
     .line 292
@@ -936,8 +1006,7 @@
     .line 390
     iput v8, v1, Lcom/mycompany/app/view/MyPopupMenu;->s:I
 
-    .line 391
-    .line 392
+    :goto_sheet_lp
     new-instance v4, Landroid/widget/FrameLayout$LayoutParams;
 
     .line 393
@@ -965,12 +1034,13 @@
 
     .line 404
     :goto_12
-    invoke-virtual {v2, v3, v5}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-
-    .line 405
-    .line 406
-    .line 407
     iput-object v3, v1, Lcom/mycompany/app/view/MyPopupMenu;->k:Lcom/mycompany/app/view/MyPopupList;
+
+    invoke-virtual {v1, v3}, Lcom/mycompany/app/view/MyPopupMenu;->f(Lcom/mycompany/app/view/MyPopupList;)Landroid/view/View;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3, v5}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 408
     .line 409

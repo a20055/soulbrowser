@@ -53,35 +53,26 @@
 
     .line 10
     :cond_0
-    if-eqz v1, :cond_1
+    invoke-virtual {v0}, Lcom/mycompany/app/view/MyPopupMenu;->g()Landroid/view/View;
 
-    .line 11
-    .line 12
-    iget-object v2, v0, Lcom/mycompany/app/view/MyPopupMenu;->k:Lcom/mycompany/app/view/MyPopupList;
+    move-result-object v2
 
-    .line 13
-    .line 14
-    const v3, -0xd2d2d3
+    if-nez v2, :cond_bg
 
-    .line 15
-    .line 16
-    .line 17
-    invoke-virtual {v2, v3}, Landroid/view/View;->setBackgroundColor(I)V
-
-    .line 18
-    .line 19
-    .line 20
     goto :goto_0
 
-    .line 21
-    :cond_1
-    iget-object v2, v0, Lcom/mycompany/app/view/MyPopupMenu;->k:Lcom/mycompany/app/view/MyPopupList;
+    :cond_bg
+    if-eqz v1, :cond_1
 
-    .line 22
-    .line 23
+    const v3, -0xd2d2d3
+
+    invoke-virtual {v2, v3}, Landroid/view/View;->setBackgroundColor(I)V
+
+    goto :goto_0
+
+    :cond_1
     const/4 v3, -0x1
 
-    .line 24
     invoke-virtual {v2, v3}, Landroid/view/View;->setBackgroundColor(I)V
 
     .line 25

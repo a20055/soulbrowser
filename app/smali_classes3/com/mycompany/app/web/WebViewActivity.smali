@@ -1163,7 +1163,7 @@
 
 .field public Y4:I
 
-.field public Y5:Lcom/mycompany/app/view/MyPopupMenu;
+.field public Y5:Lcom/mycompany/app/dialog/DialogTabPress;
 
 .field public aA:Lcom/mycompany/app/view/MyPopupMenu;
 
@@ -3792,7 +3792,7 @@
     .locals 11
 
     .line 1
-    iget-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->Y5:Lcom/mycompany/app/view/MyPopupMenu;
+    iget-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->Y5:Lcom/mycompany/app/dialog/DialogTabPress;
 
     .line 2
     .line 3
@@ -3819,15 +3819,6 @@
     .line 13
     .line 14
     :cond_1
-    new-instance v5, Ljava/util/ArrayList;
-
-    .line 15
-    .line 16
-    invoke-direct {v5}, Ljava/util/ArrayList;-><init>()V
-
-    .line 17
-    .line 18
-    .line 19
     const/4 v0, 0x0
 
     iget-object v8, p0, Lcom/mycompany/app/web/WebViewActivity;->O2:Ljava/util/List;
@@ -3847,75 +3838,7 @@
     :cond_multi_done
     const/16 v8, 0xb
 
-    new-array v1, v8, [I
-
     new-array v2, v8, [Z
-
-    sget v8, Lnet/kaki87/soul2/R$string;->group_other_tab:I
-
-    const/4 v9, 0x0
-
-    aput v8, v1, v9
-
-    sget v8, Lnet/kaki87/soul2/R$string;->delete_other_tab:I
-
-    const/4 v9, 0x1
-
-    aput v8, v1, v9
-
-    sget v8, Lnet/kaki87/soul2/R$string;->delete_all_tab:I
-
-    const/4 v9, 0x2
-
-    aput v8, v1, v9
-
-    sget v8, Lnet/kaki87/soul2/R$string;->new_url:I
-
-    const/4 v9, 0x3
-
-    aput v8, v1, v9
-
-    sget v8, Lnet/kaki87/soul2/R$string;->group_url:I
-
-    const/4 v9, 0x4
-
-    aput v8, v1, v9
-
-    sget v8, Lnet/kaki87/soul2/R$string;->back_url:I
-
-    const/4 v9, 0x5
-
-    aput v8, v1, v9
-
-    sget v8, Lnet/kaki87/soul2/R$string;->copy_url:I
-
-    const/4 v9, 0x6
-
-    aput v8, v1, v9
-
-    sget v8, Lnet/kaki87/soul2/R$string;->share_url:I
-
-    const/4 v9, 0x7
-
-    aput v8, v1, v9
-
-    sget v8, Lnet/kaki87/soul2/R$string;->open_with:I
-
-    const/16 v9, 0x8
-
-    aput v8, v1, v9
-
-    sget v8, Lnet/kaki87/soul2/R$string;->delete_tab:I
-
-    const/16 v9, 0x9
-
-    aput v8, v1, v9
-
-    sget v8, Lnet/kaki87/soul2/R$string;->tab_homepage:I
-
-    const/16 v9, 0xa
-
-    aput v8, v1, v9
 
     const/4 v8, -0x1
 
@@ -4008,132 +3931,39 @@
 
     aput-boolean v8, v2, v9
 
-    const/4 v8, 0x2
+    new-instance v0, Lcom/mycompany/app/web/WebViewActivity$314;
 
-    const/4 v9, 0x0
+    invoke-direct {v0, p0, p2, p3, p4}, Lcom/mycompany/app/web/WebViewActivity$314;-><init>(Lcom/mycompany/app/web/WebViewActivity;IIZ)V
 
-    invoke-static {v8, v9}, Lcom/mycompany/app/main/MainUtil;->g3(IZ)[I
+    move-object v10, v2
 
-    move-result-object v3
+    new-instance v1, Lcom/mycompany/app/dialog/DialogTabPress;
 
-    sget v6, Lcom/mycompany/app/pref/PrefWeb;->a0:I
-
-    const/4 v7, 0x0
-
-    const/16 v10, 0xb
-
-    :goto_order
-    if-ge v7, v10, :cond_order_done
-
-    aget v8, v3, v7
-
-    aget-boolean v9, v2, v8
-
-    if-eqz v9, :cond_order_skip
-
-    const/4 v9, 0x1
-
-    shl-int v9, v9, v8
-
-    and-int/2addr v9, v6
-
-    if-eqz v9, :cond_order_skip
-
-    aget v9, v1, v8
-
-    new-instance v0, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;
-
-    invoke-direct {v0, v8, v9}, Lcom/mycompany/app/view/MyPopupAdapter$PopMenuItem;-><init>(II)V
-
-    invoke-virtual {v5, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    :cond_order_skip
-    add-int/lit8 v7, v7, 0x1
-
-    goto :goto_order
-
-    :cond_order_done
-    invoke-static {v5}, Lcom/mycompany/app/web/WebViewActivity;->D1filter(Ljava/util/ArrayList;)V
-
-    new-instance v1, Lcom/mycompany/app/view/MyPopupMenu;
-
-    .line 147
-    .line 148
-    iget-object v3, p0, Lcom/mycompany/app/web/WebViewActivity;->e2:Lcom/mycompany/app/view/MyWebBody;
-
-    .line 149
-    .line 150
-    iget-boolean v0, p0, Lcom/mycompany/app/web/WebViewActivity;->U1:Z
-
-    .line 151
-    .line 152
-    invoke-static {v0}, Lcom/mycompany/app/main/MainUtil;->k5(Z)Z
-
-    .line 153
-    .line 154
-    .line 155
-    move-result v6
-
-    .line 156
-    new-instance v7, Lcom/mycompany/app/web/WebViewActivity$314;
-
-    .line 157
-    .line 158
-    invoke-direct {v7, p0, p2, p3, p4}, Lcom/mycompany/app/web/WebViewActivity$314;-><init>(Lcom/mycompany/app/web/WebViewActivity;IIZ)V
-
-    .line 159
-    .line 160
-    .line 161
     move-object v2, p0
 
-    .line 162
-    move-object v4, p1
+    move-object v3, p1
 
-    .line 163
-    invoke-direct/range {v1 .. v7}, Lcom/mycompany/app/view/MyPopupMenu;-><init>(Lcom/mycompany/app/main/MainActivity;Landroid/view/View;Landroid/view/View;Ljava/util/ArrayList;ZLcom/mycompany/app/view/MyPopupMenu$MyPopupListener;)V
+    move v4, p2
 
-    const/4 v0, 0x1
+    move v5, p3
 
-    iput-boolean v0, v1, Lcom/mycompany/app/view/MyPopupMenu;->C:Z
+    move v6, p4
 
-    .line 164
-    .line 165
-    .line 166
-    iput-object v1, v2, Lcom/mycompany/app/web/WebViewActivity;->Y5:Lcom/mycompany/app/view/MyPopupMenu;
+    move-object v7, v10
 
-    .line 167
-    .line 168
-    iput-object v1, v2, Lcom/mycompany/app/main/MainActivity;->Z0:Lcom/mycompany/app/view/MyPopupWrap;
+    move-object v8, v0
 
-    .line 169
-    .line 170
-    iget-object p0, v2, Lcom/mycompany/app/web/WebViewActivity;->f2:Lcom/mycompany/app/view/MyWebCoord;
+    invoke-direct/range {v1 .. v8}, Lcom/mycompany/app/dialog/DialogTabPress;-><init>(Lcom/mycompany/app/web/WebViewActivity;Landroid/view/View;IIZ[ZLcom/mycompany/app/dialog/DialogTabPress$TabActionHandler;)V
 
-    .line 171
-    .line 172
-    if-nez p0, :cond_7
+    iput-object v1, p0, Lcom/mycompany/app/web/WebViewActivity;->Y5:Lcom/mycompany/app/dialog/DialogTabPress;
 
-    .line 173
-    .line 174
+    new-instance v0, Lcom/mycompany/app/web/WebViewActivity$316;
+
+    invoke-direct {v0, p0}, Lcom/mycompany/app/web/WebViewActivity$316;-><init>(Lcom/mycompany/app/web/WebViewActivity;)V
+
+    invoke-virtual {v1, v0}, Lcom/mycompany/app/view/MyDialogBottom;->setOnDismissListener(Landroid/content/DialogInterface$OnDismissListener;)V
+
     :goto_0
-    return-void
-
-    .line 175
-    :cond_7
-    new-instance p1, Lcom/mycompany/app/web/WebViewActivity$315;
-
-    .line 176
-    .line 177
-    invoke-direct {p1, v2}, Lcom/mycompany/app/web/WebViewActivity$315;-><init>(Lcom/mycompany/app/web/WebViewActivity;)V
-
-    .line 178
-    .line 179
-    .line 180
-    invoke-virtual {p0, p1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
-
-    .line 181
-    .line 182
-    .line 183
     return-void
 .end method
 
@@ -4170,6 +4000,378 @@
     invoke-virtual {p0, v1, v0}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
 
     return-void
+.end method
+
+.method public static D1header(Lcom/mycompany/app/web/WebViewActivity;ILandroid/view/View;)Landroid/view/View;
+    .locals 16
+
+    move-object/from16 v0, p0
+
+    if-nez v0, :cond_ok
+
+    const/4 v0, 0x0
+
+    return-object v0
+
+    :cond_ok
+    iget-boolean v1, v0, Lcom/mycompany/app/web/WebViewActivity;->U1:Z
+
+    invoke-static {v1}, Lcom/mycompany/app/main/MainUtil;->k5(Z)Z
+
+    move-result v1
+
+    new-instance v2, Landroid/widget/FrameLayout;
+
+    invoke-direct {v2, v0}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
+
+    new-instance v3, Lcom/mycompany/app/view/MyRoundImage;
+
+    invoke-direct {v3, v0}, Lcom/mycompany/app/view/MyRoundImage;-><init>(Landroid/content/Context;)V
+
+    sget-object v4, Landroid/widget/ImageView$ScaleType;->CENTER_CROP:Landroid/widget/ImageView$ScaleType;
+
+    invoke-virtual {v3, v4}, Landroid/widget/ImageView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V
+
+    sget v5, Lcom/mycompany/app/main/MainApp;->f1:I
+
+    int-to-float v6, v5
+
+    const/high16 v7, 0x40000000    # 2.0f
+
+    div-float/2addr v6, v7
+
+    invoke-virtual {v3, v6}, Lcom/mycompany/app/view/MyRoundImage;->setCircleRadius(F)V
+
+    new-instance v6, Landroid/widget/FrameLayout$LayoutParams;
+
+    invoke-direct {v6, v5, v5}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
+
+    sget v5, Lcom/mycompany/app/main/MainApp;->E1:I
+
+    invoke-virtual {v6, v5}, Landroid/view/ViewGroup$MarginLayoutParams;->setMarginStart(I)V
+
+    const v5, 0x800013
+
+    iput v5, v6, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
+
+    invoke-virtual {v2, v3, v6}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    new-instance v5, Landroidx/appcompat/widget/AppCompatTextView;
+
+    const/4 v6, 0x0
+
+    invoke-direct {v5, v0, v6}, Landroidx/appcompat/widget/AppCompatTextView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+
+    const/4 v7, 0x2
+
+    invoke-virtual {v5, v7}, Landroid/widget/TextView;->setMaxLines(I)V
+
+    sget-object v7, Landroid/text/TextUtils$TruncateAt;->END:Landroid/text/TextUtils$TruncateAt;
+
+    invoke-virtual {v5, v7}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
+
+    const/4 v7, 0x1
+
+    const/high16 v8, 0x41800000    # 16.0f
+
+    invoke-virtual {v5, v7, v8}, Landroid/widget/TextView;->setTextSize(IF)V
+
+    new-instance v8, Landroid/widget/FrameLayout$LayoutParams;
+
+    const/4 v9, -0x1
+
+    const/4 v10, -0x2
+
+    invoke-direct {v8, v9, v10}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
+
+    const/high16 v9, 0x42900000    # 72.0f
+
+    invoke-static {v0, v9}, Lcom/mycompany/app/main/MainUtil;->G(Landroid/content/Context;F)F
+
+    move-result v9
+
+    float-to-int v9, v9
+
+    invoke-virtual {v8, v9}, Landroid/view/ViewGroup$MarginLayoutParams;->setMarginStart(I)V
+
+    sget v9, Lcom/mycompany/app/main/MainApp;->h1:I
+
+    invoke-virtual {v8, v9}, Landroid/view/ViewGroup$MarginLayoutParams;->setMarginEnd(I)V
+
+    const v9, 0x800013
+
+    iput v9, v8, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
+
+    invoke-virtual {v2, v5, v8}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    new-instance v8, Lcom/mycompany/app/view/MyButtonImage;
+
+    invoke-direct {v8, v0}, Lcom/mycompany/app/view/MyButtonImage;-><init>(Landroid/content/Context;)V
+
+    sget-object v9, Landroid/widget/ImageView$ScaleType;->CENTER_INSIDE:Landroid/widget/ImageView$ScaleType;
+
+    invoke-virtual {v8, v9}, Landroid/widget/ImageView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V
+
+    sget v9, Lcom/mycompany/app/main/MainApp;->g1:I
+
+    new-instance v10, Landroid/widget/FrameLayout$LayoutParams;
+
+    invoke-direct {v10, v9, v9}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
+
+    sget v9, Lcom/mycompany/app/main/MainApp;->F1:I
+
+    invoke-virtual {v10, v9}, Landroid/view/ViewGroup$MarginLayoutParams;->setMarginEnd(I)V
+
+    const v9, 0x800015
+
+    iput v9, v10, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
+
+    invoke-virtual {v2, v8, v10}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    if-eqz v1, :cond_light
+
+    const v9, -0x50506
+
+    invoke-virtual {v5, v9}, Landroid/widget/TextView;->setTextColor(I)V
+
+    sget v9, Lnet/kaki87/soul2/R$drawable;->outline_settings_dark_20:I
+
+    invoke-virtual {v8, v9}, Lcom/mycompany/app/view/MyButtonImage;->setImageResource(I)V
+
+    const v9, -0xc0c0c1
+
+    invoke-virtual {v8, v9}, Lcom/mycompany/app/view/MyButtonImage;->setBgPreColor(I)V
+
+    goto :goto_theme
+
+    :cond_light
+    const/high16 v9, -0x1000000
+
+    invoke-virtual {v5, v9}, Landroid/widget/TextView;->setTextColor(I)V
+
+    sget v9, Lnet/kaki87/soul2/R$drawable;->outline_settings_black_20:I
+
+    invoke-virtual {v8, v9}, Lcom/mycompany/app/view/MyButtonImage;->setImageResource(I)V
+
+    const v9, -0x1f1f20
+
+    invoke-virtual {v8, v9}, Lcom/mycompany/app/view/MyButtonImage;->setBgPreColor(I)V
+
+    :goto_theme
+    const/high16 v9, 0x3f800000    # 1.0f
+
+    invoke-virtual {v8, v9}, Lcom/mycompany/app/view/MyButtonImage;->setAlpha(F)V
+
+    new-instance v9, Lcom/mycompany/app/web/WebViewActivity$904;
+
+    move-object/from16 v10, p2
+
+    invoke-direct {v9, v0, v10}, Lcom/mycompany/app/web/WebViewActivity$904;-><init>(Lcom/mycompany/app/web/WebViewActivity;Landroid/view/View;)V
+
+    invoke-virtual {v8, v9}, Lcom/mycompany/app/view/MyButtonImage;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    iget-object v8, v0, Lcom/mycompany/app/web/WebViewActivity;->b3:Lcom/mycompany/app/web/WebTabBarAdapter;
+
+    if-nez v8, :cond_item
+
+    move-object v8, v6
+
+    goto :goto_item
+
+    :cond_item
+    move/from16 v9, p1
+
+    invoke-virtual {v8, v9}, Lcom/mycompany/app/web/WebTabBarAdapter;->E(I)Lcom/mycompany/app/web/WebTabAdapter$WebTabItem;
+
+    move-result-object v8
+
+    :goto_item
+    invoke-static {v0, v8}, Lcom/mycompany/app/web/WebViewActivity;->q3(Landroid/content/Context;Lcom/mycompany/app/web/WebTabAdapter$WebTabItem;)Ljava/lang/String;
+
+    move-result-object v9
+
+    invoke-static {v9}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v10
+
+    if-nez v10, :cond_title
+
+    goto :goto_title
+
+    :cond_title
+    sget v9, Lnet/kaki87/soul2/R$string;->no_title:I
+
+    invoke-virtual {v0, v9}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v9
+
+    :goto_title
+    invoke-virtual {v5, v9}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    const-wide/16 v10, 0x0
+
+    if-eqz v8, :cond_url_null
+
+    iget-object v5, v8, Lcom/mycompany/app/web/WebTabAdapter$WebTabItem;->q:Ljava/util/List;
+
+    if-eqz v5, :cond_url_tab
+
+    invoke-interface {v5}, Ljava/util/List;->isEmpty()Z
+
+    move-result v12
+
+    if-nez v12, :cond_url_tab
+
+    const/4 v12, 0x0
+
+    invoke-interface {v5, v12}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Lcom/mycompany/app/web/WebTabAdapter$WebTabItem;
+
+    if-eqz v5, :cond_url_tab
+
+    iget-object v6, v5, Lcom/mycompany/app/web/WebTabAdapter$WebTabItem;->j:Ljava/lang/String;
+
+    iget-wide v10, v5, Lcom/mycompany/app/web/WebTabAdapter$WebTabItem;->c:J
+
+    goto :goto_url
+
+    :cond_url_tab
+    iget-object v6, v8, Lcom/mycompany/app/web/WebTabAdapter$WebTabItem;->j:Ljava/lang/String;
+
+    iget-wide v10, v8, Lcom/mycompany/app/web/WebTabAdapter$WebTabItem;->c:J
+
+    :cond_url_null
+    :goto_url
+    invoke-static {v6}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_empty
+
+    if-eqz v1, :cond_ph1
+
+    sget v0, Lnet/kaki87/soul2/R$drawable;->outline_public_dark_24:I
+
+    goto :goto_ph1
+
+    :cond_ph1
+    sget v0, Lnet/kaki87/soul2/R$drawable;->outline_public_black_24:I
+
+    :goto_ph1
+    invoke-virtual {v3, v0}, Landroid/widget/ImageView;->setImageResource(I)V
+
+    goto :goto_done
+
+    :cond_empty
+    const-string v5, "file:///android_asset/shortcut.html"
+
+    invoke-virtual {v5, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_home
+
+    if-eqz v1, :cond_home_l
+
+    sget v0, Lnet/kaki87/soul2/R$drawable;->outline_home_dark_24:I
+
+    goto :goto_home
+
+    :cond_home_l
+    sget v0, Lnet/kaki87/soul2/R$drawable;->outline_home_black_24:I
+
+    :goto_home
+    invoke-virtual {v3, v0}, Landroid/widget/ImageView;->setImageResource(I)V
+
+    goto :goto_done
+
+    :cond_home
+    const-string v5, "file:///"
+
+    invoke-virtual {v6, v5}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_file
+
+    const-string v5, "/data/"
+
+    invoke-virtual {v6, v5}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_net
+
+    :cond_file
+    if-eqz v1, :cond_off_l
+
+    sget v0, Lnet/kaki87/soul2/R$drawable;->outline_offline_pin_dark_24:I
+
+    goto :goto_off
+
+    :cond_off_l
+    sget v0, Lnet/kaki87/soul2/R$drawable;->outline_offline_pin_black_24:I
+
+    :goto_off
+    invoke-virtual {v3, v0}, Landroid/widget/ImageView;->setImageResource(I)V
+
+    goto :goto_done
+
+    :cond_net
+    new-instance v5, Lcom/mycompany/app/main/MainItem$ChildItem;
+
+    invoke-direct {v5}, Ljava/lang/Object;-><init>()V
+
+    const/16 v8, 0x28
+
+    iput v8, v5, Lcom/mycompany/app/main/MainItem$ChildItem;->a:I
+
+    const/16 v8, 0xb
+
+    iput v8, v5, Lcom/mycompany/app/main/MainItem$ChildItem;->c:I
+
+    iput-wide v10, v5, Lcom/mycompany/app/main/MainItem$ChildItem;->y:J
+
+    iput-object v6, v5, Lcom/mycompany/app/main/MainItem$ChildItem;->g:Ljava/lang/String;
+
+    invoke-static {v5}, Lcom/mycompany/app/main/MainListLoader;->b(Lcom/mycompany/app/main/MainItem$ChildItem;)Landroid/graphics/Bitmap;
+
+    move-result-object v5
+
+    invoke-static {v5}, Lcom/mycompany/app/main/MainUtil;->f6(Landroid/graphics/Bitmap;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_ph2
+
+    invoke-virtual {v3, v5}, Landroid/widget/ImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
+
+    goto :goto_done
+
+    :cond_ph2
+    if-eqz v1, :cond_ph2l
+
+    sget v0, Lnet/kaki87/soul2/R$drawable;->outline_public_dark_24:I
+
+    goto :goto_ph2
+
+    :cond_ph2l
+    sget v0, Lnet/kaki87/soul2/R$drawable;->outline_public_black_24:I
+
+    :goto_ph2
+    invoke-virtual {v3, v0}, Landroid/widget/ImageView;->setImageResource(I)V
+
+    :goto_done
+    const/4 v0, 0x0
+
+    invoke-virtual {v3, v0}, Landroid/view/View;->setVisibility(I)V
+
+    invoke-virtual {v2, v9}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
+
+    return-object v2
 .end method
 
 .method public static D1edit(Lcom/mycompany/app/web/WebViewActivity;Landroid/view/View;)V
@@ -57128,36 +57330,17 @@
     iput-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->bA:Lcom/mycompany/app/dialog/DialogSetPopup;
 
     :cond_ba
-    iget-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->Y5:Lcom/mycompany/app/view/MyPopupMenu;
+    iget-object v1, p0, Lcom/mycompany/app/web/WebViewActivity;->Y5:Lcom/mycompany/app/dialog/DialogTabPress;
 
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
+    if-eqz v1, :cond_0
 
-    .line 4
-    .line 5
     const/4 v0, 0x0
 
-    .line 6
-    iput-object v0, p0, Lcom/mycompany/app/main/MainActivity;->Z0:Lcom/mycompany/app/view/MyPopupWrap;
+    iput-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->Y5:Lcom/mycompany/app/dialog/DialogTabPress;
 
-    .line 7
-    .line 8
     invoke-virtual {p0}, Lcom/mycompany/app/web/WebViewActivity;->W7()V
 
-    .line 9
-    .line 10
-    .line 11
-    iget-object v1, p0, Lcom/mycompany/app/web/WebViewActivity;->Y5:Lcom/mycompany/app/view/MyPopupMenu;
-
-    .line 12
-    .line 13
-    invoke-virtual {v1}, Lcom/mycompany/app/view/MyPopupMenu;->a()V
-
-    .line 14
-    .line 15
-    .line 16
-    iput-object v0, p0, Lcom/mycompany/app/web/WebViewActivity;->Y5:Lcom/mycompany/app/view/MyPopupMenu;
+    invoke-virtual {v1}, Lcom/mycompany/app/dialog/DialogTabPress;->dismiss()V
 
     .line 17
     .line 18
@@ -66817,7 +67000,7 @@
 
     .line 632
     .line 633
-    iget-object p1, p0, Lcom/mycompany/app/web/WebViewActivity;->Y5:Lcom/mycompany/app/view/MyPopupMenu;
+    iget-object p1, p0, Lcom/mycompany/app/web/WebViewActivity;->Y5:Lcom/mycompany/app/dialog/DialogTabPress;
 
     .line 634
     .line 635

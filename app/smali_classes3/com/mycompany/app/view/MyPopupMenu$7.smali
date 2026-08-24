@@ -35,83 +35,47 @@
     .line 1
     iget-object v0, p0, Lcom/mycompany/app/view/MyPopupMenu$7;->c:Lcom/mycompany/app/view/MyPopupMenu;
 
-    .line 2
-    .line 3
-    iget-object v1, v0, Lcom/mycompany/app/view/MyPopupMenu;->k:Lcom/mycompany/app/view/MyPopupList;
+    invoke-virtual {v0}, Lcom/mycompany/app/view/MyPopupMenu;->g()Landroid/view/View;
 
-    .line 4
-    .line 5
+    move-result-object v1
+
     if-nez v1, :cond_0
 
-    .line 6
-    .line 7
     goto :goto_0
 
-    .line 8
     :cond_0
     iget-boolean v2, v0, Lcom/mycompany/app/view/MyPopupMenu;->q:Z
 
-    .line 9
-    .line 10
     const/4 v3, 0x0
 
-    .line 11
     if-eqz v2, :cond_1
 
-    .line 12
-    .line 13
     invoke-virtual {v1, v3}, Landroid/view/View;->setVisibility(I)V
 
-    .line 14
-    .line 15
-    .line 16
     return-void
 
-    .line 17
     :cond_1
     iget-object v2, v0, Lcom/mycompany/app/view/MyPopupMenu;->t:Landroid/animation/ValueAnimator;
 
-    .line 18
-    .line 19
     if-nez v2, :cond_3
 
-    .line 20
-    .line 21
     iget-object v2, v0, Lcom/mycompany/app/view/MyPopupMenu;->u:Landroid/animation/ValueAnimator;
 
-    .line 22
-    .line 23
     if-eqz v2, :cond_2
 
-    .line 24
-    .line 25
     goto :goto_0
 
-    .line 26
     :cond_2
     iget v2, v0, Lcom/mycompany/app/view/MyPopupMenu;->r:I
 
-    .line 27
-    .line 28
     int-to-float v2, v2
 
-    .line 29
     invoke-virtual {v1, v2}, Landroid/view/View;->setPivotX(F)V
 
-    .line 30
-    .line 31
-    .line 32
-    iget-object v1, v0, Lcom/mycompany/app/view/MyPopupMenu;->k:Lcom/mycompany/app/view/MyPopupList;
-
-    .line 33
-    .line 34
     iget v2, v0, Lcom/mycompany/app/view/MyPopupMenu;->s:I
 
-    .line 35
-    .line 36
     int-to-float v2, v2
 
-    .line 37
     invoke-virtual {v1, v2}, Landroid/view/View;->setPivotY(F)V
 
     .line 38

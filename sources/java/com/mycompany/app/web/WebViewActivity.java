@@ -11876,7 +11876,6 @@ public class WebViewActivity extends MainActivity {
                         arrayList.add(new MyPopupAdapter.PopMenuItem(id, labels[id]));
                     }
                 }
-                D1filter(arrayList);
                 MyPopupMenu myPopupMenu = new MyPopupMenu(webViewActivity, webViewActivity.e2, view, arrayList, MainUtil.k5(webViewActivity.U1), new MyPopupMenu.MyPopupListener() { // from class: com.mycompany.app.web.WebViewActivity.314
                     @Override // com.mycompany.app.view.MyPopupMenu.MyPopupListener
                     public final void a() {
@@ -12007,6 +12006,15 @@ public class WebViewActivity extends MainActivity {
                         return true;
                     }
                 });
+                View header = D1header(webViewActivity, i2, view);
+                if (header != null) {
+                    myPopupMenu.D = header;
+                    myPopupMenu.E = (int) MainUtil.G(webViewActivity, 72.0f);
+                    Object tag = header.getTag();
+                    if (tag instanceof String) {
+                        myPopupMenu.G = (String) tag;
+                    }
+                }
                 webViewActivity.Y5 = myPopupMenu;
                 webViewActivity.Z0 = myPopupMenu;
                 myPopupMenu.C = true;
@@ -25137,6 +25145,106 @@ public class WebViewActivity extends MainActivity {
         }
         int i = MainApp.K1 ? R.drawable.outline_settings_dark_24 : R.drawable.outline_settings_black_24;
         arrayList.add(0, new MyPopupAdapter.PopMenuItem(100, i, ""));
+    }
+
+    /** Builds a DialogUrlLink-style header: favicon, title, customization button. */
+    public static View D1header(final WebViewActivity webViewActivity, int i, final View view) {
+        WebTabAdapter.WebTabItem E;
+        WebTabAdapter.WebTabItem webTabItem;
+        List list;
+        if (webViewActivity == null) {
+            return null;
+        }
+        boolean dark = MainUtil.k5(webViewActivity.U1);
+        FrameLayout frameLayout = new FrameLayout(webViewActivity);
+        MyRoundImage myRoundImage = new MyRoundImage(webViewActivity);
+        myRoundImage.setScaleType(ImageView.ScaleType.CENTER_CROP);
+        myRoundImage.setCircleRadius(MainApp.f1 / 2.0f);
+        int i2 = MainApp.f1;
+        FrameLayout.LayoutParams layoutParams = new FrameLayout.LayoutParams(i2, i2);
+        layoutParams.setMarginStart(MainApp.E1);
+        layoutParams.gravity = 8388627;
+        frameLayout.addView(myRoundImage, layoutParams);
+        AppCompatTextView appCompatTextView = new AppCompatTextView(webViewActivity, null);
+        appCompatTextView.setMaxLines(2);
+        appCompatTextView.setEllipsize(TextUtils.TruncateAt.END);
+        appCompatTextView.setTextSize(1, 16.0f);
+        FrameLayout.LayoutParams layoutParams2 = new FrameLayout.LayoutParams(-1, -2);
+        layoutParams2.setMarginStart((int) MainUtil.G(webViewActivity, 72.0f));
+        layoutParams2.setMarginEnd(MainApp.h1);
+        layoutParams2.gravity = 8388627;
+        frameLayout.addView(appCompatTextView, layoutParams2);
+        MyButtonImage myButtonImage = new MyButtonImage(webViewActivity);
+        myButtonImage.setScaleType(ImageView.ScaleType.CENTER_INSIDE);
+        int i3 = MainApp.g1;
+        FrameLayout.LayoutParams layoutParams3 = new FrameLayout.LayoutParams(i3, i3);
+        layoutParams3.setMarginEnd(MainApp.F1);
+        layoutParams3.gravity = 8388629;
+        frameLayout.addView(myButtonImage, layoutParams3);
+        if (dark) {
+            appCompatTextView.setTextColor(-328966);
+            myButtonImage.setImageResource(R.drawable.outline_settings_dark_20);
+            myButtonImage.setBgPreColor(-12632257);
+        } else {
+            appCompatTextView.setTextColor(-16777216);
+            myButtonImage.setImageResource(R.drawable.outline_settings_black_20);
+            myButtonImage.setBgPreColor(-2039584);
+        }
+        myButtonImage.setAlpha(1.0f);
+        myButtonImage.setOnClickListener(new View.OnClickListener() { // from class: com.mycompany.app.web.WebViewActivity.904
+            @Override // android.view.View.OnClickListener
+            public final void onClick(View view2) {
+                D1edit(webViewActivity, view != null ? view : view2);
+            }
+        });
+        WebTabBarAdapter webTabBarAdapter = webViewActivity.b3;
+        String str = null;
+        if (webTabBarAdapter == null) {
+            E = null;
+        } else {
+            E = webTabBarAdapter.E(i);
+        }
+        String q3 = q3(webViewActivity, E);
+        if (TextUtils.isEmpty(q3)) {
+            q3 = webViewActivity.getString(R.string.no_title);
+        }
+        appCompatTextView.setText(q3);
+        String str2 = null;
+        long j = 0;
+        if (E != null && (list = E.q) != null && !list.isEmpty() && (webTabItem = (WebTabAdapter.WebTabItem) E.q.get(0)) != null) {
+            str2 = webTabItem.j;
+            j = webTabItem.f19520c;
+        } else if (E != null) {
+            str2 = E.j;
+            j = E.f19520c;
+        }
+        int placeholder;
+        if (TextUtils.isEmpty(str2)) {
+            placeholder = dark ? R.drawable.outline_public_dark_24 : R.drawable.outline_public_black_24;
+            myRoundImage.setImageResource(placeholder);
+        } else if ("file:///android_asset/shortcut.html".equals(str2)) {
+            placeholder = dark ? R.drawable.outline_home_dark_24 : R.drawable.outline_home_black_24;
+            myRoundImage.setImageResource(placeholder);
+        } else if (str2.startsWith("file:///") || str2.startsWith("/data/")) {
+            placeholder = dark ? R.drawable.outline_offline_pin_dark_24 : R.drawable.outline_offline_pin_black_24;
+            myRoundImage.setImageResource(placeholder);
+        } else {
+            MainItem.ChildItem childItem = new MainItem.ChildItem();
+            childItem.f16550a = 40;
+            childItem.f16551c = 11;
+            childItem.y = j;
+            childItem.g = str2;
+            Bitmap b = MainListLoader.b(childItem);
+            if (MainUtil.f6(b)) {
+                myRoundImage.setImageBitmap(b);
+            } else {
+                placeholder = dark ? R.drawable.outline_public_dark_24 : R.drawable.outline_public_black_24;
+                myRoundImage.setImageResource(placeholder);
+            }
+        }
+        myRoundImage.setVisibility(0);
+        frameLayout.setTag(q3);
+        return frameLayout;
     }
 
     /** Opens DialogSetPopup (mode 2) to toggle/drag-reorder tab-bar long-press items. */

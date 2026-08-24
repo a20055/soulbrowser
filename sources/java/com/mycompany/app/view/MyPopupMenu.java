@@ -7,6 +7,7 @@ import android.os.Handler;
 import android.text.TextPaint;
 import android.view.View;
 import android.widget.FrameLayout;
+import android.widget.LinearLayout;
 import android.widget.PopupWindow;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
@@ -52,6 +53,14 @@ public class MyPopupMenu extends MyPopupWrap {
     public float z;
     /** When true, item long-press is forwarded to MyPopupListener with id+1000. */
     public boolean C;
+    /** Optional header above the item list (favicon / title / action). */
+    public View D;
+    /** Header height in px when D is set. */
+    public int E;
+    /** Root content view used for show/hide animation (list or header+list). */
+    public View F;
+    /** Extra string included in popup width measurement (e.g. header title). */
+    public String G;
     public final Runnable y = new Runnable() { // from class: com.mycompany.app.view.MyPopupMenu.10
         @Override // java.lang.Runnable
         public final void run() {
@@ -70,13 +79,13 @@ public class MyPopupMenu extends MyPopupWrap {
             myPopupMenu.A = false;
             if (myPopupMenu.u != null) {
                 float f = myPopupMenu.z;
-                MyPopupList myPopupList = myPopupMenu.k;
-                if (myPopupList == null) {
+                View view = myPopupMenu.g();
+                if (view == null) {
                     return;
                 }
-                myPopupList.setAlpha(f);
-                myPopupMenu.k.setScaleX(f);
-                myPopupMenu.k.setScaleY(f);
+                view.setAlpha(f);
+                view.setScaleX(f);
+                view.setScaleY(f);
             }
         }
     };
@@ -185,6 +194,11 @@ public class MyPopupMenu extends MyPopupWrap {
                                                         i11 = length;
                                                     }
                                                 }
+                                                String str3 = myPopupMenu2.G;
+                                                if (str3 != null && (length = str3.length()) > i11) {
+                                                    str2 = str3;
+                                                    i11 = length;
+                                                }
                                                 if (i11 != 0) {
                                                     Rect rect = new Rect();
                                                     TextPaint textPaint = new TextPaint();
@@ -241,6 +255,29 @@ public class MyPopupMenu extends MyPopupWrap {
                                             int i19 = i3 / 2;
                                             int i20 = (i2 - i15) + i19;
                                             int size2 = myPopupMenu2.g.size() * myPopupMenu2.n;
+                                            if (myPopupMenu2.D != null) {
+                                                int iHeader = myPopupMenu2.E;
+                                                if (iHeader <= 0) {
+                                                    iHeader = (int) MainUtil.G(myPopupMenu2.f18883a, 72.0f);
+                                                    myPopupMenu2.E = iHeader;
+                                                }
+                                                size2 += iHeader;
+                                                size2 += MainApp.G1;
+                                                G = width2;
+                                                int i7s = 0;
+                                                int i6s = width2;
+                                                int i9s = height - size2;
+                                                if (i9s < 0) {
+                                                    size2 = height;
+                                                    i9s = 0;
+                                                }
+                                                int i8s = height;
+                                                myPopupMenu2.r = width2 / 2;
+                                                myPopupMenu2.s = size2;
+                                                FrameLayout.LayoutParams layoutParams2 = new FrameLayout.LayoutParams(-1, -1);
+                                                layoutParams2.setMargins(i7s, i9s, width2 - i6s, height - i8s);
+                                                layoutParams = layoutParams2;
+                                            } else {
                                             if (O5) {
                                                 i7 = i5 - G;
                                                 i6 = i5;
@@ -310,9 +347,10 @@ public class MyPopupMenu extends MyPopupWrap {
                                             FrameLayout.LayoutParams layoutParams2 = new FrameLayout.LayoutParams(-1, -1);
                                             layoutParams2.setMargins(i7, i10, width2 - i6, height - i8);
                                             layoutParams = layoutParams2;
+                                            }
                                         }
-                                        frameLayout2.addView(myPopupList, layoutParams);
                                         myPopupMenu2.k = myPopupList;
+                                        frameLayout2.addView(myPopupMenu2.f(myPopupList), layoutParams);
                                         Handler handler3 = myPopupMenu2.b;
                                         if (handler3 == null) {
                                             return;
@@ -324,10 +362,13 @@ public class MyPopupMenu extends MyPopupWrap {
                                                 final MyPopupMenu myPopupMenu3 = MyPopupMenu.this;
                                                 boolean z2 = myPopupMenu3.h;
                                                 if (myPopupMenu3.j != null) {
-                                                    if (z2) {
-                                                        myPopupMenu3.k.setBackgroundColor(-13816531);
-                                                    } else {
-                                                        myPopupMenu3.k.setBackgroundColor(-1);
+                                                    View viewBg = myPopupMenu3.g();
+                                                    if (viewBg != null) {
+                                                        if (z2) {
+                                                            viewBg.setBackgroundColor(-13816531);
+                                                        } else {
+                                                            viewBg.setBackgroundColor(-1);
+                                                        }
                                                     }
                                                     MainActivity mainActivity3 = myPopupMenu3.f18883a;
                                                     ArrayList arrayList3 = myPopupMenu3.g;
@@ -365,15 +406,15 @@ public class MyPopupMenu extends MyPopupWrap {
                                                         @Override // java.lang.Runnable
                                                         public final void run() {
                                                             final MyPopupMenu myPopupMenu4 = MyPopupMenu.this;
-                                                            MyPopupList myPopupList2 = myPopupMenu4.k;
-                                                            if (myPopupList2 != null) {
+                                                            View viewAnim = myPopupMenu4.g();
+                                                            if (viewAnim != null) {
                                                                 if (myPopupMenu4.q) {
-                                                                    myPopupList2.setVisibility(0);
+                                                                    viewAnim.setVisibility(0);
                                                                     return;
                                                                 }
-                                                                if (myPopupMenu4.t == null && myPopupMenu4.u == null) {
-                                                                    myPopupList2.setPivotX(myPopupMenu4.r);
-                                                                    myPopupMenu4.k.setPivotY(myPopupMenu4.s);
+                if (myPopupMenu4.t == null && myPopupMenu4.u == null) {
+                                                                    viewAnim.setPivotX(myPopupMenu4.r);
+                                                                    viewAnim.setPivotY(myPopupMenu4.s);
                                                                     myPopupMenu4.w = 0.0f;
                                                                     myPopupMenu4.x = false;
                                                                     ValueAnimator ofFloat = ValueAnimator.ofFloat(0.0f, 1.0f);
@@ -384,9 +425,9 @@ public class MyPopupMenu extends MyPopupWrap {
                                                                         @Override // android.animation.ValueAnimator.AnimatorUpdateListener
                                                                         public final void onAnimationUpdate(ValueAnimator valueAnimator) {
                                                                             MyPopupMenu myPopupMenu5 = MyPopupMenu.this;
-                                                                            if (myPopupMenu5.t != null && myPopupMenu5.k != null) {
+                                                                            if (myPopupMenu5.t != null && myPopupMenu5.g() != null) {
                                                                                 float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                                                                                if (myPopupMenu5.t != null && myPopupMenu5.k != null) {
+                                                                                if (myPopupMenu5.t != null && myPopupMenu5.g() != null) {
                                                                                     myPopupMenu5.w = floatValue;
                                                                                     if (!myPopupMenu5.x) {
                                                                                         myPopupMenu5.x = true;
@@ -402,11 +443,11 @@ public class MyPopupMenu extends MyPopupWrap {
                                                                             MyPopupMenu myPopupMenu5 = MyPopupMenu.this;
                                                                             if (myPopupMenu5.t != null) {
                                                                                 myPopupMenu5.t = null;
-                                                                                MyPopupList myPopupList3 = myPopupMenu5.k;
-                                                                                if (myPopupList3 == null) {
+                                                                                View view2 = myPopupMenu5.g();
+                                                                                if (view2 == null) {
                                                                                     return;
                                                                                 }
-                                                                                myPopupList3.invalidate();
+                                                                                view2.invalidate();
                                                                             }
                                                                         }
 
@@ -422,11 +463,11 @@ public class MyPopupMenu extends MyPopupWrap {
                                                                                     MyPopupMenu myPopupMenu6 = MyPopupMenu.this;
                                                                                     if (myPopupMenu6.t != null) {
                                                                                         myPopupMenu6.t = null;
-                                                                                        if (myPopupMenu6.k == null) {
+                                                                                        if (myPopupMenu6.g() == null) {
                                                                                             return;
                                                                                         }
                                                                                         MyPopupMenu.c(myPopupMenu6, 1.0f);
-                                                                                        myPopupMenu6.k.invalidate();
+                                                                                        myPopupMenu6.g().invalidate();
                                                                                     }
                                                                                 }
                                                                             });
@@ -461,15 +502,56 @@ public class MyPopupMenu extends MyPopupWrap {
     }
 
     public static void c(MyPopupMenu myPopupMenu, float f) {
-        MyPopupList myPopupList = myPopupMenu.k;
-        if (myPopupList != null) {
-            myPopupList.setAlpha(f);
-            myPopupMenu.k.setScaleX(f);
-            myPopupMenu.k.setScaleY(f);
-            if (myPopupMenu.k.getVisibility() != 0) {
-                myPopupMenu.k.setVisibility(0);
+        View view = myPopupMenu.g();
+        if (view != null) {
+            view.setAlpha(f);
+            view.setScaleX(f);
+            view.setScaleY(f);
+            if (view.getVisibility() != 0) {
+                view.setVisibility(0);
             }
         }
+    }
+
+    /** Content root used for animation and background (header wrapper when present). */
+    public final View g() {
+        View view = this.F;
+        if (view != null) {
+            return view;
+        }
+        return this.k;
+    }
+
+    /** Wraps the list with an optional header; stores the animatable root in F. */
+    public final View f(MyPopupList myPopupList) {
+        if (myPopupList == null) {
+            return null;
+        }
+        if (this.D == null || this.f18883a == null) {
+            this.F = myPopupList;
+            return myPopupList;
+        }
+        LinearLayout linearLayout = new LinearLayout(this.f18883a);
+        linearLayout.setOrientation(1);
+        int i = this.E;
+        if (i <= 0) {
+            i = (int) MainUtil.G(this.f18883a, 72.0f);
+            this.E = i;
+        }
+        linearLayout.addView(this.D, new LinearLayout.LayoutParams(-1, i));
+        myPopupList.setVisibility(0);
+        myPopupList.setElevation(0.0f);
+        myPopupList.setClipToOutline(false);
+        myPopupList.setOutlineProvider(null);
+        myPopupList.setBackground(null);
+        LinearLayout.LayoutParams layoutParams = new LinearLayout.LayoutParams(-1, 0);
+        layoutParams.weight = 1.0f;
+        linearLayout.addView(myPopupList, layoutParams);
+        linearLayout.setElevation(MainUtil.G(this.f18883a, 2.0f));
+        linearLayout.setPadding(0, 0, 0, MainApp.G1);
+        linearLayout.setVisibility(4);
+        this.F = linearLayout;
+        return linearLayout;
     }
 
     @Override // com.mycompany.app.view.MyPopupWrap
@@ -504,12 +586,16 @@ public class MyPopupMenu extends MyPopupWrap {
         this.d = null;
         this.g = null;
         this.j = null;
+        this.D = null;
+        this.F = null;
+        this.G = null;
+        this.E = 0;
     }
 
     @Override // com.mycompany.app.view.MyPopupWrap
     public final void b() {
-        MyPopupList myPopupList = this.k;
-        if (myPopupList != null) {
+        View view = g();
+        if (view != null) {
             if (this.q) {
                 Handler handler = this.b;
                 if (handler != null) {
@@ -526,8 +612,8 @@ public class MyPopupMenu extends MyPopupWrap {
             if (this.u != null) {
                 return;
             }
-            myPopupList.setPivotX(this.r);
-            this.k.setPivotY(this.s);
+            view.setPivotX(this.r);
+            view.setPivotY(this.s);
             this.z = 1.0f;
             this.A = false;
             ValueAnimator ofFloat = ValueAnimator.ofFloat(1.0f, 0.0f);
@@ -538,9 +624,9 @@ public class MyPopupMenu extends MyPopupWrap {
                 @Override // android.animation.ValueAnimator.AnimatorUpdateListener
                 public final void onAnimationUpdate(ValueAnimator valueAnimator) {
                     MyPopupMenu myPopupMenu = MyPopupMenu.this;
-                    if (myPopupMenu.u != null && myPopupMenu.k != null) {
+                    if (myPopupMenu.u != null && myPopupMenu.g() != null) {
                         float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                        if (myPopupMenu.u != null && myPopupMenu.k != null) {
+                        if (myPopupMenu.u != null && myPopupMenu.g() != null) {
                             myPopupMenu.z = floatValue;
                             if (!myPopupMenu.A) {
                                 myPopupMenu.A = true;

@@ -69,40 +69,21 @@
     :cond_0
     iget v0, v1, Lcom/mycompany/app/view/MyPopupMenu;->z:F
 
-    .line 12
-    .line 13
-    iget-object v2, v1, Lcom/mycompany/app/view/MyPopupMenu;->k:Lcom/mycompany/app/view/MyPopupList;
+    invoke-virtual {v1}, Lcom/mycompany/app/view/MyPopupMenu;->g()Landroid/view/View;
 
-    .line 14
-    .line 15
+    move-result-object v2
+
     if-nez v2, :cond_1
 
-    .line 16
-    .line 17
     :goto_0
     return-void
 
-    .line 18
     :cond_1
     invoke-virtual {v2, v0}, Landroid/view/View;->setAlpha(F)V
 
-    .line 19
-    .line 20
-    .line 21
-    iget-object v2, v1, Lcom/mycompany/app/view/MyPopupMenu;->k:Lcom/mycompany/app/view/MyPopupList;
-
-    .line 22
-    .line 23
     invoke-virtual {v2, v0}, Landroid/view/View;->setScaleX(F)V
 
-    .line 24
-    .line 25
-    .line 26
-    iget-object v1, v1, Lcom/mycompany/app/view/MyPopupMenu;->k:Lcom/mycompany/app/view/MyPopupList;
-
-    .line 27
-    .line 28
-    invoke-virtual {v1, v0}, Landroid/view/View;->setScaleY(F)V
+    invoke-virtual {v2, v0}, Landroid/view/View;->setScaleY(F)V
 
     .line 29
     .line 30
